@@ -1,0 +1,107 @@
+{
+  "blend_path": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-geo-reset-0_to_10s\\milestone_d_geo_reset_0_to_10s.blend",
+  "wheel_and_vis_audit": {
+    "stage1_max_wheel_err_m": 0.0,
+    "anchor_visible_trucks": {
+      "0p00s": [
+        {
+          "name": "HeroHaulTruck_CN171_v3",
+          "u": 0.469,
+          "v": 0.605,
+          "depth_m": 10.7
+        },
+        {
+          "name": "Traffic_DistLeft_0p88s",
+          "u": 0.132,
+          "v": 0.554,
+          "depth_m": 30.6
+        }
+      ],
+      "0p88s": [
+        {
+          "name": "HeroHaulTruck_CN171_v3",
+          "u": 0.519,
+          "v": 0.618,
+          "depth_m": 10.7
+        },
+        {
+          "name": "Traffic_DistLeft_0p88s",
+          "u": 0.17,
+          "v": 0.573,
+          "depth_m": 33.2
+        }
+      ],
+      "3p60s": [
+        {
+          "name": "HeroHaulTruck_CN171_v3",
+          "u": 0.424,
+          "v": 0.603,
+          "depth_m": 14.7
+        },
+        {
+          "name": "Traffic_Oncoming1_3p87s",
+          "u": 0.734,
+          "v": 0.436,
+          "depth_m": 23.3
+        }
+      ],
+      "4p73s": [
+        {
+          "name": "HeroHaulTruck_CN171_v3",
+          "u": 0.475,
+          "v": 0.507,
+          "depth_m": 30.4
+        },
+        {
+          "name": "Traffic_Oncoming1_3p87s",
+          "u": -0.099,
+          "v": 0.352,
+          "depth_m": 37.0
+        },
+        {
+          "name": "Traffic_Oncoming2_4p98s",
+          "u": 0.506,
+          "v": 0.355,
+          "depth_m": 36.8
+        }
+      ],
+      "6p50s": [
+        {
+          "name": "CN171_6p50_BottomLeft",
+          "u": 0.28,
+          "v": 0.709,
+          "depth_m": 46.1
+        },
+        {
+          "name": "CN171_6p50_MidCenter",
+          "u": 0.56,
+          "v": 0.5,
+          "depth_m": 50.6
+        }
+      ],
+      "9p08s": [
+        {
+          "name": "CN171_9p08_BenchLeft",
+          "u": 0.375,
+          "v": 0.545,
+          "depth_m": 71.3
+        },
+        {
+          "name": "CN171_9p08_BenchRight",
+          "u": 0.7,
+          "v": 0.573,
+          "depth_m": 66.9
+        }
+      ]
+    }
+  },
+  "camera_clearance_audit": {
+    "frame": 61,
+    "t_sec": 1.0,
+    "object": "GeoReset_FilteredTerrain",
+    "dist_m": 0.613
+  },
+  "seq_frames": 331,
+  "seq_render_sec": 103.51,
+  "total_sec": 117.49
+}

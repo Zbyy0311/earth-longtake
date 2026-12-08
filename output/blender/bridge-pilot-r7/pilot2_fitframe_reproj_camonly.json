@@ -1,0 +1,40 @@
+{
+  "projection_mode": "camera_only",
+  "frame_range_exclusive": [
+    1570,
+    1622
+  ],
+  "blender_frame_range_inclusive": [
+    1571,
+    1622
+  ],
+  "raster": [
+    1024,
+    400
+  ],
+  "scenes": {
+    "engine": {
+      "checked_points": 159,
+      "mean_err_px": 0.366234,
+      "p95_err_px": 1.978073,
+      "max_err_px": 2.826668,
+      "max_depth_err_m": 5.1e-05,
+      "worst": {
+        "frame": 1591,
+        "t": 26.5,
+        "landmark": "engine_outer_base_W",
+        "three_px": [
+          150.49096,
+          390.19412
+        ],
+        "blender_px": [
+          153.00764,
+          391.48111
+        ],
+        "err_px": 2.826668,
+        "depth_err_m": 4e-06
+      }
+    }
+  },
+  "sample_count": 159
+}

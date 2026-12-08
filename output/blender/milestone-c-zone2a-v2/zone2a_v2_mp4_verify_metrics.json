@@ -1,0 +1,138 @@
+{
+  "mp4_path": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-zone2a-v2\\zone2a_v2_5p00_to_11p50s_workbench_compare_1k60.mp4",
+  "verify_sheet": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-zone2a-v2\\zone2a_v2_mp4_decode_verify_sheet.png",
+  "time_window_sec": [
+    5.0,
+    11.5
+  ],
+  "sequence_frame_count": 390,
+  "stream": {
+    "codec_name": "h264",
+    "width": 1024,
+    "height": 800,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/60000",
+    "duration": "6.500000",
+    "nb_frames": "390",
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.102 libx264"
+    }
+  },
+  "decoded_frame_count": 390,
+  "full_decode_zero_errors": true,
+  "note_on_psnr": "Top-panel PSNR verifies ONLY exact original-film timecode pairing & H.264 encode integrity, NOT Blender-vs-film visual similarity.",
+  "timecode_pairing_checks": [
+    {
+      "mp4_local_frame_index": 30,
+      "project_i": 330,
+      "t_sec": 5.5,
+      "blender_frame": 331,
+      "expected_movie_src_frame": 132,
+      "top_panel_timecode_encode_psnr_db": 44.94,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 90,
+      "project_i": 390,
+      "t_sec": 6.5,
+      "blender_frame": 391,
+      "expected_movie_src_frame": 156,
+      "top_panel_timecode_encode_psnr_db": 42.84,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 150,
+      "project_i": 450,
+      "t_sec": 7.5,
+      "blender_frame": 451,
+      "expected_movie_src_frame": 180,
+      "top_panel_timecode_encode_psnr_db": 43.9,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 210,
+      "project_i": 510,
+      "t_sec": 8.5,
+      "blender_frame": 511,
+      "expected_movie_src_frame": 204,
+      "top_panel_timecode_encode_psnr_db": 43.19,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 245,
+      "project_i": 545,
+      "t_sec": 9.0833,
+      "blender_frame": 546,
+      "expected_movie_src_frame": 218,
+      "top_panel_timecode_encode_psnr_db": 43.21,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 255,
+      "project_i": 555,
+      "t_sec": 9.25,
+      "blender_frame": 556,
+      "expected_movie_src_frame": 222,
+      "top_panel_timecode_encode_psnr_db": 43.82,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 312,
+      "project_i": 612,
+      "t_sec": 10.2,
+      "blender_frame": 613,
+      "expected_movie_src_frame": 245,
+      "top_panel_timecode_encode_psnr_db": 43.65,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 360,
+      "project_i": 660,
+      "t_sec": 11.0,
+      "blender_frame": 661,
+      "expected_movie_src_frame": 264,
+      "top_panel_timecode_encode_psnr_db": 43.54,
+      "timecode_pairing_pass": true
+    }
+  ],
+  "checks": {
+    "codec_h264": true,
+    "pix_fmt_yuv420p": true,
+    "dimensions_1024x800": true,
+    "square_pixels": true,
+    "frame_rate_60_1": true,
+    "frame_count_390": true,
+    "duration_6p50s": true,
+    "exact_60hz_timestamps": true,
+    "full_decode_xerror": true,
+    "top_panel_timecode_pairing": true
+  },
+  "mp4_verify_pass": true,
+  "file_size_bytes": 4837548
+}

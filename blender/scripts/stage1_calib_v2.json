@@ -1,0 +1,46 @@
+{
+  "version": "stage1-calib-v2",
+  "enabled": true,
+  "t_merge": 5.90,
+  "tail_start": 5.25,
+  "terms": [
+    {
+      "name": "front_roller_and_plus_x_ladder_0_to_1p75s",
+      "kind": "decay",
+      "t_start": 0.0,
+      "t_end": 1.80,
+      "dx_h": 2.0,
+      "dy_h": 1.5,
+      "dz_h": 0.25,
+      "dyaw_deg": -12.8,
+      "dpitch_deg": -2.4,
+      "dlens_mm": -2.6
+    },
+    {
+      "name": "ultra_close_flank_loom_0p88_to_2p73s",
+      "kind": "asym_bump",
+      "t_center": 1.72,
+      "hw_left": 1.40,
+      "hw_right": 1.40,
+      "dx_h": 1.45,
+      "dy_h": 0.55,
+      "dz_h": 0.08,
+      "dyaw_deg": -2.2,
+      "dpitch_deg": -0.7,
+      "dlens_mm": 1.25
+    },
+    {
+      "name": "takeoff_upper_middle_4p73_to_5p50s",
+      "kind": "asym_bump",
+      "t_center": 5.10,
+      "hw_left": 1.30,
+      "hw_right": 0.80,
+      "dx_h": 0.0,
+      "dy_h": 0.0,
+      "dz_h": 2.6,
+      "dyaw_deg": -0.8,
+      "dpitch_deg": -3.8,
+      "dlens_mm": 0.0
+    }
+  ]
+}

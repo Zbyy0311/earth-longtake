@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "id": "stage3-v15-motion-release",
+  "fps": 60,
+  "frameCount": 3255,
+  "wholeFilmPoseLock": true,
+  "baselineCameraFingerprint": "d16a761190750bc9714d480a855e4f8535c94635e36dac36684c391eb36582bb",
+  "scopeEditWindowFrames": {
+    "startFrame": 775,
+    "endFrame": 1252,
+    "branch": "haul",
+    "seconds": [12.908, 20.88],
+    "note": "Inclusive frame indices whose 60 Hz timestamps fall inside the authorized Stage 3 edit interval."
+  },
+  "historicalDebtWindows": [
+    {
+      "id": "engine-turn-and-downward-onset",
+      "branch": "engine",
+      "startFrame": 1752,
+      "endFrame": 1757,
+      "secondsLabel": "29.20–29.28 s (frames 1752–1757; last sampled timestamp is 29.283333 s)",
+      "expectedEvents": [
+        { "type": "abrupt_translation_direction", "frames": [1752] },
+        { "type": "downward_velocity_spike", "frames": [1752, 1753, 1754, 1755, 1756, 1757] }
+      ]
+    },
+    {
+      "id": "station-orientation-spike",
+      "branch": "station",
+      "startFrame": 2856,
+      "endFrame": 2858,
+      "secondsLabel": "47.60–47.63 s (frames 2856–2858)",
+      "expectedEvents": [
+        { "type": "harsh_orientation_step", "frames": [2856, 2857, 2858] }
+      ]
+    },
+    {
+      "id": "station-horizontal-s-bend",
+      "branch": "station",
+      "startFrame": 2887,
+      "endFrame": 2976,
+      "secondsLabel": "48.117–49.60 s (frames 2887–2976)",
+      "expectedEvents": [
+        { "type": "horizontal_s_bend", "frame": 2908, "fromFrame": 2887, "toFrame": 2976 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "camera_locked_4p50_to_25p25s_delta_m": 0.0,
+  "ab_rows": [
+    {
+      "t": 4.5,
+      "film_uv": [
+        0.415,
+        0.52
+      ],
+      "A_v4_hero_uv": [
+        0.663,
+        0.478
+      ],
+      "A_err_px": 228.4,
+      "B_v4p1_hero_uv": [
+        0.415,
+        0.528
+      ],
+      "B_err_px": 2.8,
+      "delta_err_px": -225.6
+    },
+    {
+      "t": 4.75,
+      "film_uv": [
+        0.458,
+        0.52
+      ],
+      "A_v4_hero_uv": [
+        0.513,
+        0.47
+      ],
+      "A_err_px": 53.8,
+      "B_v4p1_hero_uv": [
+        0.458,
+        0.518
+      ],
+      "B_err_px": 0.8,
+      "delta_err_px": -53.0
+    },
+    {
+      "t": 5.375,
+      "film_uv": [
+        0.5,
+        0.485
+      ],
+      "A_v4_hero_uv": [
+        0.454,
+        0.439
+      ],
+      "A_err_px": 45.6,
+      "B_v4p1_hero_uv": [
+        0.515,
+        0.464
+      ],
+      "B_err_px": 15.8,
+      "delta_err_px": -29.8
+    },
+    {
+      "t": 5.708,
+      "film_uv": [
+        0.522,
+        0.455
+      ],
+      "A_v4_hero_uv": [
+        0.482,
+        0.435
+      ],
+      "A_err_px": 37.5,
+      "B_v4p1_hero_uv": [
+        0.515,
+        0.452
+      ],
+      "B_err_px": 6.6,
+      "delta_err_px": -30.9
+    },
+    {
+      "t": 6.042,
+      "film_uv": [
+        0.545,
+        0.445
+      ],
+      "A_v4_hero_uv": [
+        0.512,
+        0.439
+      ],
+      "A_err_px": 30.7,
+      "B_v4p1_hero_uv": [
+        0.526,
+        0.448
+      ],
+      "B_err_px": 17.9,
+      "delta_err_px": -12.8
+    },
+    {
+      "t": 6.625,
+      "film_uv": [
+        0.558,
+        0.455
+      ],
+      "A_v4_hero_uv": [
+        0.575,
+        0.464
+      ],
+      "A_err_px": 15.8,
+      "B_v4p1_hero_uv": [
+        0.571,
+        0.462
+      ],
+      "B_err_px": 11.9,
+      "delta_err_px": -3.8
+    }
+  ],
+  "t4p50s_A_err_px": 228.4,
+  "t4p50s_B_err_px": 2.8,
+  "t6p62s_trolley_uv": [
+    0.521,
+    0.515
+  ],
+  "t6p62s_B_hero_u_span": [
+    0.494,
+    0.642
+  ],
+  "hero_pos_0p00s_xy": [
+    58.11,
+    84.28
+  ],
+  "hero_0p00s_inside_terrain_v3": true,
+  "seg_0p00_to_3p00s": {
+    "v_ratio": 1.0,
+    "max_abs_a": 0.0
+  },
+  "seg_5p50_to_10p00s": {
+    "v_ratio": 1.0,
+    "max_abs_a": 0.0
+  },
+  "ramp_window_s": [
+    3.55,
+    4.25,
+    4.4129,
+    5.45
+  ],
+  "PASS": true
+}

@@ -1,0 +1,148 @@
+{
+  "camera_and_stage1_frozen": {
+    "max_cam_loc_delta_m": 0.0,
+    "max_cam_quat_delta": 0.0,
+    "max_cam_lens_delta_mm": 9e-07,
+    "hero_0_to_5p50s_max_err_m": 0.0,
+    "PASS": true
+  },
+  "fleet_kinematics_and_continuity": {
+    "hide_flips_in_frustum": 0,
+    "centroid_jumps_gt_1p5m": 0,
+    "per_truck_4p50_to_8p00s": {
+      "HeroHaulTruck_CN171_v3": {
+        "v_min": 17.52,
+        "v_max": 20.71,
+        "v_ratio": 1.182,
+        "max_abs_a": 2.792,
+        "max_abs_yaw_rate": 3.272,
+        "PASS": true
+      },
+      "Traffic_DistLeft_0p88s": {
+        "v_min": 12.0,
+        "v_max": 12.0,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.043,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "Traffic_FgPass_3p00s": {
+        "v_min": 26.0,
+        "v_max": 26.0,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.109,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "Traffic_Oncoming1_3p87s": {
+        "v_min": 21.0,
+        "v_max": 21.0,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.061,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "Traffic_Oncoming2_4p98s": {
+        "v_min": 17.0,
+        "v_max": 17.0,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.03,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "CN171_Yard_BottomLeft": {
+        "v_min": 16.2,
+        "v_max": 16.2,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.028,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "CN171_Yard_Right3rd": {
+        "v_min": 13.73,
+        "v_max": 13.73,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.056,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "CN171_Bench_Left": {
+        "v_min": 17.62,
+        "v_max": 17.62,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.15,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "CN171_Bench_Right": {
+        "v_min": 6.0,
+        "v_max": 6.0,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.052,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      }
+    },
+    "PASS": true
+  },
+  "wheel_contact": {
+    "stage1_60wheels_max_err_m": 0.0,
+    "stage1_PASS": true,
+    "bench_9p08_9p25_24wheels_max_err_m": 0.0692
+  },
+  "bvh_4x_subframe_and_left_chevron": {
+    "samples": 2401,
+    "min_dist_all_0_10s": {
+      "t_sec": 1.0,
+      "object": "GeoReset_FilteredTerrain",
+      "dist_m": 0.613
+    },
+    "min_dist_t_ge_3s": {
+      "t_sec": 8.35,
+      "object": "S6_Chevron9p08s_LeftSlenderTruss",
+      "dist_m": 1.592
+    },
+    "left_chevron_8p50_to_9p00s_min_m": {
+      "t_sec": 8.5,
+      "dist_m": 10.038
+    },
+    "PASS": true
+  },
+  "chevron_9p25s_alignment": {
+    "left_apex_uv": [
+      0.425,
+      0.421
+    ],
+    "left_bot_uv": [
+      0.052,
+      1.035
+    ],
+    "left_apex_err_px": 12.8,
+    "right_apex_uv": [
+      0.648,
+      0.298
+    ],
+    "right_bot_uv": [
+      0.921,
+      1.097
+    ],
+    "right_apex_err_px": 31.8,
+    "PASS": true
+  },
+  "s6_fgrig_occlusion": {
+    "cov_9p08s_pct": 0.0,
+    "cov_9p25s_pct": 0.0,
+    "cov_9p83s_pct": 36.91,
+    "PASS": true
+  },
+  "terrain_7p98s_non_blocking": {
+    "bench_ge_55m_screen_pct": 37.19,
+    "PASS": true
+  },
+  "ALL_HARD_GATES_PASS": true,
+  "render_timing": {
+    "seq_frames": 331,
+    "seq_sec": 136.86,
+    "total_sec": 163.13
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "projection_mode": "compositor",
+  "frame_range_exclusive": [
+    870,
+    1050
+  ],
+  "blender_frame_range_inclusive": [
+    871,
+    1050
+  ],
+  "raster": [
+    1024,
+    400
+  ],
+  "scenes": {
+    "haul": {
+      "checked_points": 2118,
+      "mean_err_px": 0.000175,
+      "p95_err_px": 0.000383,
+      "max_err_px": 0.000892,
+      "max_depth_err_m": 0.000196,
+      "worst": {
+        "frame": 957,
+        "t": 15.933333,
+        "landmark": "megaWheelR_rim_posY",
+        "three_px": [
+          962.46244,
+          360.86986
+        ],
+        "blender_px": [
+          962.4632,
+          360.87033
+        ],
+        "err_px": 0.000892,
+        "depth_err_m": 0.000144
+      }
+    }
+  },
+  "sample_count": 2118
+}

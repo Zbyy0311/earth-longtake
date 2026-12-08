@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "v2-cam-proto-motion-release",
+  "fps": 60,
+  "frameCount": 3255,
+  "wholeFilmPoseLock": false,
+  "baselineCameraFingerprint": "d16a761190750bc9714d480a855e4f8535c94635e36dac36684c391eb36582bb",
+  "scopeEditWindowFrames": {
+    "startFrame": 0,
+    "endFrame": 1575,
+    "branch": "haul",
+    "seconds": [0, 26.25],
+    "inclusive": true,
+    "note": "Inclusive edit window. Haul is sampled at frames 0–1574; frame 1575 is the exclusive haul boundary and does not grant edits to the active engine camera."
+  },
+  "expectedTopology": {
+    "joins": [
+      [24.85, 26.25],
+      [29.4, 30.32],
+      [43.1, 43.58]
+    ],
+    "activeCameraSamplesByScene": {
+      "haul": 1575,
+      "engine": 328,
+      "orbit": 850,
+      "station": 668
+    },
+    "uniqueFrameIndices": 3255,
+    "pairedDissolveFrameCount": 166
+  },
+  "allowBaselineAnomaliesInEditScope": true,
+  "scopedKinematicLimits": {
+    "version": 1,
+    "rationale": "Bounds follow the proposed analytic C2/C3 v2 haul-camera envelope. The archived v15 CSV reaches approximately 26.43/189.11 deg/s/deg/s^2 pitch, 58.47/247.92 yaw, 43.00/264.04 roll, 19.35/268.74 FOV, 83.45 m/s world-up speed, 242.51 m/s^2 world-up acceleration, and 4.61 deg/frame translation-direction change. These focused bounds apply to live v2 haul samples only; the v15 baseline remains visible in the raw report and is used for frozen comparison, avoiding a false rejection of the historical camera while requiring the new path to meet its tighter envelope.",
+    "scopeEditWindowFrames": {
+      "startFrame": 0,
+      "endFrame": 1574,
+      "branch": "haul"
+    },
+    "movingSpeedThresholdMPerFrame": 0.005,
+    "limits": {
+      "yawRateAbsDegPerSecond": 62,
+      "yawAccelAbsDegPerSecondSquared": 145,
+      "pitchRateAbsDegPerSecond": 20,
+      "pitchAccelAbsDegPerSecondSquared": 65,
+      "rollRateAbsDegPerSecond": 45,
+      "rollAccelAbsDegPerSecondSquared": 200,
+      "fovRateAbsDegPerSecond": 17,
+      "fovAccelAbsDegPerSecondSquared": 30,
+      "minimumUpAxisRateMPerSecond": -0.02,
+      "upAxisAccelAbsMPerSecondSquared": 140,
+      "translationDirectionMaxDegPerFrame": 1.25
+    }
+  },
+  "historicalDebtWindows": [
+    {
+      "id": "engine-turn-and-downward-onset",
+      "branch": "engine",
+      "startFrame": 1752,
+      "endFrame": 1757,
+      "secondsLabel": "29.20–29.28 s (frames 1752–1757; last sampled timestamp is 29.283333 s)",
+      "expectedEvents": [
+        { "type": "abrupt_translation_direction", "frames": [1752] },
+        { "type": "downward_velocity_spike", "frames": [1752, 1753, 1754, 1755, 1756, 1757] }
+      ]
+    },
+    {
+      "id": "station-orientation-spike",
+      "branch": "station",
+      "startFrame": 2856,
+      "endFrame": 2858,
+      "secondsLabel": "47.60–47.63 s (frames 2856–2858)",
+      "expectedEvents": [
+        { "type": "harsh_orientation_step", "frames": [2856, 2857, 2858] }
+      ]
+    },
+    {
+      "id": "station-horizontal-s-bend",
+      "branch": "station",
+      "startFrame": 2887,
+      "endFrame": 2976,
+      "secondsLabel": "48.117–49.60 s (frames 2887–2976)",
+      "expectedEvents": [
+        { "type": "horizontal_s_bend", "frame": 2908, "fromFrame": 2887, "toFrame": 2976 }
+      ]
+    }
+  ]
+}

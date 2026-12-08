@@ -1,0 +1,389 @@
+{
+  "artifact": "Manual pure-original native reference landmarks for Stage3 v14",
+  "source": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\earth-longtake-stage3-v14-1d8f792a\\ref",
+  "dimensionsPx": {
+    "width": 920,
+    "height": 360
+  },
+  "nativeTimeline": {
+    "fps": 24,
+    "frameOrigin": 0,
+    "referenceFilenameRule": "nativeFrame = integer filename number + 305"
+  },
+  "coordinateConvention": {
+    "origin": "top-left",
+    "x_y": "Integer native pixel indices; the selected image point is the center of pixel (x,y).",
+    "normalized": "u=(x+0.5)/920, v=(y+0.5)/360"
+  },
+  "anchors": [
+    {
+      "requestedTimeSeconds": 14.0,
+      "nativeFrame": 336,
+      "nativeTimeSeconds": 14.0,
+      "sourceImage": "ref/031.png",
+      "overlayName": "f336-t14.00.png",
+      "markers": [
+        {
+          "id": "stage2RevealWheelHub",
+          "x": 348,
+          "y": 120,
+          "definition": "Center of the upper-left dark circular bucket wheel at the end of the diagonal excavator boom.",
+          "uncertaintyPx": 4,
+          "occlusionFlags": [
+            "haze_soft_edge"
+          ],
+          "label": "wheel hub",
+          "labelOffset": [
+            10,
+            -22
+          ],
+          "normalized": {
+            "u": 0.378804348,
+            "v": 0.334722222
+          }
+        },
+        {
+          "id": "stage2RevealMastLeftTop",
+          "x": 490,
+          "y": 73,
+          "definition": "Screen-left tip of the paired vertical extraction masts above the twin-tower structure.",
+          "uncertaintyPx": 9,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "soft_tip"
+          ],
+          "label": "mast L",
+          "labelOffset": [
+            -55,
+            -20
+          ],
+          "normalized": {
+            "u": 0.533152174,
+            "v": 0.204166667
+          }
+        },
+        {
+          "id": "stage2RevealMastRightTop",
+          "x": 520,
+          "y": 77,
+          "definition": "Screen-right tip of the paired vertical extraction masts above the twin-tower structure.",
+          "uncertaintyPx": 9,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "soft_tip"
+          ],
+          "label": "mast R",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.56576087,
+            "v": 0.215277778
+          }
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 14.45,
+      "nativeFrame": 347,
+      "nativeTimeSeconds": 14.458333333333334,
+      "sourceImage": "ref/042.png",
+      "overlayName": "f347-t14.45.png",
+      "markers": [
+        {
+          "id": "stage2RevealWheelHub",
+          "x": 346,
+          "y": 140,
+          "definition": "Center of the upper-left dark circular bucket wheel at the end of the diagonal excavator boom.",
+          "uncertaintyPx": 6,
+          "occlusionFlags": [
+            "motion_blur",
+            "haze"
+          ],
+          "label": "wheel hub",
+          "labelOffset": [
+            10,
+            -20
+          ],
+          "normalized": {
+            "u": 0.376630435,
+            "v": 0.390277778
+          }
+        },
+        {
+          "id": "stage2OverhangCorner",
+          "x": 493,
+          "y": 68,
+          "definition": "Visible lower corner/turn of the cantilever lip underside edge, near the left return of the dark slab.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "motion_blur",
+            "edge_soft"
+          ],
+          "label": "lip corner",
+          "labelOffset": [
+            12,
+            -22
+          ],
+          "normalized": {
+            "u": 0.536413043,
+            "v": 0.190277778
+          }
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 15.28,
+      "nativeFrame": 367,
+      "nativeTimeSeconds": 15.291666666666666,
+      "sourceImage": "ref/062.png",
+      "overlayName": "f367-t15.28.png",
+      "markers": [
+        {
+          "id": "stage2TurntableRim",
+          "x": 583,
+          "y": 214,
+          "definition": "Leftmost visible amber lamp on the outer curved rim of the circular turntable; tracked in the adjacent f363–f375 native sequence.",
+          "uncertaintyPx": 5,
+          "occlusionFlags": [
+            "warm_lamp_bloom",
+            "light_smoke"
+          ],
+          "label": "rim lamp",
+          "labelOffset": [
+            10,
+            -22
+          ],
+          "normalized": {
+            "u": 0.63423913,
+            "v": 0.595833333
+          }
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 15.63,
+      "nativeFrame": 375,
+      "nativeTimeSeconds": 15.625,
+      "sourceImage": "ref/070.png",
+      "overlayName": "f375-t15.63.png",
+      "markers": [
+        {
+          "id": "stage2TurntableRim",
+          "x": 583,
+          "y": 181,
+          "definition": "Same leftmost visible amber lamp on the outer curved turntable rim as tracked from f363 through f375; partly crossed by the foreground upright at this instant.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "foreground_upright_partial_occlusion",
+            "light_smoke",
+            "warm_lamp_bloom"
+          ],
+          "label": "rim lamp",
+          "labelOffset": [
+            10,
+            10
+          ],
+          "normalized": {
+            "u": 0.63423913,
+            "v": 0.504166667
+          }
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 17.56,
+      "nativeFrame": 421,
+      "nativeTimeSeconds": 17.541666666666668,
+      "sourceImage": "ref/116.png",
+      "overlayName": "f421-t17.56.png",
+      "markers": [
+        {
+          "id": "stage2WheelM",
+          "x": 579,
+          "y": 88,
+          "definition": "Best visible center of the middle wheel in the late three-wheel assembly, between the adjacent wheel silhouettes.",
+          "uncertaintyPx": 12,
+          "occlusionFlags": [
+            "spray_occlusion",
+            "low_contrast",
+            "motion_blur"
+          ],
+          "label": "wheel M",
+          "labelOffset": [
+            12,
+            -22
+          ],
+          "normalized": {
+            "u": 0.629891304,
+            "v": 0.245833333
+          }
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 18.05,
+      "nativeFrame": 433,
+      "nativeTimeSeconds": 18.041666666666668,
+      "sourceImage": "ref/128.png",
+      "overlayName": "f433-t18.05.png",
+      "markers": [
+        {
+          "id": "stage2WheelM",
+          "x": 582,
+          "y": 82,
+          "definition": "Best visible center of the middle wheel in the same late three-wheel assembly; its circular edge is veiled by spray.",
+          "uncertaintyPx": 14,
+          "occlusionFlags": [
+            "spray_occlusion",
+            "low_contrast",
+            "motion_blur"
+          ],
+          "label": "wheel M",
+          "labelOffset": [
+            12,
+            -22
+          ],
+          "normalized": {
+            "u": 0.633152174,
+            "v": 0.229166667
+          }
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 19.76,
+      "nativeFrame": 474,
+      "nativeTimeSeconds": 19.75,
+      "sourceImage": "ref/169.png",
+      "overlayName": "f474-t19.76.png",
+      "markers": [
+        {
+          "id": "stage3FarBridgeCoping",
+          "x": 515,
+          "y": 35,
+          "definition": "Top crest/center of the distant octagonal bridge head at the joint with the far cross deck.",
+          "uncertaintyPx": 5,
+          "occlusionFlags": [
+            "distance_haze",
+            "motion_blur"
+          ],
+          "label": "far head",
+          "labelOffset": [
+            12,
+            10
+          ],
+          "normalized": {
+            "u": 0.560326087,
+            "v": 0.098611111
+          }
+        },
+        {
+          "id": "stage3ForeEaveBend",
+          "x": 562,
+          "y": 257,
+          "definition": "Bend in the snow-bright lower diagonal foreground ridge where it meets a narrow vertical support; separate from the red-beacon bases.",
+          "uncertaintyPx": 10,
+          "occlusionFlags": [
+            "motion_blur",
+            "low_contrast"
+          ],
+          "label": "eave bend",
+          "labelOffset": [
+            12,
+            -22
+          ],
+          "normalized": {
+            "u": 0.611413043,
+            "v": 0.715277778
+          }
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 19.93,
+      "nativeFrame": 478,
+      "nativeTimeSeconds": 19.916666666666668,
+      "sourceImage": "ref/173.png",
+      "overlayName": "f478-t19.93.png",
+      "markers": [
+        {
+          "id": "stage3FarBridgeCoping",
+          "x": 515,
+          "y": 44,
+          "definition": "Top crest/center of the same distant octagonal bridge head at the joint with the far cross deck.",
+          "uncertaintyPx": 7,
+          "occlusionFlags": [
+            "distance_haze",
+            "motion_blur",
+            "foreground_beacons_nearby"
+          ],
+          "label": "far head",
+          "labelOffset": [
+            12,
+            10
+          ],
+          "normalized": {
+            "u": 0.560326087,
+            "v": 0.123611111
+          }
+        }
+      ]
+    }
+  ],
+  "supplementalMeasurements": [
+    {
+      "nativeFrame": 478,
+      "sourceImage": "ref/173.png",
+      "id": "supplementalRedBeaconLeftCenter",
+      "x": 284,
+      "y": 101,
+      "definition": "Bright core center of the left foreground red beacon glow.",
+      "uncertaintyPx": 8,
+      "occlusionFlags": [
+        "motion_blur",
+        "glow_bloom"
+      ],
+      "label": "red L",
+      "labelOffset": [
+        -44,
+        -22
+      ],
+      "normalized": {
+        "u": 0.30923913,
+        "v": 0.281944444
+      }
+    },
+    {
+      "nativeFrame": 478,
+      "sourceImage": "ref/173.png",
+      "id": "supplementalRedBeaconRightCenter",
+      "x": 692,
+      "y": 110,
+      "definition": "Bright core center of the right foreground red beacon glow.",
+      "uncertaintyPx": 11,
+      "occlusionFlags": [
+        "motion_blur",
+        "glow_bloom"
+      ],
+      "label": "red R",
+      "labelOffset": [
+        12,
+        -20
+      ],
+      "normalized": {
+        "u": 0.752717391,
+        "v": 0.306944444
+      }
+    }
+  ],
+  "evidenceDirectory": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\earth-longtake-stage3-v14-1d8f792a\\evidence\\reference-red",
+  "notes": [
+    "Requested times are preserved exactly; nativeTimeSeconds records the frame pose time f/24.",
+    "Red targets are manual visual picks from original frames and nearby-frame tracking; uncertaintyPx and occlusionFlags qualify each point.",
+    "The frame 367→375 turntable lamp association is tracked through adjacent native frames 363–375, with the final observation partly obscured."
+  ]
+}

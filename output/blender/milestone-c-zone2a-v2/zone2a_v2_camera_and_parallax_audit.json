@@ -1,0 +1,1039 @@
+{
+  "camera_file": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-zone2a-v2\\calibrated_camera_zone2a_v2.json",
+  "climb_params": {
+    "k_z2a": 0.86,
+    "k_z2b": 1.01,
+    "blend_sec": 1.2,
+    "method": "C2_quintic_integrated_vertical_climb_Z_only_preserving_Stage1_and_orientation"
+  },
+  "before_frozen_bridge": {
+    "stage1_max_delta": 0.0,
+    "foe_8p50_to_9p42s": [
+      {
+        "i": 510,
+        "t_sec": 8.5,
+        "cam_z_m": 92.96,
+        "vz_mps": 3.88,
+        "climb_deg": 5.36,
+        "foe_u": 0.3561,
+        "foe_v": -0.0318
+      },
+      {
+        "i": 525,
+        "t_sec": 8.75,
+        "cam_z_m": 94.01,
+        "vz_mps": 4.55,
+        "climb_deg": 5.38,
+        "foe_u": 0.3786,
+        "foe_v": -0.015
+      },
+      {
+        "i": 535,
+        "t_sec": 8.917,
+        "cam_z_m": 94.81,
+        "vz_mps": 5.05,
+        "climb_deg": 5.29,
+        "foe_u": 0.3966,
+        "foe_v": -0.0131
+      },
+      {
+        "i": 545,
+        "t_sec": 9.083,
+        "cam_z_m": 95.69,
+        "vz_mps": 5.54,
+        "climb_deg": 5.12,
+        "foe_u": 0.4176,
+        "foe_v": -0.018
+      },
+      {
+        "i": 555,
+        "t_sec": 9.25,
+        "cam_z_m": 96.65,
+        "vz_mps": 6.0,
+        "climb_deg": 4.87,
+        "foe_u": 0.4413,
+        "foe_v": -0.027
+      },
+      {
+        "i": 565,
+        "t_sec": 9.417,
+        "cam_z_m": 97.69,
+        "vz_mps": 6.38,
+        "climb_deg": 4.55,
+        "foe_u": 0.4664,
+        "foe_v": -0.0376
+      }
+    ],
+    "foe_in_center_box_pass": false,
+    "zone2a_landmarks": {
+      "LeftChevron_Apex_8p75_to_9p42s": {
+        "pt_xyz_m": [
+          -203.53,
+          -71.39,
+          106.82
+        ],
+        "behind_camera": true,
+        "max_err_px": 999.0,
+        "rms_px": 999.0,
+        "per_frame": [
+          {
+            "i": 525,
+            "t_sec": 8.75,
+            "obs_uv": [
+              0.37,
+              0.25
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 535,
+            "t_sec": 8.917,
+            "obs_uv": [
+              0.405,
+              0.335
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 545,
+            "t_sec": 9.083,
+            "obs_uv": [
+              0.415,
+              0.37
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 555,
+            "t_sec": 9.25,
+            "obs_uv": [
+              0.402,
+              0.39
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 565,
+            "t_sec": 9.417,
+            "obs_uv": [
+              0.39,
+              0.405
+            ],
+            "status": "BEHIND"
+          }
+        ]
+      },
+      "RightChevron_Apex_8p92_to_9p42s": {
+        "pt_xyz_m": [
+          -137.18,
+          -99.46,
+          89.65
+        ],
+        "behind_camera": false,
+        "max_err_px": 45.56,
+        "rms_px": 34.36,
+        "per_frame": [
+          {
+            "i": 535,
+            "t_sec": 8.917,
+            "obs_uv": [
+              0.84,
+              0.055
+            ],
+            "proj_uv": [
+              0.8326,
+              0.1739
+            ],
+            "depth_m": 25.1,
+            "du_px": -6.81,
+            "dv_px": 42.8,
+            "err_px": 43.34
+          },
+          {
+            "i": 545,
+            "t_sec": 9.083,
+            "obs_uv": [
+              0.715,
+              0.165
+            ],
+            "proj_uv": [
+              0.7132,
+              0.1247
+            ],
+            "depth_m": 34.3,
+            "du_px": -1.64,
+            "dv_px": -14.5,
+            "err_px": 14.6
+          },
+          {
+            "i": 555,
+            "t_sec": 9.25,
+            "obs_uv": [
+              0.635,
+              0.155
+            ],
+            "proj_uv": [
+              0.6417,
+              0.0917
+            ],
+            "depth_m": 44.9,
+            "du_px": 6.15,
+            "dv_px": -22.78,
+            "err_px": 23.6
+          },
+          {
+            "i": 565,
+            "t_sec": 9.417,
+            "obs_uv": [
+              0.585,
+              0.19
+            ],
+            "proj_uv": [
+              0.597,
+              0.0672
+            ],
+            "depth_m": 56.9,
+            "du_px": 11.05,
+            "dv_px": -44.2,
+            "err_px": 45.56
+          }
+        ]
+      },
+      "MidRightBench_Truck_8p92_to_9p42s": {
+        "pt_xyz_m": [
+          -131.45,
+          -104.83,
+          74.38
+        ],
+        "behind_camera": false,
+        "max_err_px": 58.77,
+        "rms_px": 43.34,
+        "per_frame": [
+          {
+            "i": 535,
+            "t_sec": 8.917,
+            "obs_uv": [
+              0.82,
+              0.66
+            ],
+            "proj_uv": [
+              0.7772,
+              0.7609
+            ],
+            "depth_m": 37.6,
+            "du_px": -39.36,
+            "dv_px": 36.32,
+            "err_px": 53.56
+          },
+          {
+            "i": 545,
+            "t_sec": 9.083,
+            "obs_uv": [
+              0.69,
+              0.59
+            ],
+            "proj_uv": [
+              0.6995,
+              0.6089
+            ],
+            "depth_m": 46.9,
+            "du_px": 8.7,
+            "dv_px": 6.82,
+            "err_px": 11.06
+          },
+          {
+            "i": 555,
+            "t_sec": 9.25,
+            "obs_uv": [
+              0.62,
+              0.56
+            ],
+            "proj_uv": [
+              0.6446,
+              0.4944
+            ],
+            "depth_m": 57.5,
+            "du_px": 22.62,
+            "dv_px": -23.63,
+            "err_px": 32.71
+          },
+          {
+            "i": 565,
+            "t_sec": 9.417,
+            "obs_uv": [
+              0.57,
+              0.54
+            ],
+            "proj_uv": [
+              0.6059,
+              0.405
+            ],
+            "depth_m": 69.5,
+            "du_px": 33.06,
+            "dv_px": -48.59,
+            "err_px": 58.77
+          }
+        ]
+      }
+    },
+    "zone2a_max_err_px": 999.0,
+    "zone2a_le_35px_pass": false,
+    "zone2b_excavator_landmarks": {
+      "wheel_left": {
+        "pt_xyz_m": [
+          -933.71,
+          236.92,
+          201.66
+        ],
+        "behind_camera": true,
+        "max_err_px": 999.0,
+        "rms_px": 999.0,
+        "per_frame": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_uv": [
+              0.345,
+              0.27
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_uv": [
+              0.37,
+              0.32
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083,
+            "obs_uv": [
+              0.38,
+              0.345
+            ],
+            "status": "BEHIND"
+          }
+        ]
+      },
+      "tower_mid": {
+        "pt_xyz_m": [
+          -935.55,
+          342.59,
+          203.89
+        ],
+        "behind_camera": true,
+        "max_err_px": 999.0,
+        "rms_px": 999.0,
+        "per_frame": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_uv": [
+              0.595,
+              0.22
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_uv": [
+              0.615,
+              0.3
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083,
+            "obs_uv": [
+              0.535,
+              0.33
+            ],
+            "status": "BEHIND"
+          }
+        ]
+      },
+      "pivot_base": {
+        "pt_xyz_m": [
+          -985.24,
+          366.07,
+          275.07
+        ],
+        "behind_camera": true,
+        "max_err_px": 999.0,
+        "rms_px": 999.0,
+        "per_frame": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_uv": [
+              0.575,
+              0.45
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_uv": [
+              0.535,
+              0.505
+            ],
+            "status": "BEHIND"
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083,
+            "obs_uv": [
+              0.495,
+              0.51
+            ],
+            "status": "BEHIND"
+          }
+        ]
+      },
+      "left_drum": {
+        "pt_xyz_m": [
+          119.28,
+          -51.29,
+          -436.42
+        ],
+        "behind_camera": false,
+        "max_err_px": 88.91,
+        "rms_px": 71.18,
+        "per_frame": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_uv": [
+              0.21,
+              0.63
+            ],
+            "proj_uv": [
+              0.2955,
+              0.7451
+            ],
+            "depth_m": 888.1,
+            "du_px": 78.66,
+            "dv_px": 41.45,
+            "err_px": 88.91
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_uv": [
+              0.355,
+              0.6
+            ],
+            "proj_uv": [
+              0.2976,
+              0.5747
+            ],
+            "depth_m": 998.7,
+            "du_px": -52.77,
+            "dv_px": -9.12,
+            "err_px": 53.55
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083,
+            "obs_uv": [
+              0.37,
+              0.6
+            ],
+            "proj_uv": [
+              0.3107,
+              0.4942
+            ],
+            "depth_m": 1084.6,
+            "du_px": -54.57,
+            "dv_px": -38.08,
+            "err_px": 66.54
+          }
+        ]
+      }
+    },
+    "zone2b_max_err_px": 999.0,
+    "kinematics_6_to_15p5s": {
+      "min_vz_mps": 2.25,
+      "max_vz_mps": 14.06,
+      "monotonic_climb_pass": true,
+      "max_abs_az_mps2": 10.05,
+      "seam_6p00s_vel_step_mps": 0.2526,
+      "seam_6p00s_acc_step_mps2": 0.9912,
+      "yaw_roll_untouched_zero_oscillation": true
+    }
+  },
+  "after_c2_climb": {
+    "stage1_max_delta": 0.0,
+    "foe_8p50_to_9p42s": [
+      {
+        "i": 510,
+        "t_sec": 8.5,
+        "cam_z_m": 112.18,
+        "vz_mps": 15.49,
+        "climb_deg": 20.54,
+        "foe_u": 0.3718,
+        "foe_v": 0.4191
+      },
+      {
+        "i": 525,
+        "t_sec": 8.75,
+        "cam_z_m": 116.3,
+        "vz_mps": 17.64,
+        "climb_deg": 20.06,
+        "foe_u": 0.391,
+        "foe_v": 0.4176
+      },
+      {
+        "i": 535,
+        "t_sec": 8.917,
+        "cam_z_m": 119.4,
+        "vz_mps": 19.73,
+        "climb_deg": 19.91,
+        "foe_u": 0.407,
+        "foe_v": 0.4158
+      },
+      {
+        "i": 545,
+        "t_sec": 9.083,
+        "cam_z_m": 122.9,
+        "vz_mps": 22.35,
+        "climb_deg": 19.87,
+        "foe_u": 0.4256,
+        "foe_v": 0.4134
+      },
+      {
+        "i": 555,
+        "t_sec": 9.25,
+        "cam_z_m": 126.88,
+        "vz_mps": 25.46,
+        "climb_deg": 19.87,
+        "foe_u": 0.4462,
+        "foe_v": 0.4108
+      },
+      {
+        "i": 565,
+        "t_sec": 9.417,
+        "cam_z_m": 131.41,
+        "vz_mps": 28.98,
+        "climb_deg": 19.87,
+        "foe_u": 0.4675,
+        "foe_v": 0.4092
+      }
+    ],
+    "foe_in_center_box_pass": true,
+    "zone2a_landmarks": {
+      "LeftChevron_Apex_8p75_to_9p42s": {
+        "pt_xyz_m": [
+          -142.18,
+          -80.93,
+          114.73
+        ],
+        "behind_camera": false,
+        "max_err_px": 20.19,
+        "rms_px": 15.13,
+        "per_frame": [
+          {
+            "i": 525,
+            "t_sec": 8.75,
+            "obs_uv": [
+              0.37,
+              0.25
+            ],
+            "proj_uv": [
+              0.3796,
+              0.2446
+            ],
+            "depth_m": 6.3,
+            "du_px": 8.8,
+            "dv_px": -1.95,
+            "err_px": 9.01
+          },
+          {
+            "i": 535,
+            "t_sec": 8.917,
+            "obs_uv": [
+              0.405,
+              0.335
+            ],
+            "proj_uv": [
+              0.3873,
+              0.3494
+            ],
+            "depth_m": 15.3,
+            "du_px": -16.26,
+            "dv_px": 5.18,
+            "err_px": 17.06
+          },
+          {
+            "i": 545,
+            "t_sec": 9.083,
+            "obs_uv": [
+              0.415,
+              0.37
+            ],
+            "proj_uv": [
+              0.3945,
+              0.3767
+            ],
+            "depth_m": 25.4,
+            "du_px": -18.9,
+            "dv_px": 2.41,
+            "err_px": 19.05
+          },
+          {
+            "i": 555,
+            "t_sec": 9.25,
+            "obs_uv": [
+              0.402,
+              0.39
+            ],
+            "proj_uv": [
+              0.4025,
+              0.3874
+            ],
+            "depth_m": 37.0,
+            "du_px": 0.42,
+            "dv_px": -0.95,
+            "err_px": 1.04
+          },
+          {
+            "i": 565,
+            "t_sec": 9.417,
+            "obs_uv": [
+              0.39,
+              0.405
+            ],
+            "proj_uv": [
+              0.4114,
+              0.3923
+            ],
+            "depth_m": 50.2,
+            "du_px": 19.67,
+            "dv_px": -4.59,
+            "err_px": 20.19
+          }
+        ]
+      },
+      "RightChevron_Apex_8p92_to_9p42s": {
+        "pt_xyz_m": [
+          -135.46,
+          -100.72,
+          116.27
+        ],
+        "behind_camera": false,
+        "max_err_px": 23.19,
+        "rms_px": 16.74,
+        "per_frame": [
+          {
+            "i": 535,
+            "t_sec": 8.917,
+            "obs_uv": [
+              0.84,
+              0.055
+            ],
+            "proj_uv": [
+              0.8351,
+              0.0248
+            ],
+            "depth_m": 26.1,
+            "du_px": -4.53,
+            "dv_px": -10.87,
+            "err_px": 11.77
+          },
+          {
+            "i": 545,
+            "t_sec": 9.083,
+            "obs_uv": [
+              0.715,
+              0.165
+            ],
+            "proj_uv": [
+              0.7121,
+              0.1355
+            ],
+            "depth_m": 36.4,
+            "du_px": -2.65,
+            "dv_px": -10.63,
+            "err_px": 10.96
+          },
+          {
+            "i": 555,
+            "t_sec": 9.25,
+            "obs_uv": [
+              0.635,
+              0.155
+            ],
+            "proj_uv": [
+              0.64,
+              0.2034
+            ],
+            "depth_m": 48.2,
+            "du_px": 4.56,
+            "dv_px": 17.43,
+            "err_px": 18.01
+          },
+          {
+            "i": 565,
+            "t_sec": 9.417,
+            "obs_uv": [
+              0.585,
+              0.19
+            ],
+            "proj_uv": [
+              0.5949,
+              0.2492
+            ],
+            "depth_m": 61.6,
+            "du_px": 9.14,
+            "dv_px": 21.32,
+            "err_px": 23.19
+          }
+        ]
+      },
+      "MidRightBench_Truck_8p92_to_9p42s": {
+        "pt_xyz_m": [
+          -141.44,
+          -96.31,
+          108.14
+        ],
+        "behind_camera": false,
+        "max_err_px": 10.12,
+        "rms_px": 6.21,
+        "per_frame": [
+          {
+            "i": 535,
+            "t_sec": 8.917,
+            "obs_uv": [
+              0.82,
+              0.66
+            ],
+            "proj_uv": [
+              0.8188,
+              0.6736
+            ],
+            "depth_m": 22.9,
+            "du_px": -1.15,
+            "dv_px": 4.89,
+            "err_px": 5.03
+          },
+          {
+            "i": 545,
+            "t_sec": 9.083,
+            "obs_uv": [
+              0.69,
+              0.59
+            ],
+            "proj_uv": [
+              0.6897,
+              0.5937
+            ],
+            "depth_m": 33.1,
+            "du_px": -0.27,
+            "dv_px": 1.34,
+            "err_px": 1.37
+          },
+          {
+            "i": 555,
+            "t_sec": 9.25,
+            "obs_uv": [
+              0.62,
+              0.56
+            ],
+            "proj_uv": [
+              0.6184,
+              0.5468
+            ],
+            "depth_m": 44.8,
+            "du_px": -1.45,
+            "dv_px": -4.77,
+            "err_px": 4.98
+          },
+          {
+            "i": 565,
+            "t_sec": 9.417,
+            "obs_uv": [
+              0.57,
+              0.54
+            ],
+            "proj_uv": [
+              0.5758,
+              0.5161
+            ],
+            "depth_m": 58.2,
+            "du_px": 5.31,
+            "dv_px": -8.61,
+            "err_px": 10.12
+          }
+        ]
+      }
+    },
+    "zone2a_max_err_px": 23.19,
+    "zone2a_le_35px_pass": true,
+    "zone2b_excavator_landmarks": {
+      "wheel_left": {
+        "pt_xyz_m": [
+          -414.22,
+          44.39,
+          250.8
+        ],
+        "behind_camera": false,
+        "max_err_px": 5.68,
+        "rms_px": 4.1,
+        "per_frame": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_uv": [
+              0.345,
+              0.27
+            ],
+            "proj_uv": [
+              0.3473,
+              0.2693
+            ],
+            "depth_m": 229.9,
+            "du_px": 2.09,
+            "dv_px": -0.26,
+            "err_px": 2.1
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_uv": [
+              0.37,
+              0.32
+            ],
+            "proj_uv": [
+              0.3641,
+              0.3156
+            ],
+            "depth_m": 372.9,
+            "du_px": -5.46,
+            "dv_px": -1.58,
+            "err_px": 5.68
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083,
+            "obs_uv": [
+              0.38,
+              0.345
+            ],
+            "proj_uv": [
+              0.3829,
+              0.352
+            ],
+            "depth_m": 485.9,
+            "du_px": 2.69,
+            "dv_px": 2.53,
+            "err_px": 3.69
+          }
+        ]
+      },
+      "tower_mid": {
+        "pt_xyz_m": [
+          62.78,
+          -525.63,
+          46.67
+        ],
+        "behind_camera": false,
+        "max_err_px": 37.68,
+        "rms_px": 29.33,
+        "per_frame": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_uv": [
+              0.595,
+              0.22
+            ],
+            "proj_uv": [
+              0.614,
+              0.2677
+            ],
+            "depth_m": 957.1,
+            "du_px": 17.49,
+            "dv_px": 17.15,
+            "err_px": 24.5
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_uv": [
+              0.615,
+              0.3
+            ],
+            "proj_uv": [
+              0.5752,
+              0.2748
+            ],
+            "depth_m": 1103.2,
+            "du_px": -36.58,
+            "dv_px": -9.07,
+            "err_px": 37.68
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083,
+            "obs_uv": [
+              0.535,
+              0.33
+            ],
+            "proj_uv": [
+              0.5559,
+              0.2918
+            ],
+            "depth_m": 1218.4,
+            "du_px": 19.27,
+            "dv_px": -13.74,
+            "err_px": 23.66
+          }
+        ]
+      },
+      "pivot_base": {
+        "pt_xyz_m": [
+          -322.28,
+          -153.62,
+          136.79
+        ],
+        "behind_camera": false,
+        "max_err_px": 18.69,
+        "rms_px": 17.88,
+        "per_frame": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_uv": [
+              0.575,
+              0.45
+            ],
+            "proj_uv": [
+              0.5772,
+              0.5014
+            ],
+            "depth_m": 446.6,
+            "du_px": 2.02,
+            "dv_px": 18.51,
+            "err_px": 18.62
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_uv": [
+              0.535,
+              0.505
+            ],
+            "proj_uv": [
+              0.5236,
+              0.4707
+            ],
+            "depth_m": 593.0,
+            "du_px": -10.52,
+            "dv_px": -12.36,
+            "err_px": 16.23
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083,
+            "obs_uv": [
+              0.495,
+              0.51
+            ],
+            "proj_uv": [
+              0.5065,
+              0.4672
+            ],
+            "depth_m": 707.6,
+            "du_px": 10.58,
+            "dv_px": -15.4,
+            "err_px": 18.69
+          }
+        ]
+      },
+      "left_drum": {
+        "pt_xyz_m": [
+          -554.06,
+          105.95,
+          281.82
+        ],
+        "behind_camera": false,
+        "max_err_px": 35.22,
+        "rms_px": 30.83,
+        "per_frame": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_uv": [
+              0.21,
+              0.63
+            ],
+            "proj_uv": [
+              0.2173,
+              0.681
+            ],
+            "depth_m": 81.3,
+            "du_px": 6.69,
+            "dv_px": 18.37,
+            "err_px": 19.55
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_uv": [
+              0.355,
+              0.6
+            ],
+            "proj_uv": [
+              0.334,
+              0.5187
+            ],
+            "depth_m": 225.7,
+            "du_px": -19.27,
+            "dv_px": -29.27,
+            "err_px": 35.05
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083,
+            "obs_uv": [
+              0.37,
+              0.6
+            ],
+            "proj_uv": [
+              0.374,
+              0.5027
+            ],
+            "depth_m": 339.3,
+            "du_px": 3.66,
+            "dv_px": -35.02,
+            "err_px": 35.22
+          }
+        ]
+      }
+    },
+    "zone2b_max_err_px": 37.68,
+    "kinematics_6_to_15p5s": {
+      "min_vz_mps": 12.8,
+      "max_vz_mps": 90.02,
+      "monotonic_climb_pass": true,
+      "max_abs_az_mps2": 26.98,
+      "seam_6p00s_vel_step_mps": 0.2526,
+      "seam_6p00s_acc_step_mps2": 0.9883,
+      "yaw_roll_untouched_zero_oscillation": true
+    }
+  },
+  "gates": {
+    "stage1_zero_regression_0_to_6s": true,
+    "foe_8p5_to_9p42s_in_center_box": true,
+    "zone2a_all_3_residuals_le_35px": true,
+    "monotonic_climb_no_dip": true,
+    "zone2b_excavator_residuals_converged": true
+  },
+  "all_camera_gates_pass": true
+}

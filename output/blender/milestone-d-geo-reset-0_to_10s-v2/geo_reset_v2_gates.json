@@ -1,0 +1,164 @@
+{
+  "camera_frozen": {
+    "max_loc_delta_m": 0.0,
+    "max_quat_delta": 0.0,
+    "max_lens_delta_mm": 9e-07,
+    "PASS": true
+  },
+  "multiframe_parallax": {
+    "yellow_trolley_6p25_6p50_6p70_7p20": [
+      {
+        "i": 375,
+        "t": 6.25,
+        "u": -1.768,
+        "v": 1.155,
+        "depth_m": -2.08
+      },
+      {
+        "i": 390,
+        "t": 6.5,
+        "u": 0.818,
+        "v": 0.512,
+        "depth_m": 4.32
+      },
+      {
+        "i": 402,
+        "t": 6.7,
+        "u": 0.441,
+        "v": 0.509,
+        "depth_m": 10.75
+      },
+      {
+        "i": 432,
+        "t": 7.2,
+        "u": 0.34,
+        "v": 0.439,
+        "depth_m": 31.07
+      }
+    ],
+    "yellow_trolley_PASS": true,
+    "excavator_7p15_7p38_7p60": [
+      {
+        "i": 429,
+        "t": 7.15,
+        "u": 0.653,
+        "v": 0.686,
+        "depth_m": 14.52
+      },
+      {
+        "i": 443,
+        "t": 7.38,
+        "u": 0.514,
+        "v": 0.539,
+        "depth_m": 25.82
+      },
+      {
+        "i": 456,
+        "t": 7.6,
+        "u": 0.468,
+        "v": 0.486,
+        "depth_m": 37.96
+      }
+    ],
+    "center_arm_8p15_8p28_8p55": [
+      {
+        "i": 489,
+        "t": 8.15,
+        "u": 0.614,
+        "v": 0.694,
+        "depth_m": 7.17
+      },
+      {
+        "i": 497,
+        "t": 8.28,
+        "u": 0.507,
+        "v": 0.504,
+        "depth_m": 18.03
+      },
+      {
+        "i": 513,
+        "t": 8.55,
+        "u": 0.472,
+        "v": 0.447,
+        "depth_m": 41.67
+      }
+    ],
+    "chevron_L_8p80_9p08_9p42": [
+      {
+        "i": 528,
+        "t": 8.8,
+        "u": 0.309,
+        "v": 0.691,
+        "depth_m": 36.1
+      },
+      {
+        "i": 545,
+        "t": 9.08,
+        "u": 0.375,
+        "v": 0.573,
+        "depth_m": 66.3
+      },
+      {
+        "i": 565,
+        "t": 9.42,
+        "u": 0.403,
+        "v": 0.522,
+        "depth_m": 105.76
+      }
+    ],
+    "chevron_R_8p80_9p08_9p42": [
+      {
+        "i": 528,
+        "t": 8.8,
+        "u": 0.966,
+        "v": 0.624,
+        "depth_m": 45.88
+      },
+      {
+        "i": 545,
+        "t": 9.08,
+        "u": 0.761,
+        "v": 0.546,
+        "depth_m": 76.42
+      },
+      {
+        "i": 565,
+        "t": 9.42,
+        "u": 0.654,
+        "v": 0.507,
+        "depth_m": 116.28
+      }
+    ]
+  },
+  "truck_continuity_601f": {
+    "hide_flips_in_frustum": 0,
+    "centroid_jumps_gt_1p5m": 0,
+    "window_5p80_to_6p50_min_vis": 2,
+    "window_5p80_to_6p50_max_vis": 3,
+    "PASS": true
+  },
+  "wheel_contact": {
+    "stage1_60wheels_max_err_m": 0.0,
+    "stage1_PASS": true,
+    "bench_9p08s_24wheels_max_err_m": 2.3527
+  },
+  "bvh_4x_subframe_clearance": {
+    "samples": 2401,
+    "min_dist_all_0_10s": {
+      "t_sec": 1.0,
+      "object": "GeoReset_FilteredTerrain",
+      "dist_m": 0.613
+    },
+    "min_dist_t_ge_3s": {
+      "t_sec": 8.7292,
+      "object": "S6_Chevron9p08s_LeftSlenderTruss",
+      "dist_m": 0.816
+    },
+    "PASS": false
+  },
+  "render_timing": {
+    "seq_frames": 331,
+    "seq_sec": 130.31,
+    "total_sec": 152.21
+  }
+}

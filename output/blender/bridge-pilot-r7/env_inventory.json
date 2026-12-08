@@ -1,0 +1,66 @@
+{
+  "blender_binary": "E:\\software\\blender\\blender.exe",
+  "blender_version": [
+    5,
+    3,
+    0
+  ],
+  "blender_version_string": "5.3.0",
+  "blender_build_hash": "02f0899d78e3",
+  "blender_build_date": "2026-11-10",
+  "blender_python_version": "3.13.13 (main, Sep 28 2026, 06:58:05) [MSC v.1944 64 bit (AMD64)]",
+  "blender_python_executable": "E:\\software\\blender\\5.3\\python\\bin\\python.exe",
+  "blender_numpy_version": "2.3.4",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "cpu_count": 12,
+  "cycles_backends": {
+    "OPTIX": [
+      {
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "type": "OPTIX",
+        "use": true
+      },
+      {
+        "name": "AMD Ryzen 5 7500F 6-Core Processor",
+        "type": "CPU",
+        "use": false
+      }
+    ],
+    "CUDA": [
+      {
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "type": "CUDA",
+        "use": true
+      },
+      {
+        "name": "AMD Ryzen 5 7500F 6-Core Processor",
+        "type": "CPU",
+        "use": false
+      }
+    ],
+    "HIP": [],
+    "ONEAPI": [],
+    "CPU": [
+      {
+        "name": "AMD Ryzen 5 7500F 6-Core Processor",
+        "type": "CPU",
+        "use": false
+      }
+    ]
+  },
+  "nvidia_smi": {
+    "available": true,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "driver_version": "617.14",
+        "vram_total_mib": 8188,
+        "vram_free_mib": 5475,
+        "vram_used_mib": 2475,
+        "compute_cap": "8.9"
+      }
+    ]
+  },
+  "gltf_importer_available": true,
+  "compositor_api": "compositing_node_group"
+}

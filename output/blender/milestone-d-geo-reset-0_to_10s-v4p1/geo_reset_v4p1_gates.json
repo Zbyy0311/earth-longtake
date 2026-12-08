@@ -1,0 +1,201 @@
+{
+  "camera_v4p1_surgery1_and_locks": {
+    "max_abs_yaw_rate_0_to_4p50s": 27.505,
+    "max_1s_yaw_reversal_swing": 37.667,
+    "z_3p60s_m": 47.245,
+    "colmap_7_anchors": {
+      "4.50s": 0.57,
+      "4.73s": 0.642,
+      "5.00s": 0.7,
+      "5.50s": 0.739,
+      "5.71s": 0.626,
+      "6.04s": 0.685,
+      "6.50s": 0.667
+    },
+    "front_static_colmap_anchors": {
+      "3.58s": 143.017,
+      "4.00s": 1.399,
+      "4.25s": 1.522,
+      "4.38s": 1.335
+    },
+    "n_front_static_le_3px": 3,
+    "max_cam_eval_delta_m": 0.0,
+    "max_lens_dev_mm": 5.5e-07,
+    "max_delta_vs_v4_t_ge_4p50s_m": 0.0,
+    "max_delta_vs_v3_t_ge_6p50s_m": 0.0,
+    "PASS": true
+  },
+  "fleet_kinematics_segmented_and_continuity": {
+    "hide_flips_in_frustum": 0,
+    "centroid_jumps_gt_1p8m": 0,
+    "per_truck": {
+      "HeroHaulTruck_CN171_v3": {
+        "mode": "segmented_intrinsic_time_1x_gates",
+        "seg_0_to_3s": {
+          "v_min": 26.5,
+          "v_max": 26.5,
+          "v_ratio": 1.0,
+          "max_abs_a": 0.0667
+        },
+        "seg_3p55_to_5p45s_film_timeremap_peak_v": 65.57,
+        "seg_5p5_to_10s": {
+          "v_min": 25.98,
+          "v_max": 25.99,
+          "v_ratio": 1.0001,
+          "max_abs_a": 0.1226
+        },
+        "max_abs_yaw_rate": 0.0,
+        "locked_cam_4p50s_ab_err_px": [
+          228.4,
+          2.8
+        ],
+        "PASS": true
+      },
+      "Traffic_DistLeft_0p88s": {
+        "v_min": 18.0,
+        "v_max": 18.0,
+        "v_ratio": 1.0001,
+        "max_abs_a": 0.112,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "Traffic_FgPass_3p00s": {
+        "v_min": 26.0,
+        "v_max": 26.0,
+        "v_ratio": 1.0001,
+        "max_abs_a": 0.123,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "Traffic_Oncoming1_3p87s": {
+        "v_min": 14.0,
+        "v_max": 14.0,
+        "v_ratio": 1.0001,
+        "max_abs_a": 0.061,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "Traffic_Oncoming2_4p98s": {
+        "v_min": 22.0,
+        "v_max": 22.0,
+        "v_ratio": 1.0,
+        "max_abs_a": 0.061,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "CN171_Yard_BottomLeft": {
+        "v_min": 13.66,
+        "v_max": 13.66,
+        "v_ratio": 1.0001,
+        "max_abs_a": 0.1,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "CN171_Yard_Right3rd": {
+        "v_min": 20.77,
+        "v_max": 20.77,
+        "v_ratio": 1.0001,
+        "max_abs_a": 0.094,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "CN171_Bench_Left": {
+        "v_min": 17.62,
+        "v_max": 17.62,
+        "v_ratio": 1.0001,
+        "max_abs_a": 0.112,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      },
+      "CN171_Bench_Right": {
+        "v_min": 6.0,
+        "v_max": 6.0,
+        "v_ratio": 1.0002,
+        "max_abs_a": 0.06,
+        "max_abs_yaw_rate": 0.0,
+        "PASS": true
+      }
+    },
+    "PASS": true
+  },
+  "wheel_contact_rigid_grounding": {
+    "flat_yard_60wheels_max_err_m": 0.0,
+    "bench_9p08_9p25_24wheels_max_err_m": 0.0692,
+    "PASS": true
+  },
+  "trolley_6p62s_over_hero": {
+    "hero_u_span": [
+      0.497,
+      0.649
+    ],
+    "trolley_uv": [
+      0.521,
+      0.511
+    ],
+    "PASS": true
+  },
+  "bvh_4x_subframe_incl_slag_apron": {
+    "samples": 2401,
+    "min_dist_all_0_10s": {
+      "t_sec": 1.1833,
+      "object": "GeoReset_FilteredTerrain",
+      "dist_m": 0.72
+    },
+    "min_dist_t_ge_3s": {
+      "t_sec": 8.35,
+      "object": "S6_Chevron9p08s_LeftSlenderTruss",
+      "dist_m": 1.592
+    },
+    "slag_apron_6p50_to_10p00s_min_m": {
+      "t_sec": 9.1458,
+      "dist_m": 4.351
+    },
+    "left_chevron_8p50_to_9p00s_min_m": {
+      "t_sec": 8.5,
+      "dist_m": 10.038
+    },
+    "PASS": true
+  },
+  "surgery2_slag_apron_and_zero_regression": {
+    "slag_apron_stats": {
+      "temporal_pts_kept": 5873,
+      "temporal_pts_total_in_grid": 9791,
+      "slope_like_pts": 1125,
+      "valid_2m_cells": 259,
+      "valid_cells_median_z_m": 106.5,
+      "mesh_verts": 48691,
+      "mesh_quads": 47806,
+      "mesh_spacing_m": 0.667,
+      "toe_skirt_sink_m": 3.0,
+      "micro_relief_amp_m": 0.14,
+      "bench0_max_change_m": 0.0,
+      "bench2_max_change_m": 0.0,
+      "exposed_min_horiz_dist_to_bench02_m": 5.09,
+      "exposed_min_3d_dist_to_cam_6p5_10s_m": 4.379,
+      "work_window_25_35deg_v3_pct": 4.82,
+      "work_window_25_35deg_v4p1_pct": 8.56,
+      "PASS": true
+    },
+    "chevron_9p25s": {
+      "L_bot_v": 1.035,
+      "R_bot_v": 1.097,
+      "err_px": [
+        12.8,
+        31.8
+      ]
+    },
+    "s6_fgrig_cov_pct": {
+      "9.08s": 0.0,
+      "9.25s": 0.0,
+      "9.83s": 36.91
+    },
+    "terrain_plus_slag_7p98s_elev_pct": 41.05,
+    "PASS": true
+  },
+  "ALL_HARD_GATES_PASS": true,
+  "render_timing": {
+    "seq_frames": 601,
+    "seq_sec": 184.98,
+    "total_sec": 207.25
+  }
+}

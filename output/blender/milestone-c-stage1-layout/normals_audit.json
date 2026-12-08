@@ -1,0 +1,119 @@
+{
+  "build_wall_sec": 7.266,
+  "sharp_edge_angle_deg": 35.0,
+  "unique_edges_total": 556690,
+  "unique_sharp_edges_marked": 352329,
+  "metrics": {
+    "asset_name": "HeroHaulTruck_CN171_v3",
+    "local_axes": {
+      "forward": "-Y",
+      "up": "+Z",
+      "camera_facing_right": "-X",
+      "left_ladder_side": "+X"
+    },
+    "bbox_min_m": [
+      -4.8688,
+      -13.341,
+      0.0
+    ],
+    "bbox_max_m": [
+      5.2518,
+      13.2232,
+      8.685
+    ],
+    "dimensions_m": {
+      "width_x": 10.1207,
+      "length_y": 26.5642,
+      "height_z": 8.685
+    },
+    "cab_roof_height_m": 5.98,
+    "cab_exoskeleton_height_m": 6.67,
+    "dump_canopy_height_m": 8.35,
+    "cab_to_canopy_height_ratio": 0.7162,
+    "wheel_diameter_m": 2.66,
+    "wheel_width_m": 1.44,
+    "axle_1_2_center_dist_m": 6.9,
+    "axle_1_2_clear_gap_m": 4.24,
+    "axle_1_2_gap_in_diameters": 1.594,
+    "axle_3_4_gooseneck_clear_gap_m": 2.99,
+    "axle_3_4_gap_in_diameters": 1.1241,
+    "axle_count": 6,
+    "wheel_count": 12,
+    "ground_contact_z_m": 0.0,
+    "chassis_rail_bottom_z_m": 1.83,
+    "unique_mesh_datablocks": 44,
+    "unique_vertices": 295395,
+    "unique_triangles": 567094,
+    "instanced_total_triangles": 1406086,
+    "instancing_savings_pct": 59.7
+  },
+  "topology_audit": {
+    "unique_meshes_audited": 44,
+    "unique_polygons_audited": 273143,
+    "degenerate_faces": 0,
+    "non_finite_vertices": 0,
+    "exact_lowest_vertex_z_m": 0.0,
+    "wheel_lowest_vertices_z_m": {
+      "Wheel_Axle1_FrontSteer_L": 0.0,
+      "Wheel_Axle1_FrontSteer_R": 0.0,
+      "Wheel_Axle2_TractorMid_L": 0.0,
+      "Wheel_Axle2_TractorMid_R": 0.0,
+      "Wheel_Axle3_TractorRear_L": 0.0,
+      "Wheel_Axle3_TractorRear_R": 0.0,
+      "Wheel_Axle4_TrailerFront_L": 0.0,
+      "Wheel_Axle4_TrailerFront_R": 0.0,
+      "Wheel_Axle5_TrailerMid_L": 0.0,
+      "Wheel_Axle5_TrailerMid_R": 0.0,
+      "Wheel_Axle6_TrailerRear_L": 0.0,
+      "Wheel_Axle6_TrailerRear_R": 0.0
+    },
+    "unique_wheel_mesh_datablocks": 1,
+    "ground_z_pass": true
+  },
+  "coupling_audit": {
+    "coupling_pass": true,
+    "seating_overlap_m": 0.04,
+    "seating_vertical_air_gap_m": 0.0,
+    "kingpin_engaged": true,
+    "gooseneck_overlaps_trailer_spine": true,
+    "lift_cylinders_anchored": true
+  },
+  "ladder_clearance_audit": {
+    "ladder_pass": true,
+    "ladder_inner_x_m": 4.54818,
+    "min_clearance_to_steered_tire_m": 0.38082,
+    "continuous_steering_clearance_lower_bound_m": 0.36447
+  },
+  "cycles_verification": {
+    "shot_0p00s": {
+      "shot": "0.00s_normals_fixed",
+      "backend": "OPTIX",
+      "device": "NVIDIA GeForce RTX 4060 Ti",
+      "samples": 64,
+      "wall_sec": 1.095,
+      "vram_baseline_mib": 2332,
+      "vram_peak_mib": 3359,
+      "vram_delta_mib": 1027,
+      "vram_total_mib": 8188,
+      "vram_sample_count": 14,
+      "vram_poll_ms": 75,
+      "vram_measurement_scope": "NVIDIA whole-device dedicated memory",
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\cycles_0p00s_normals_fixed_64spp.png"
+    },
+    "shot_1p76s": {
+      "shot": "1.76s_normals_fixed",
+      "backend": "OPTIX",
+      "device": "NVIDIA GeForce RTX 4060 Ti",
+      "samples": 64,
+      "wall_sec": 0.822,
+      "vram_baseline_mib": 2741,
+      "vram_peak_mib": 3203,
+      "vram_delta_mib": 462,
+      "vram_total_mib": 8188,
+      "vram_sample_count": 10,
+      "vram_poll_ms": 75,
+      "vram_measurement_scope": "NVIDIA whole-device dedicated memory",
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\cycles_1p76s_normals_fixed_64spp.png"
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "mp4_path": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\camera-solve-haul\\camera_solve_haul_4p50_to_25p25s_wireframe_compare_1k60.mp4",
+  "verify_sheet": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\camera-solve-haul\\camera_solve_mp4_decode_verify_sheet.png",
+  "stage_tag": "CamSolve v1",
+  "top_bar_height_px": 36,
+  "time_window_sec": [
+    4.5,
+    25.25
+  ],
+  "project_frame_range_exclusive": [
+    270,
+    1515
+  ],
+  "blender_frame_range_inclusive": [
+    271,
+    1515
+  ],
+  "sequence_frame_count": 1245,
+  "stream": {
+    "codec_name": "h264",
+    "width": 1024,
+    "height": 836,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/60000",
+    "duration": "20.750000",
+    "nb_frames": "1245",
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.102 libx264"
+    }
+  },
+  "decoded_frame_count": 1245,
+  "full_decode_zero_errors": true,
+  "timecode_pairing_checks": [
+    {
+      "mp4_local_frame_index": 14,
+      "project_i": 284,
+      "t_sec": 4.7333,
+      "expected_bar_timecode": "t=04.73s",
+      "blender_frame": 285,
+      "expected_movie_src_frame": 114,
+      "top_panel_timecode_encode_psnr_db": 43.27,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 120,
+      "project_i": 390,
+      "t_sec": 6.5,
+      "expected_bar_timecode": "t=06.50s",
+      "blender_frame": 391,
+      "expected_movie_src_frame": 156,
+      "top_panel_timecode_encode_psnr_db": 42.39,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 275,
+      "project_i": 545,
+      "t_sec": 9.0833,
+      "expected_bar_timecode": "t=09.08s",
+      "blender_frame": 546,
+      "expected_movie_src_frame": 218,
+      "top_panel_timecode_encode_psnr_db": 41.94,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 390,
+      "project_i": 660,
+      "t_sec": 11.0,
+      "expected_bar_timecode": "t=11.00s",
+      "blender_frame": 661,
+      "expected_movie_src_frame": 264,
+      "top_panel_timecode_encode_psnr_db": 42.94,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 480,
+      "project_i": 750,
+      "t_sec": 12.5,
+      "expected_bar_timecode": "t=12.50s",
+      "blender_frame": 751,
+      "expected_movie_src_frame": 300,
+      "top_panel_timecode_encode_psnr_db": 43.18,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 575,
+      "project_i": 845,
+      "t_sec": 14.0833,
+      "expected_bar_timecode": "t=14.08s",
+      "blender_frame": 846,
+      "expected_movie_src_frame": 338,
+      "top_panel_timecode_encode_psnr_db": 42.27,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 622,
+      "project_i": 892,
+      "t_sec": 14.8667,
+      "expected_bar_timecode": "t=14.87s",
+      "blender_frame": 893,
+      "expected_movie_src_frame": 357,
+      "top_panel_timecode_encode_psnr_db": 42.69,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 660,
+      "project_i": 930,
+      "t_sec": 15.5,
+      "expected_bar_timecode": "t=15.50s",
+      "blender_frame": 931,
+      "expected_movie_src_frame": 372,
+      "top_panel_timecode_encode_psnr_db": 44.9,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 720,
+      "project_i": 990,
+      "t_sec": 16.5,
+      "expected_bar_timecode": "t=16.50s",
+      "blender_frame": 991,
+      "expected_movie_src_frame": 396,
+      "top_panel_timecode_encode_psnr_db": 42.63,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 900,
+      "project_i": 1170,
+      "t_sec": 19.5,
+      "expected_bar_timecode": "t=19.50s",
+      "blender_frame": 1171,
+      "expected_movie_src_frame": 468,
+      "top_panel_timecode_encode_psnr_db": 45.06,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 960,
+      "project_i": 1230,
+      "t_sec": 20.5,
+      "expected_bar_timecode": "t=20.50s",
+      "blender_frame": 1231,
+      "expected_movie_src_frame": 492,
+      "top_panel_timecode_encode_psnr_db": 45.81,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 1200,
+      "project_i": 1470,
+      "t_sec": 24.5,
+      "expected_bar_timecode": "t=24.50s",
+      "blender_frame": 1471,
+      "expected_movie_src_frame": 588,
+      "top_panel_timecode_encode_psnr_db": 48.31,
+      "timecode_pairing_pass": true
+    }
+  ],
+  "checks": {
+    "codec_h264": true,
+    "pix_fmt_yuv420p": true,
+    "dimensions_1024x836_with_36px_top_bar": true,
+    "even_dimensions": true,
+    "square_pixels": true,
+    "frame_rate_60_1": true,
+    "frame_count_1245": true,
+    "duration_20p75s": true,
+    "exact_60hz_timestamps": true,
+    "full_decode_xerror": true,
+    "top_panel_timecode_pairing_below_bar_12anchors": true
+  },
+  "mp4_verify_pass": true,
+  "file_size_bytes": 29368780
+}

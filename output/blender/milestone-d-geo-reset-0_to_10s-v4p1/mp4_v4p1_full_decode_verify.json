@@ -1,0 +1,13 @@
+{
+  "stream": {
+    "width": 1024,
+    "height": 836,
+    "r_frame_rate": "60/1",
+    "duration": "10.016667",
+    "nb_frames": "601"
+  },
+  "decoded_frames": 601,
+  "min_frame_luma_mean": 50.32,
+  "file_mib": 8.51,
+  "PASS": true
+}

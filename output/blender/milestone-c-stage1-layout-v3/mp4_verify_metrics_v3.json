@@ -1,0 +1,129 @@
+{
+  "mp4_path": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout-v3\\stage1_0_to_6s_workbench_compare_v3_1k60.mp4",
+  "sequence_dir": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout-v3\\wb_seq_1k60",
+  "original_path": "E:\\workspace\\downloadworker\\downloads\\Claude纯代码建模《流浪地球》长镜头 使用 Claude Opus 5.5 和 Claude Fable 5.2 制作_#v [7713306290029645094].mp4",
+  "sequence_frame_count": 360,
+  "source_mapping": "round((output_frame_index / 60) * 24), zero-based source frame",
+  "stream": {
+    "codec_name": "h264",
+    "width": 1024,
+    "height": 800,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "duration": "6.000000",
+    "nb_frames": "360",
+    "nb_read_frames": "360"
+  },
+  "decoded_frame_count": 360,
+  "full_decode_zero_errors": true,
+  "decode_stderr": "",
+  "pairing_checks": [
+    {
+      "output_frame_number": 1,
+      "project_time_seconds": 0.0,
+      "workbench_frame": "f00001.png",
+      "expected_original_frame_zero_based": 0,
+      "expected_original_frame_one_based": 1,
+      "top_vs_expected_original_psnr_db": 43.735,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 54,
+      "project_time_seconds": 0.883333,
+      "workbench_frame": "f00054.png",
+      "expected_original_frame_zero_based": 21,
+      "expected_original_frame_one_based": 22,
+      "top_vs_expected_original_psnr_db": 43.449,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 107,
+      "project_time_seconds": 1.766667,
+      "workbench_frame": "f00107.png",
+      "expected_original_frame_zero_based": 42,
+      "expected_original_frame_one_based": 43,
+      "top_vs_expected_original_psnr_db": 43.581,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 178,
+      "project_time_seconds": 2.95,
+      "workbench_frame": "f00178.png",
+      "expected_original_frame_zero_based": 71,
+      "expected_original_frame_one_based": 72,
+      "top_vs_expected_original_psnr_db": 44.231,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 187,
+      "project_time_seconds": 3.1,
+      "workbench_frame": "f00187.png",
+      "expected_original_frame_zero_based": 74,
+      "expected_original_frame_one_based": 75,
+      "top_vs_expected_original_psnr_db": 44.382,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 217,
+      "project_time_seconds": 3.6,
+      "workbench_frame": "f00217.png",
+      "expected_original_frame_zero_based": 86,
+      "expected_original_frame_one_based": 87,
+      "top_vs_expected_original_psnr_db": 42.388,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 233,
+      "project_time_seconds": 3.866667,
+      "workbench_frame": "f00233.png",
+      "expected_original_frame_zero_based": 93,
+      "expected_original_frame_one_based": 94,
+      "top_vs_expected_original_psnr_db": 41.986,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 285,
+      "project_time_seconds": 4.733333,
+      "workbench_frame": "f00285.png",
+      "expected_original_frame_zero_based": 114,
+      "expected_original_frame_one_based": 115,
+      "top_vs_expected_original_psnr_db": 41.858,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 300,
+      "project_time_seconds": 4.983333,
+      "workbench_frame": "f00300.png",
+      "expected_original_frame_zero_based": 120,
+      "expected_original_frame_one_based": 121,
+      "top_vs_expected_original_psnr_db": 42.02,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 360,
+      "project_time_seconds": 5.983333,
+      "workbench_frame": "f00360.png",
+      "expected_original_frame_zero_based": 144,
+      "expected_original_frame_one_based": 145,
+      "top_vs_expected_original_psnr_db": 39.405,
+      "pairing_pass": true
+    }
+  ],
+  "pairing_min_psnr_db": 28.0,
+  "verify_sheet": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout-v3\\mp4_decode_verify_sheet_v3.png",
+  "checks": {
+    "codec_h264": true,
+    "pix_fmt_yuv420p": true,
+    "dimensions_1024x800": true,
+    "square_pixels": true,
+    "frame_rate_60_1": true,
+    "frame_count_360": true,
+    "duration_6_seconds": true,
+    "full_decode_xerror": true,
+    "sample_pairings": true
+  },
+  "mp4_verify_pass": true,
+  "file_size_bytes": 3829111
+}

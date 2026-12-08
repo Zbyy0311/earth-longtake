@@ -1,0 +1,23 @@
+{
+  "version": "stage1-layout-v2-r2",
+  "camera": {
+    "fade_start_sec": 0.92,
+    "fade_end_sec": 3.60,
+    "merge_sec": 5.90,
+    "channels": ["dx_h", "dy_h", "dz_h", "dyaw_deg", "dpitch_deg", "dlens_mm", "dshift_x", "dshift_y"],
+    "polynomial_coefficients_ascending": [
+      [0.0, -0.2, 0.0, 9.5, 0.09597304, -3.28924835, 0.02377152, 0.0],
+      [4.18718732, 6.50869588, 0.0, 13.1191142, 7.40425359, 55.4486912, -0.86202104, 0.0],
+      [25.1837964, -59.0784073, 0.0, 86.0345605, -49.5522093, -205.179411, 2.76908723, 0.0],
+      [-33.4153922, 58.2058253, 0.0, -128.538694, 52.2005921, 181.565421, -2.34640817, 0.0]
+    ]
+  },
+  "traffic": [
+    {"name": "Traffic_DistLeft_0p88s", "reference_frame_i": 53, "lane_x_hero_local_m": -27.0, "y_hero_local_at_reference_m": 86.0, "signed_road_speed_mps": -12.0},
+    {"name": "Traffic_FgPass_3p00s", "reference_frame_i": 180, "lane_x_hero_local_m": -15.5, "y_hero_local_at_reference_m": -6.0, "signed_road_speed_mps": 26.0},
+    {"name": "Traffic_Oncoming1_3p87s", "reference_frame_i": 232, "lane_x_hero_local_m": 17.0, "y_hero_local_at_reference_m": 0.0, "signed_road_speed_mps": 21.0},
+    {"name": "Traffic_Oncoming2_4p98s", "reference_frame_i": 299, "lane_x_hero_local_m": 16.0, "y_hero_local_at_reference_m": 14.0, "signed_road_speed_mps": 17.0}
+  ],
+  "traffic_uniform_scale": 0.501676,
+  "terrain_road_z_world_m": 45.0
+}

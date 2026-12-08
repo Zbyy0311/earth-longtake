@@ -1,0 +1,298 @@
+{
+  "tag": "calib_v1",
+  "build_sec": 13.093,
+  "calibration_config": {
+    "version": "stage1-calib-v1",
+    "enabled": true,
+    "t_merge": 5.9,
+    "tail_start": 5.2,
+    "terms": [
+      {
+        "name": "front_roller_and_plus_x_ladder_0_to_2p5s",
+        "kind": "decay",
+        "t_start": 0.0,
+        "t_end": 2.6,
+        "dx_h": 2.4,
+        "dy_h": 2.6,
+        "dz_h": 0.25,
+        "dyaw_deg": -11.5,
+        "dpitch_deg": -2.6,
+        "dlens_mm": -2.2
+      },
+      {
+        "name": "ultra_close_flank_loom_0p88_to_2p73s",
+        "kind": "asym_bump",
+        "t_center": 1.65,
+        "hw_left": 1.55,
+        "hw_right": 1.65,
+        "dx_h": 2.4,
+        "dy_h": 1.0,
+        "dz_h": 0.1,
+        "dyaw_deg": -3.5,
+        "dpitch_deg": -0.8,
+        "dlens_mm": 2.2
+      },
+      {
+        "name": "takeoff_upper_middle_4p73_to_5p50s",
+        "kind": "asym_bump",
+        "t_center": 4.95,
+        "hw_left": 1.2,
+        "hw_right": 0.95,
+        "dx_h": 0.0,
+        "dy_h": 0.0,
+        "dz_h": 3.2,
+        "dyaw_deg": -1.2,
+        "dpitch_deg": -4.2,
+        "dlens_mm": 0.0
+      }
+    ]
+  },
+  "wheel_audit": {
+    "wheel_count": 12,
+    "tire_radius_local_m": 1.33,
+    "total_arc_length_local_m": 208.9898,
+    "total_revolutions": 25.0088,
+    "max_angle_err_rad": 0.0,
+    "max_cycloid_fwd_err_m": 0.000102,
+    "slip_samples": [
+      {
+        "frame_i": 10,
+        "pivot": "PivotSpin_Axle1_FrontSteer_L",
+        "dtheta_rad": 0.437703,
+        "expected_dtheta_rad": 0.437703,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.000102
+      },
+      {
+        "frame_i": 10,
+        "pivot": "PivotSpin_Axle1_FrontSteer_R",
+        "dtheta_rad": 0.437703,
+        "expected_dtheta_rad": 0.437703,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.000102
+      },
+      {
+        "frame_i": 10,
+        "pivot": "PivotSpin_Axle6_TrailerRear_R",
+        "dtheta_rad": 0.437703,
+        "expected_dtheta_rad": 0.437703,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.0001
+      },
+      {
+        "frame_i": 106,
+        "pivot": "PivotSpin_Axle1_FrontSteer_L",
+        "dtheta_rad": 0.437702,
+        "expected_dtheta_rad": 0.437702,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.0
+      },
+      {
+        "frame_i": 106,
+        "pivot": "PivotSpin_Axle1_FrontSteer_R",
+        "dtheta_rad": 0.437702,
+        "expected_dtheta_rad": 0.437702,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 4e-06
+      },
+      {
+        "frame_i": 106,
+        "pivot": "PivotSpin_Axle6_TrailerRear_R",
+        "dtheta_rad": 0.437702,
+        "expected_dtheta_rad": 0.437702,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.0
+      }
+    ],
+    "wheel_slip_pass": true
+  },
+  "anchor_framing": {
+    "0p00s": {
+      "t": 0.0,
+      "frame_i": 0,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.1153,
+          1.0065
+        ],
+        "v_range": [
+          0.1172,
+          1.5276
+        ],
+        "u_in_frame_pct": 90.4
+      },
+      "front_roller_uv": {
+        "u_range": [
+          0.148,
+          0.9494
+        ],
+        "v_range": [
+          0.5003,
+          0.9412
+        ],
+        "u_in_frame_pct": 100.0
+      },
+      "left_ladder_uv": {
+        "u_range": [
+          0.7628,
+          1.0065
+        ],
+        "v_range": [
+          0.3662,
+          1.3804
+        ],
+        "u_in_frame_pct": 63.1
+      }
+    },
+    "0p88s": {
+      "t": 0.88,
+      "frame_i": 53,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.0521,
+          0.8555
+        ],
+        "v_range": [
+          0.1096,
+          1.4565
+        ],
+        "u_in_frame_pct": 95.8
+      }
+    },
+    "1p76s": {
+      "t": 1.76,
+      "frame_i": 106,
+      "hero_bbox_uv": {
+        "u_range": [
+          -0.0568,
+          1.2074
+        ],
+        "v_range": [
+          -0.0533,
+          1.413
+        ],
+        "u_in_frame_pct": 76.8
+      }
+    },
+    "2p73s": {
+      "t": 2.73,
+      "frame_i": 164,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.0802,
+          1.0399
+        ],
+        "v_range": [
+          0.137,
+          1.0495
+        ],
+        "u_in_frame_pct": 99.8
+      }
+    },
+    "3p60s": {
+      "t": 3.6,
+      "frame_i": 216,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.022,
+          0.753
+        ],
+        "v_range": [
+          0.2437,
+          0.8755
+        ],
+        "u_in_frame_pct": 100.0
+      }
+    },
+    "4p73s": {
+      "t": 4.73,
+      "frame_i": 284,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.2978,
+          0.6062
+        ],
+        "v_range": [
+          0.4167,
+          0.7598
+        ],
+        "u_in_frame_pct": 100.0
+      }
+    }
+  },
+  "frozen_6_to_54p25s_zero_regression": {
+    "checked_frame_range": [
+      360,
+      3255
+    ],
+    "checked_frame_count": 2895,
+    "checked_scene_camera_entries": 3064,
+    "max_abs_location_diff": 0.0,
+    "max_abs_quaternion_diff": 0.0,
+    "max_abs_lens_diff": 0.0,
+    "max_abs_shift_diff": 0.0,
+    "zero_regression_pass": true
+  },
+  "kinematics_0_to_6s": {
+    "max_speed_mps": 36.168,
+    "max_accel_mps2": 45.51,
+    "min_vz_mps": -0.064,
+    "max_abs_az_mps2": 27.438,
+    "max_abs_yaw_rate_dps": 32.175,
+    "max_abs_yaw_accel_dps2": 102.79,
+    "max_abs_pitch_rate_dps": 24.408,
+    "max_abs_pitch_accel_dps2": 68.03,
+    "max_abs_roll_deg": 0.0,
+    "max_abs_roll_rate_dps": 0.0009,
+    "max_abs_lens_rate_mmps": 10.578,
+    "yaw_sign_flips_0_to_3p6s": 0,
+    "c1_seam_at_6p00s": {
+      "vel_jump_mps": 0.252629,
+      "yaw_rate_jump_dps": 0.014868,
+      "pitch_rate_jump_dps": 0.086201,
+      "lens_rate_jump_mmps": 0.005766
+    },
+    "kinematics_pass": true
+  },
+  "bvhtree_camera_sweep_0_to_6s": {
+    "frames_audited": 360,
+    "safety_radius_world_m": 0.25,
+    "min_clearance_hero_world_m": 2.2625,
+    "min_clearance_hero_detail": {
+      "frame_i": 72,
+      "t": 1.2,
+      "dist_world_m": 2.2625,
+      "dist_hero_local_m": 4.51,
+      "nearest_hero_local": [
+        -4.4,
+        -13.025,
+        2.277
+      ],
+      "cam_hero_local": [
+        -7.648,
+        -16.03,
+        1.402
+      ]
+    },
+    "min_clearance_convoy_world_m": 2.8601,
+    "min_clearance_convoy_detail": {
+      "subject": "haul__HaulTraffic-4",
+      "frame_i": 167,
+      "t": 2.783,
+      "dist_world_m": 2.8601
+    },
+    "subframe_ray_hits_hero": 0,
+    "subframe_ray_hits_convoy": 0,
+    "near_clip_corner_hits": 0,
+    "bvhtree_anti_clipping_pass": true
+  },
+  "overlay_raw_pngs": {
+    "0p00s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_calib_v1\\wb_0p00s.png",
+    "0p88s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_calib_v1\\wb_0p88s.png",
+    "1p76s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_calib_v1\\wb_1p76s.png",
+    "2p73s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_calib_v1\\wb_2p73s.png",
+    "3p60s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_calib_v1\\wb_3p60s.png",
+    "4p73s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_calib_v1\\wb_4p73s.png"
+  },
+  "all_gates_pass": true
+}

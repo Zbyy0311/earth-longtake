@@ -1,0 +1,149 @@
+{
+  "mp4_path": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-zone2a-v2r\\zone2a_v2r_5p00_to_11p50s_workbench_compare_1k60.mp4",
+  "verify_sheet": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-zone2a-v2r\\zone2a_v2r_mp4_decode_verify_sheet.png",
+  "stage_tag": "Zone 2A v2r",
+  "top_bar_height_px": 36,
+  "time_window_sec": [
+    5.0,
+    11.5
+  ],
+  "sequence_frame_count": 390,
+  "stream": {
+    "codec_name": "h264",
+    "width": 1024,
+    "height": 836,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/60000",
+    "duration": "6.500000",
+    "nb_frames": "390",
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.1.102 libx264"
+    }
+  },
+  "decoded_frame_count": 390,
+  "full_decode_zero_errors": true,
+  "note_on_psnr": "Top-panel PSNR crops y=36..435 (below the independent 36px top timecode bar) to verify zero occlusion & exact film frame sync.",
+  "timecode_pairing_checks": [
+    {
+      "mp4_local_frame_index": 0,
+      "project_i": 300,
+      "t_sec": 5.0,
+      "expected_bar_timecode": "t=05.00s",
+      "blender_frame": 301,
+      "expected_movie_src_frame": 120,
+      "top_panel_timecode_encode_psnr_db": 44.88,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 150,
+      "project_i": 450,
+      "t_sec": 7.5,
+      "expected_bar_timecode": "t=07.50s",
+      "blender_frame": 451,
+      "expected_movie_src_frame": 180,
+      "top_panel_timecode_encode_psnr_db": 43.69,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 210,
+      "project_i": 510,
+      "t_sec": 8.5,
+      "expected_bar_timecode": "t=08.50s",
+      "blender_frame": 511,
+      "expected_movie_src_frame": 204,
+      "top_panel_timecode_encode_psnr_db": 42.48,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 245,
+      "project_i": 545,
+      "t_sec": 9.0833,
+      "expected_bar_timecode": "t=09.08s",
+      "blender_frame": 546,
+      "expected_movie_src_frame": 218,
+      "top_panel_timecode_encode_psnr_db": 41.97,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 255,
+      "project_i": 555,
+      "t_sec": 9.25,
+      "expected_bar_timecode": "t=09.25s",
+      "blender_frame": 556,
+      "expected_movie_src_frame": 222,
+      "top_panel_timecode_encode_psnr_db": 43.55,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 270,
+      "project_i": 570,
+      "t_sec": 9.5,
+      "expected_bar_timecode": "t=09.50s",
+      "blender_frame": 571,
+      "expected_movie_src_frame": 228,
+      "top_panel_timecode_encode_psnr_db": 43.55,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 312,
+      "project_i": 612,
+      "t_sec": 10.2,
+      "expected_bar_timecode": "t=10.20s",
+      "blender_frame": 613,
+      "expected_movie_src_frame": 245,
+      "top_panel_timecode_encode_psnr_db": 44.15,
+      "timecode_pairing_pass": true
+    },
+    {
+      "mp4_local_frame_index": 360,
+      "project_i": 660,
+      "t_sec": 11.0,
+      "expected_bar_timecode": "t=11.00s",
+      "blender_frame": 661,
+      "expected_movie_src_frame": 264,
+      "top_panel_timecode_encode_psnr_db": 43.4,
+      "timecode_pairing_pass": true
+    }
+  ],
+  "checks": {
+    "codec_h264": true,
+    "pix_fmt_yuv420p": true,
+    "dimensions_1024x836_with_36px_top_bar": true,
+    "even_dimensions": true,
+    "square_pixels": true,
+    "frame_rate_60_1": true,
+    "frame_count_390": true,
+    "duration_6p50s": true,
+    "exact_60hz_timestamps": true,
+    "full_decode_xerror": true,
+    "top_panel_timecode_pairing_below_bar": true
+  },
+  "mp4_verify_pass": true,
+  "file_size_bytes": 4943973
+}

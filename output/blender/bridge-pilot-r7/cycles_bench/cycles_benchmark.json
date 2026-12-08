@@ -1,0 +1,168 @@
+{
+  "blend": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\pilot1_haul.blend",
+  "representative_frame": 931,
+  "representative_time_sec": 15.5,
+  "scene_triangles_approx": 2020373,
+  "warmup": {
+    "label": "warmup_optix_16spp",
+    "backend": "OPTIX",
+    "active_devices": [
+      "NVIDIA GeForce RTX 4060 Ti (OPTIX)"
+    ],
+    "samples": 16,
+    "adaptive_sampling": true,
+    "denoiser": "OPTIX",
+    "resolution": [
+      1024,
+      400
+    ],
+    "frame": 931,
+    "wall_sec": 1.253,
+    "vram_baseline_mib": 2534,
+    "vram_peak_mib": 3647,
+    "vram_delta_mib": 1113,
+    "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\cycles_bench\\cycles_warmup_optix_16spp_f00931.png"
+  },
+  "benchmarks": [
+    {
+      "label": "optix_32spp_optix",
+      "backend": "OPTIX",
+      "active_devices": [
+        "NVIDIA GeForce RTX 4060 Ti (OPTIX)"
+      ],
+      "samples": 32,
+      "adaptive_sampling": true,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        400
+      ],
+      "frame": 931,
+      "wall_sec": 0.673,
+      "vram_baseline_mib": 2889,
+      "vram_peak_mib": 3529,
+      "vram_delta_mib": 640,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\cycles_bench\\cycles_optix_32spp_optix_f00931.png"
+    },
+    {
+      "label": "optix_64spp_optix",
+      "backend": "OPTIX",
+      "active_devices": [
+        "NVIDIA GeForce RTX 4060 Ti (OPTIX)"
+      ],
+      "samples": 64,
+      "adaptive_sampling": true,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        400
+      ],
+      "frame": 931,
+      "wall_sec": 0.759,
+      "vram_baseline_mib": 3021,
+      "vram_peak_mib": 3608,
+      "vram_delta_mib": 587,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\cycles_bench\\cycles_optix_64spp_optix_f00931.png"
+    },
+    {
+      "label": "optix_64spp_oidn",
+      "backend": "OPTIX",
+      "active_devices": [
+        "NVIDIA GeForce RTX 4060 Ti (OPTIX)"
+      ],
+      "samples": 64,
+      "adaptive_sampling": true,
+      "denoiser": "OPENIMAGEDENOISE",
+      "resolution": [
+        1024,
+        400
+      ],
+      "frame": 931,
+      "wall_sec": 2.005,
+      "vram_baseline_mib": 3009,
+      "vram_peak_mib": 3604,
+      "vram_delta_mib": 595,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\cycles_bench\\cycles_optix_64spp_oidn_f00931.png"
+    },
+    {
+      "label": "optix_128spp_oidn",
+      "backend": "OPTIX",
+      "active_devices": [
+        "NVIDIA GeForce RTX 4060 Ti (OPTIX)"
+      ],
+      "samples": 128,
+      "adaptive_sampling": true,
+      "denoiser": "OPENIMAGEDENOISE",
+      "resolution": [
+        1024,
+        400
+      ],
+      "frame": 931,
+      "wall_sec": 1.909,
+      "vram_baseline_mib": 2953,
+      "vram_peak_mib": 3549,
+      "vram_delta_mib": 596,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\cycles_bench\\cycles_optix_128spp_oidn_f00931.png"
+    },
+    {
+      "label": "cuda_64spp_oidn",
+      "backend": "CUDA",
+      "active_devices": [
+        "NVIDIA GeForce RTX 4060 Ti (CUDA)"
+      ],
+      "samples": 64,
+      "adaptive_sampling": true,
+      "denoiser": "OPENIMAGEDENOISE",
+      "resolution": [
+        1024,
+        400
+      ],
+      "frame": 931,
+      "wall_sec": 2.892,
+      "vram_baseline_mib": 2924,
+      "vram_peak_mib": 3511,
+      "vram_delta_mib": 587,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\cycles_bench\\cycles_cuda_64spp_oidn_f00931.png"
+    },
+    {
+      "label": "cpu_32spp_oidn",
+      "backend": "CPU",
+      "active_devices": [
+        "CPU"
+      ],
+      "samples": 32,
+      "adaptive_sampling": true,
+      "denoiser": "OPENIMAGEDENOISE",
+      "resolution": [
+        1024,
+        400
+      ],
+      "frame": 931,
+      "wall_sec": 7.278,
+      "vram_baseline_mib": 2919,
+      "vram_peak_mib": 2950,
+      "vram_delta_mib": 31,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\cycles_bench\\cycles_cpu_32spp_oidn_f00931.png"
+    },
+    {
+      "label": "optix_64spp_oidn_1920x750",
+      "backend": "OPTIX",
+      "active_devices": [
+        "NVIDIA GeForce RTX 4060 Ti (OPTIX)"
+      ],
+      "samples": 64,
+      "adaptive_sampling": true,
+      "denoiser": "OPENIMAGEDENOISE",
+      "resolution": [
+        1920,
+        750
+      ],
+      "frame": 931,
+      "wall_sec": 6.025,
+      "vram_baseline_mib": 2944,
+      "vram_peak_mib": 3616,
+      "vram_delta_mib": 672,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\bridge-pilot-r7\\cycles_bench\\cycles_optix_64spp_oidn_1920x750_f00931.png"
+    }
+  ]
+}

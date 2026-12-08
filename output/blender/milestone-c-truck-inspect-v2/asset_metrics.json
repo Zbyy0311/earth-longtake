@@ -1,0 +1,116 @@
+{
+  "metrics": {
+    "asset_name": "HeroHaulTruck_CN171_v2",
+    "local_axes": {
+      "forward": "-Y",
+      "up": "+Z",
+      "camera_facing_right": "-X",
+      "left_ladder_side": "+X"
+    },
+    "bbox_min_m": [
+      -4.815,
+      -13.3458,
+      0.0007
+    ],
+    "bbox_max_m": [
+      4.815,
+      13.2428,
+      8.685
+    ],
+    "dimensions_m": {
+      "width_x": 9.63,
+      "length_y": 26.5886,
+      "height_z": 8.6843
+    },
+    "cab_roof_height_m": 5.98,
+    "cab_exoskeleton_height_m": 6.67,
+    "dump_canopy_height_m": 8.35,
+    "cab_to_canopy_height_ratio": 0.7162,
+    "wheel_diameter_m": 2.66,
+    "wheel_width_m": 1.44,
+    "axle_1_2_center_dist_m": 6.9,
+    "axle_1_2_clear_gap_m": 4.24,
+    "axle_1_2_gap_in_diameters": 1.594,
+    "axle_3_4_gooseneck_clear_gap_m": 2.99,
+    "axle_3_4_gap_in_diameters": 1.1241,
+    "axle_count": 6,
+    "wheel_count": 12,
+    "ground_contact_z_m": 0.00069,
+    "chassis_rail_bottom_z_m": 1.83,
+    "unique_mesh_datablocks": 9,
+    "unique_vertices": 51581,
+    "unique_triangles": 96398,
+    "instanced_total_triangles": 232750,
+    "instancing_savings_pct": 58.6
+  },
+  "topology_audit": {
+    "unique_meshes_audited": 9,
+    "unique_polygons_audited": 42385,
+    "degenerate_faces": 0,
+    "non_finite_vertices": 0,
+    "exact_lowest_vertex_z_m": 0.00069,
+    "ground_z_pass": true
+  },
+  "cycles_standalone_benchmark": {
+    "shot_0p00s": {
+      "shot": "0.00s_inspect",
+      "backend": "OPTIX (RTX 4060 Ti)",
+      "samples": 64,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        400
+      ],
+      "wall_sec": 0.936,
+      "vram_baseline_mib": 2647,
+      "vram_peak_mib": 3479,
+      "vram_delta_mib": 832,
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\cycles_0p00s_front_roller_ladder_64spp.png"
+    },
+    "shot_1p76s": {
+      "shot": "1.76s",
+      "backend": "OPTIX (RTX 4060 Ti)",
+      "samples": 64,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        400
+      ],
+      "wall_sec": 0.754,
+      "vram_baseline_mib": 3051,
+      "vram_peak_mib": 3479,
+      "vram_delta_mib": 428,
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\cycles_1p76s_cab_closeup_64spp.png"
+    }
+  },
+  "blend_file": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\hero_haul_truck_v2.blend",
+  "raw_views": {
+    "whitebox": {
+      "front": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\wb_front.png",
+      "side": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\wb_side.png",
+      "top": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\wb_top.png",
+      "persp34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\wb_persp34.png",
+      "rear34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\wb_rear34.png"
+    },
+    "part_color": {
+      "front": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\part_front.png",
+      "side": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\part_side.png",
+      "top": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\part_top.png",
+      "persp34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\part_persp34.png",
+      "rear34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\part_rear34.png"
+    },
+    "wireframe": {
+      "persp34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\wire_persp34.png",
+      "side": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\wire_side.png",
+      "rear34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\wire_rear34.png"
+    },
+    "movie_cam_sim": {
+      "0.00s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\cam_sim_0p00s.png",
+      "0.88s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\cam_sim_0p88s.png",
+      "1.76s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\cam_sim_1p76s.png",
+      "3.60s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\cam_sim_3p60s.png"
+    },
+    "truck_3p60s_rgba": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\truck_3p60s_rgba.png",
+    "truck_side_ortho_rgba": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v2\\raw_views\\truck_side_ortho_rgba.png"
+  }
+}

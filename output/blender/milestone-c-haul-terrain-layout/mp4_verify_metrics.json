@@ -1,0 +1,114 @@
+{
+  "mp4_path": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-haul-terrain-layout\\haul_0_to_25p25s_workbench_compare_1k60.mp4",
+  "sequence_frame_count": 1515,
+  "stream": {
+    "codec_name": "h264",
+    "width": 1024,
+    "height": 800,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "duration": "25.250000",
+    "nb_frames": "1515",
+    "nb_read_frames": "1515"
+  },
+  "decoded_frame_count": 1515,
+  "full_decode_zero_errors": true,
+  "pairing_checks": [
+    {
+      "output_frame_number": 54,
+      "project_time_seconds": 0.883333,
+      "workbench_frame": "f00054.png",
+      "expected_original_frame_zero_based": 21,
+      "top_vs_expected_original_psnr_db": 43.481,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 285,
+      "project_time_seconds": 4.733333,
+      "workbench_frame": "f00285.png",
+      "expected_original_frame_zero_based": 114,
+      "top_vs_expected_original_psnr_db": 41.627,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 331,
+      "project_time_seconds": 5.5,
+      "workbench_frame": "f00331.png",
+      "expected_original_frame_zero_based": 132,
+      "top_vs_expected_original_psnr_db": 41.554,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 546,
+      "project_time_seconds": 9.083333,
+      "workbench_frame": "f00546.png",
+      "expected_original_frame_zero_based": 218,
+      "top_vs_expected_original_psnr_db": 40.895,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 751,
+      "project_time_seconds": 12.5,
+      "workbench_frame": "f00751.png",
+      "expected_original_frame_zero_based": 300,
+      "top_vs_expected_original_psnr_db": 41.623,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 846,
+      "project_time_seconds": 14.083333,
+      "workbench_frame": "f00846.png",
+      "expected_original_frame_zero_based": 338,
+      "top_vs_expected_original_psnr_db": 40.747,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 931,
+      "project_time_seconds": 15.5,
+      "workbench_frame": "f00931.png",
+      "expected_original_frame_zero_based": 372,
+      "top_vs_expected_original_psnr_db": 42.336,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 991,
+      "project_time_seconds": 16.5,
+      "workbench_frame": "f00991.png",
+      "expected_original_frame_zero_based": 396,
+      "top_vs_expected_original_psnr_db": 41.722,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 1231,
+      "project_time_seconds": 20.5,
+      "workbench_frame": "f01231.png",
+      "expected_original_frame_zero_based": 492,
+      "top_vs_expected_original_psnr_db": 42.517,
+      "pairing_pass": true
+    },
+    {
+      "output_frame_number": 1471,
+      "project_time_seconds": 24.5,
+      "workbench_frame": "f01471.png",
+      "expected_original_frame_zero_based": 588,
+      "top_vs_expected_original_psnr_db": 44.647,
+      "pairing_pass": true
+    }
+  ],
+  "verify_sheet": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-haul-terrain-layout\\mp4_decode_verify_sheet.png",
+  "checks": {
+    "codec_h264": true,
+    "pix_fmt_yuv420p": true,
+    "dimensions_1024x800": true,
+    "square_pixels": true,
+    "frame_rate_60_1": true,
+    "frame_count_1515": true,
+    "duration_25p25s": true,
+    "full_decode_xerror": true,
+    "sample_pairings": true
+  },
+  "mp4_verify_pass": true,
+  "file_size_bytes": 15492136
+}

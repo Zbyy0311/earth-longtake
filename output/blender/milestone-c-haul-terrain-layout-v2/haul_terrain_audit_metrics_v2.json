@@ -1,0 +1,2401 @@
+{
+  "mode": "full",
+  "camera_source_files": [
+    "output/blender/milestone-c-stage1-layout-v3/calibrated_camera_v3_0_to_6s.json",
+    "output/bridge/v2-full-cam-r7/layout_timeline.json"
+  ],
+  "legacy_glb_imported": false,
+  "camera_freeze_audit": {
+    "checked_frame_count": 1575,
+    "frame_range_exclusive": [
+      0,
+      1575
+    ],
+    "max_json_delta_v3_0_to_6s": 0.0,
+    "max_json_delta_bridge_6_to_26p25s": 0.0,
+    "max_blender_key_float32_delta": 0.0,
+    "key_count_time_and_linear_interpolation_pass": true,
+    "max_blender_eval_loc_err_m": 0.00013301194259077623,
+    "max_blender_eval_quat_err": 2.9797515899154803e-08,
+    "max_blender_eval_lens_err_mm": 9.534667952948439e-07,
+    "max_blender_eval_delta_by_channel": {
+      "location": 0.00012169687488494674,
+      "quaternion_wxyz": 2.9797515899154803e-08,
+      "lens": 9.534667952948439e-07,
+      "shift_x": 1.8006121454972046e-09,
+      "shift_y": 0.0,
+      "clip_start": 7.444381722176985e-09,
+      "clip_end": 0.00023750000036670826
+    },
+    "max_blender_eval_float32_delta_by_channel": {
+      "location": 0.0,
+      "quaternion_wxyz": 0.0,
+      "lens": 0.0,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "clip_start": 0.0,
+      "clip_end": 0.0
+    },
+    "camera_freeze_pass": true
+  },
+  "terrain_continuity": {
+    "mesh_name": "Haul_UnifiedPitTerrain",
+    "grid_s_count": 1594,
+    "grid_n_count": 638,
+    "vertex_count": 1016972,
+    "quad_count": 1014741,
+    "triangle_count": 2029482,
+    "z_min_m": 40.0,
+    "z_max_m": 613.5921073586117,
+    "near_mid_corridor_max_ds_m": 2.0920502092051265,
+    "near_mid_corridor_max_dn_m": 1.942675159235705,
+    "near_mid_corridor_s_range_m": [
+      -220,
+      1950
+    ],
+    "near_mid_corridor_n_range_m": [
+      -380,
+      160
+    ],
+    "bench_tread_fraction": 0.86,
+    "smooth_shading": true,
+    "display_color_domain": "POINT",
+    "single_connected_sheet": true
+  },
+  "stage1_ground_contact_audit": {
+    "sampled_frame_count": 361,
+    "wheel_count": 60,
+    "total_wheel_contact_checks": 21660,
+    "misses": 0,
+    "threshold_m": 0.005,
+    "road_datum_z_m": 45.0,
+    "max_abs_terrain_vs_datum_m": 0.0,
+    "global_max_abs_err_m": 0.0,
+    "worst_contact": {
+      "project_i": 0,
+      "truck": "HeroHaulTruck_CN171_v3",
+      "wheel": "PivotSpin_Axle1_FrontSteer_R",
+      "wheel_bottom_z_m": 45.0,
+      "terrain_z_m": 45.0
+    },
+    "trucks": {
+      "HeroHaulTruck_CN171_v3": {
+        "wheel_count": 12,
+        "max_abs_err_m": 0.0,
+        "min_signed_dz_m": 0.0,
+        "max_signed_dz_m": 0.0,
+        "misses": 0
+      },
+      "Traffic_DistLeft_0p88s": {
+        "wheel_count": 12,
+        "max_abs_err_m": 0.0,
+        "min_signed_dz_m": 0.0,
+        "max_signed_dz_m": 0.0,
+        "misses": 0
+      },
+      "Traffic_FgPass_3p00s": {
+        "wheel_count": 12,
+        "max_abs_err_m": 0.0,
+        "min_signed_dz_m": 0.0,
+        "max_signed_dz_m": 0.0,
+        "misses": 0
+      },
+      "Traffic_Oncoming1_3p87s": {
+        "wheel_count": 12,
+        "max_abs_err_m": 0.0,
+        "min_signed_dz_m": 0.0,
+        "max_signed_dz_m": 0.0,
+        "misses": 0
+      },
+      "Traffic_Oncoming2_4p98s": {
+        "wheel_count": 12,
+        "max_abs_err_m": 0.0,
+        "min_signed_dz_m": 0.0,
+        "max_signed_dz_m": 0.0,
+        "misses": 0
+      }
+    },
+    "stage1_ground_contact_pass": true
+  },
+  "full_bvh_clearance_audit": {
+    "frame_range_exclusive": [
+      0,
+      1515
+    ],
+    "substeps_per_frame": 4,
+    "total_subsamples": 6060,
+    "total_subframe_ray_hits": 0,
+    "total_near_clip_corner_hits": 0,
+    "total_small_gap_hits": 0,
+    "small_gap_epsilon_m": 0.001,
+    "full_span_fleet_sweep": [
+      "HeroHaulTruck_CN171_v3",
+      "Traffic_DistLeft_0p88s",
+      "Traffic_FgPass_3p00s",
+      "Traffic_Oncoming1_3p87s",
+      "Traffic_Oncoming2_4p98s"
+    ],
+    "clearance_14p67s_overhang_m": 41.056556701660156,
+    "clearance_14p87s_overhang_m": 53.335811614990234,
+    "corridor_19p50_to_22p50s_min_clearance_m": 39.939170837402344,
+    "corridor_19p50_to_22p50s_min_at_i": 1208.75,
+    "corridor_19p50_to_22p50s_min_object": "Block_Z3_CanyonCrossing_20p50s",
+    "corridor_gate_gt_6m_pass": true,
+    "structure_clearance_windows": {
+      "foreground_bridge_12p50s": {
+        "object": "Block_Z3_FgBridgeDeck_12p50s",
+        "frame_range_inclusive": [
+          750,
+          750
+        ],
+        "threshold_m": 20.0,
+        "clearance_gt_threshold": true,
+        "sample_count": 1,
+        "minimum_camera_to_bvh_m": 51.61946105957031,
+        "maximum_camera_to_bvh_m": 51.61946105957031,
+        "min_at_i": 750.0,
+        "max_at_i": 750.0,
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0
+      },
+      "overhang_close_pass": {
+        "object": "Block_Z3_UpperOverhang_14p67_14p87s",
+        "frame_range_inclusive": [
+          845,
+          892
+        ],
+        "threshold_m": 6.0,
+        "clearance_gt_threshold": true,
+        "sample_count": 189,
+        "minimum_camera_to_bvh_m": 8.074911117553711,
+        "maximum_camera_to_bvh_m": 53.335811614990234,
+        "min_at_i": 849.0,
+        "max_at_i": 892.0,
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0
+      },
+      "triple_wheel_bridge": {
+        "object": "Block_Z3_BucketWheelBridgeAndTransfer",
+        "frame_range_inclusive": [
+          930,
+          990
+        ],
+        "threshold_m": 12.0,
+        "clearance_gt_threshold": true,
+        "sample_count": 241,
+        "minimum_camera_to_bvh_m": 41.169986724853516,
+        "maximum_camera_to_bvh_m": 63.207191467285156,
+        "min_at_i": 930.0,
+        "max_at_i": 947.5,
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0
+      },
+      "distant_pylon_22_to_25s": {
+        "object": "Block_Z3_DistantEnginePylon_24p50s",
+        "frame_range_inclusive": [
+          1320,
+          1500
+        ],
+        "threshold_m": 60.0,
+        "clearance_gt_threshold": true,
+        "sample_count": 721,
+        "minimum_camera_to_bvh_m": 64.16242980957031,
+        "maximum_camera_to_bvh_m": 846.2772216796875,
+        "min_at_i": 1342.0,
+        "max_at_i": 1500.0,
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0
+      }
+    },
+    "key_frame_clearances": {
+      "0p88s": {
+        "i": 53,
+        "t_sec": 0.8833333333333333,
+        "nearest_world_m": 0.6177978515625,
+        "nearest_object": "Haul_UnifiedPitTerrain",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 0.6177978515625,
+          "Block_Z1_LeftGantryMasts": 40.022674560546875,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 50.09379577636719,
+          "Block_Z2_VChevronConveyors_9s": 118.49500274658203,
+          "Block_Z2_PitFloorComplex_11s": 220.82933044433594,
+          "Block_Z2_ConvoyEarly_01": 69.8536148071289,
+          "Block_Z2_ConvoyEarly_02": 115.00884246826172,
+          "Block_Z2_ConvoyEarly_03": 93.58055877685547,
+          "Block_Z2_ConvoyEarly_04": 141.97686767578125,
+          "Block_Z2_ConvoyEarly_05": 123.2779312133789,
+          "Block_Z2_ConvoyEarly_06": 147.90924072265625,
+          "Block_Z2_ConvoyEarly_07": 175.12814331054688,
+          "Block_Z2_ConvoyPitFloor_08": 278.403564453125,
+          "Block_Z2_ConvoyPitFloor_09": 293.1787414550781,
+          "Block_Z2_ConvoyPitFloor_10": 297.0220947265625,
+          "Block_Z2_ConvoyPitFloor_11": 315.87298583984375,
+          "Block_Z2_ConvoyPitFloor_12": 323.4407043457031,
+          "Block_Z2_ConvoyPitFloor_13": 341.5018310546875,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 512.1720581054688,
+          "Block_Z3_FgBridgeDeck_12p50s": 598.3738403320312,
+          "Block_Z3_FgRotaryDrive_12p50s": 585.0578002929688,
+          "Block_Z3_RotaryPedestal_14s": 789.3643188476562,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 834.1259155273438,
+          "Block_Z3_OverhangAbutment": 832.7022094726562,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 935.287353515625,
+          "Block_Z3_BucketWheelYokes": 929.4208374023438,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 939.5691528320312,
+          "Block_Z3_ElevatedCorridor_18_23s": 1140.147216796875,
+          "Block_Z3_CanyonCrossing_20p50s": 1749.450927734375,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 1120.4527587890625,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 1172.1910400390625,
+          "Block_Z3_DistantEnginePylon_24p50s": 2334.93115234375,
+          "HeroHaulTruck_CN171_v3": 3.902613517399061,
+          "Traffic_DistLeft_0p88s": 47.65810456019426,
+          "Traffic_FgPass_3p00s": 78.15362893778001,
+          "Traffic_Oncoming1_3p87s": 98.3672237819519,
+          "Traffic_Oncoming2_4p98s": 117.83650279769972
+        }
+      },
+      "4p73s": {
+        "i": 284,
+        "t_sec": 4.733333333333333,
+        "nearest_world_m": 10.501713752746582,
+        "nearest_object": "Block_Z1_FgSweepGantry_4p73_5p50",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 18.658340454101562,
+          "Block_Z1_LeftGantryMasts": 99.21849822998047,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 10.501713752746582,
+          "Block_Z2_VChevronConveyors_9s": 56.74522018432617,
+          "Block_Z2_PitFloorComplex_11s": 186.43206787109375,
+          "Block_Z2_ConvoyEarly_01": 18.88017463684082,
+          "Block_Z2_ConvoyEarly_02": 59.97963333129883,
+          "Block_Z2_ConvoyEarly_03": 35.206077575683594,
+          "Block_Z2_ConvoyEarly_04": 83.35929107666016,
+          "Block_Z2_ConvoyEarly_05": 63.38486862182617,
+          "Block_Z2_ConvoyEarly_06": 87.33787536621094,
+          "Block_Z2_ConvoyEarly_07": 114.58759307861328,
+          "Block_Z2_ConvoyPitFloor_08": 251.6839141845703,
+          "Block_Z2_ConvoyPitFloor_09": 261.66009521484375,
+          "Block_Z2_ConvoyPitFloor_10": 261.3651428222656,
+          "Block_Z2_ConvoyPitFloor_11": 276.5919494628906,
+          "Block_Z2_ConvoyPitFloor_12": 280.2933044433594,
+          "Block_Z2_ConvoyPitFloor_13": 296.4728698730469,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 478.2124328613281,
+          "Block_Z3_FgBridgeDeck_12p50s": 570.8909301757812,
+          "Block_Z3_FgRotaryDrive_12p50s": 556.45751953125,
+          "Block_Z3_RotaryPedestal_14s": 762.4686889648438,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 804.977783203125,
+          "Block_Z3_OverhangAbutment": 800.9177856445312,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 915.9201049804688,
+          "Block_Z3_BucketWheelYokes": 910.0145874023438,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 918.6302490234375,
+          "Block_Z3_ElevatedCorridor_18_23s": 1123.9930419921875,
+          "Block_Z3_CanyonCrossing_20p50s": 1735.1556396484375,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 1108.879638671875,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 1152.4815673828125,
+          "Block_Z3_DistantEnginePylon_24p50s": 2327.293701171875,
+          "HeroHaulTruck_CN171_v3": 26.081610999059194,
+          "Traffic_DistLeft_0p88s": 61.88307246437034,
+          "Traffic_FgPass_3p00s": 69.72210668378466,
+          "Traffic_Oncoming1_3p87s": 43.50104343042403,
+          "Traffic_Oncoming2_4p98s": 33.04047533528774
+        }
+      },
+      "5p50s": {
+        "i": 330,
+        "t_sec": 5.5,
+        "nearest_world_m": 14.304769515991211,
+        "nearest_object": "Block_Z1_FgSweepGantry_4p73_5p50",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 25.765830993652344,
+          "Block_Z1_LeftGantryMasts": 115.3620834350586,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 14.304769515991211,
+          "Block_Z2_VChevronConveyors_9s": 40.57670211791992,
+          "Block_Z2_PitFloorComplex_11s": 176.46060180664062,
+          "Block_Z2_ConvoyEarly_01": 25.149126052856445,
+          "Block_Z2_ConvoyEarly_02": 52.312618255615234,
+          "Block_Z2_ConvoyEarly_03": 27.098888397216797,
+          "Block_Z2_ConvoyEarly_04": 71.03649139404297,
+          "Block_Z2_ConvoyEarly_05": 50.14862060546875,
+          "Block_Z2_ConvoyEarly_06": 72.85691833496094,
+          "Block_Z2_ConvoyEarly_07": 100.00321197509766,
+          "Block_Z2_ConvoyPitFloor_08": 243.2154083251953,
+          "Block_Z2_ConvoyPitFloor_09": 251.77146911621094,
+          "Block_Z2_ConvoyPitFloor_10": 250.34634399414062,
+          "Block_Z2_ConvoyPitFloor_11": 264.4995422363281,
+          "Block_Z2_ConvoyPitFloor_12": 267.1732482910156,
+          "Block_Z2_ConvoyPitFloor_13": 282.8036804199219,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 466.7566833496094,
+          "Block_Z3_FgBridgeDeck_12p50s": 560.1732177734375,
+          "Block_Z3_FgRotaryDrive_12p50s": 546.09130859375,
+          "Block_Z3_RotaryPedestal_14s": 752.40625,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 793.1484375,
+          "Block_Z3_OverhangAbutment": 789.4369506835938,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 907.4807739257812,
+          "Block_Z3_BucketWheelYokes": 901.5743408203125,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 909.7214965820312,
+          "Block_Z3_ElevatedCorridor_18_23s": 1116.29931640625,
+          "Block_Z3_CanyonCrossing_20p50s": 1727.5618896484375,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 1101.944580078125,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 1143.9219970703125,
+          "Block_Z3_DistantEnginePylon_24p50s": 2321.422119140625,
+          "HeroHaulTruck_CN171_v3": 37.94374270643766,
+          "Traffic_DistLeft_0p88s": 70.58763678854211,
+          "Traffic_FgPass_3p00s": 105.75537344213444,
+          "Traffic_Oncoming1_3p87s": 73.51494595412078,
+          "Traffic_Oncoming2_4p98s": 48.99882853776944
+        }
+      },
+      "9p08s": {
+        "i": 545,
+        "t_sec": 9.083333333333334,
+        "nearest_world_m": 50.689056396484375,
+        "nearest_object": "Haul_UnifiedPitTerrain",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 50.689056396484375,
+          "Block_Z1_LeftGantryMasts": 214.80447387695312,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 142.83865356445312,
+          "Block_Z2_VChevronConveyors_9s": 68.69740295410156,
+          "Block_Z2_PitFloorComplex_11s": 61.90414047241211,
+          "Block_Z2_ConvoyEarly_01": 148.47952270507812,
+          "Block_Z2_ConvoyEarly_02": 148.65557861328125,
+          "Block_Z2_ConvoyEarly_03": 119.59434509277344,
+          "Block_Z2_ConvoyEarly_04": 125.36998748779297,
+          "Block_Z2_ConvoyEarly_05": 105.55796813964844,
+          "Block_Z2_ConvoyEarly_06": 99.195068359375,
+          "Block_Z2_ConvoyEarly_07": 109.40471649169922,
+          "Block_Z2_ConvoyPitFloor_08": 143.8366241455078,
+          "Block_Z2_ConvoyPitFloor_09": 142.8109588623047,
+          "Block_Z2_ConvoyPitFloor_10": 135.66348266601562,
+          "Block_Z2_ConvoyPitFloor_11": 144.59744262695312,
+          "Block_Z2_ConvoyPitFloor_12": 144.76576232910156,
+          "Block_Z2_ConvoyPitFloor_13": 159.3294219970703,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 339.8489990234375,
+          "Block_Z3_FgBridgeDeck_12p50s": 436.2151794433594,
+          "Block_Z3_FgRotaryDrive_12p50s": 425.9757995605469,
+          "Block_Z3_RotaryPedestal_14s": 632.3385009765625,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 666.73095703125,
+          "Block_Z3_OverhangAbutment": 663.4252319335938,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 793.0557250976562,
+          "Block_Z3_BucketWheelYokes": 786.9951782226562,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 793.7572631835938,
+          "Block_Z3_ElevatedCorridor_18_23s": 1004.8340454101562,
+          "Block_Z3_CanyonCrossing_20p50s": 1615.62841796875,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 994.10009765625,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 1028.6248779296875,
+          "Block_Z3_DistantEnginePylon_24p50s": 2217.31005859375,
+          "HeroHaulTruck_CN171_v3": 158.73211249977976,
+          "Traffic_DistLeft_0p88s": 180.69164538036057,
+          "Traffic_FgPass_3p00s": 221.08399280386948,
+          "Traffic_Oncoming1_3p87s": 203.2119159035028,
+          "Traffic_Oncoming2_4p98s": 182.9652515831367
+        }
+      },
+      "11p00s": {
+        "i": 660,
+        "t_sec": 11.0,
+        "nearest_world_m": 63.41887664794922,
+        "nearest_object": "Haul_UnifiedPitTerrain",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 63.41887664794922,
+          "Block_Z1_LeftGantryMasts": 394.3766784667969,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 365.0936584472656,
+          "Block_Z2_VChevronConveyors_9s": 269.4226989746094,
+          "Block_Z2_PitFloorComplex_11s": 76.39918518066406,
+          "Block_Z2_ConvoyEarly_01": 367.72552490234375,
+          "Block_Z2_ConvoyEarly_02": 374.1421813964844,
+          "Block_Z2_ConvoyEarly_03": 340.4449768066406,
+          "Block_Z2_ConvoyEarly_04": 349.3779602050781,
+          "Block_Z2_ConvoyEarly_05": 328.3372802734375,
+          "Block_Z2_ConvoyEarly_06": 320.69305419921875,
+          "Block_Z2_ConvoyEarly_07": 325.9955139160156,
+          "Block_Z2_ConvoyPitFloor_08": 120.80242156982422,
+          "Block_Z2_ConvoyPitFloor_09": 106.91472625732422,
+          "Block_Z2_ConvoyPitFloor_10": 108.28526306152344,
+          "Block_Z2_ConvoyPitFloor_11": 104.36715698242188,
+          "Block_Z2_ConvoyPitFloor_12": 117.26766967773438,
+          "Block_Z2_ConvoyPitFloor_13": 121.29688262939453,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 118.97600555419922,
+          "Block_Z3_FgBridgeDeck_12p50s": 210.9672088623047,
+          "Block_Z3_FgRotaryDrive_12p50s": 201.21144104003906,
+          "Block_Z3_RotaryPedestal_14s": 406.7441711425781,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 441.6263122558594,
+          "Block_Z3_OverhangAbutment": 438.5667419433594,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 565.9407958984375,
+          "Block_Z3_BucketWheelYokes": 560.0121459960938,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 566.283447265625,
+          "Block_Z3_ElevatedCorridor_18_23s": 779.7338256835938,
+          "Block_Z3_CanyonCrossing_20p50s": 1389.1883544921875,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 771.7349243164062,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 801.5484008789062,
+          "Block_Z3_DistantEnginePylon_24p50s": 1995.811767578125,
+          "HeroHaulTruck_CN171_v3": 386.95786725874495,
+          "Traffic_DistLeft_0p88s": 383.2484838081182,
+          "Traffic_FgPass_3p00s": 405.38391926023905,
+          "Traffic_Oncoming1_3p87s": 406.567561548909,
+          "Traffic_Oncoming2_4p98s": 397.7729793141407
+        }
+      },
+      "12p50s": {
+        "i": 750,
+        "t_sec": 12.5,
+        "nearest_world_m": 51.61946105957031,
+        "nearest_object": "Block_Z3_FgBridgeDeck_12p50s",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 63.11835479736328,
+          "Block_Z1_LeftGantryMasts": 646.7925415039062,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 632.1049194335938,
+          "Block_Z2_VChevronConveyors_9s": 535.0003662109375,
+          "Block_Z2_PitFloorComplex_11s": 335.0948486328125,
+          "Block_Z2_ConvoyEarly_01": 635.7117309570312,
+          "Block_Z2_ConvoyEarly_02": 644.2723388671875,
+          "Block_Z2_ConvoyEarly_03": 609.3312377929688,
+          "Block_Z2_ConvoyEarly_04": 619.5657958984375,
+          "Block_Z2_ConvoyEarly_05": 598.1053466796875,
+          "Block_Z2_ConvoyEarly_06": 590.5875854492188,
+          "Block_Z2_ConvoyEarly_07": 595.1365356445312,
+          "Block_Z2_ConvoyPitFloor_08": 373.39007568359375,
+          "Block_Z2_ConvoyPitFloor_09": 364.1234436035156,
+          "Block_Z2_ConvoyPitFloor_10": 368.3146057128906,
+          "Block_Z2_ConvoyPitFloor_11": 361.3389587402344,
+          "Block_Z2_ConvoyPitFloor_12": 369.9237365722656,
+          "Block_Z2_ConvoyPitFloor_13": 365.3577575683594,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 118.04145812988281,
+          "Block_Z3_FgBridgeDeck_12p50s": 51.61946105957031,
+          "Block_Z3_FgRotaryDrive_12p50s": 52.914695739746094,
+          "Block_Z3_RotaryPedestal_14s": 150.53579711914062,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 175.61056518554688,
+          "Block_Z3_OverhangAbutment": 188.55819702148438,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 297.3793640136719,
+          "Block_Z3_BucketWheelYokes": 291.82427978515625,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 297.01483154296875,
+          "Block_Z3_ElevatedCorridor_18_23s": 514.150146484375,
+          "Block_Z3_CanyonCrossing_20p50s": 1119.932373046875,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 511.7186279296875,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 532.11962890625,
+          "Block_Z3_DistantEnginePylon_24p50s": 1733.156005859375,
+          "HeroHaulTruck_CN171_v3": 660.1456313225499,
+          "Traffic_DistLeft_0p88s": 645.0322124512386,
+          "Traffic_FgPass_3p00s": 658.9678583905334,
+          "Traffic_Oncoming1_3p87s": 667.8435220817482,
+          "Traffic_Oncoming2_4p98s": 663.6403304176929
+        }
+      },
+      "13p30s": {
+        "i": 798,
+        "t_sec": 13.3,
+        "nearest_world_m": 55.088985443115234,
+        "nearest_object": "Haul_UnifiedPitTerrain",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 55.088985443115234,
+          "Block_Z1_LeftGantryMasts": 771.3163452148438,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 760.8140258789062,
+          "Block_Z2_VChevronConveyors_9s": 663.6029663085938,
+          "Block_Z2_PitFloorComplex_11s": 464.3999938964844,
+          "Block_Z2_ConvoyEarly_01": 764.6949462890625,
+          "Block_Z2_ConvoyEarly_02": 774.0028686523438,
+          "Block_Z2_ConvoyEarly_03": 738.5945434570312,
+          "Block_Z2_ConvoyEarly_04": 749.484619140625,
+          "Block_Z2_ConvoyEarly_05": 727.7919921875,
+          "Block_Z2_ConvoyEarly_06": 720.4636840820312,
+          "Block_Z2_ConvoyEarly_07": 725.03369140625,
+          "Block_Z2_ConvoyPitFloor_08": 501.0730285644531,
+          "Block_Z2_ConvoyPitFloor_09": 492.6720886230469,
+          "Block_Z2_ConvoyPitFloor_10": 497.3251647949219,
+          "Block_Z2_ConvoyPitFloor_11": 490.3551025390625,
+          "Block_Z2_ConvoyPitFloor_12": 498.6005859375,
+          "Block_Z2_ConvoyPitFloor_13": 493.3043518066406,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 246.69520568847656,
+          "Block_Z3_FgBridgeDeck_12p50s": 172.55343627929688,
+          "Block_Z3_FgRotaryDrive_12p50s": 175.23239135742188,
+          "Block_Z3_RotaryPedestal_14s": 58.271095275878906,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 56.647804260253906,
+          "Block_Z3_OverhangAbutment": 113.26885986328125,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 170.2613067626953,
+          "Block_Z3_BucketWheelYokes": 165.03048706054688,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 169.13430786132812,
+          "Block_Z3_ElevatedCorridor_18_23s": 388.3010559082031,
+          "Block_Z3_CanyonCrossing_20p50s": 990.4502563476562,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 389.43072509765625,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 403.4351806640625,
+          "Block_Z3_DistantEnginePylon_24p50s": 1606.89208984375,
+          "HeroHaulTruck_CN171_v3": 792.6116174598283,
+          "Traffic_DistLeft_0p88s": 772.1779954026424,
+          "Traffic_FgPass_3p00s": 783.7429114166298,
+          "Traffic_Oncoming1_3p87s": 794.7499640883325,
+          "Traffic_Oncoming2_4p98s": 791.9068464924203
+        }
+      },
+      "14p08s": {
+        "i": 845,
+        "t_sec": 14.083333333333334,
+        "nearest_world_m": 10.7440767288208,
+        "nearest_object": "Block_Z3_UpperOverhang_14p67_14p87s",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 66.06765747070312,
+          "Block_Z1_LeftGantryMasts": 865.7291259765625,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 859.1484985351562,
+          "Block_Z2_VChevronConveyors_9s": 761.970703125,
+          "Block_Z2_PitFloorComplex_11s": 564.324951171875,
+          "Block_Z2_ConvoyEarly_01": 863.2913208007812,
+          "Block_Z2_ConvoyEarly_02": 873.59423828125,
+          "Block_Z2_ConvoyEarly_03": 837.5738525390625,
+          "Block_Z2_ConvoyEarly_04": 849.5575561523438,
+          "Block_Z2_ConvoyEarly_05": 827.4087524414062,
+          "Block_Z2_ConvoyEarly_06": 820.5382080078125,
+          "Block_Z2_ConvoyEarly_07": 825.5297241210938,
+          "Block_Z2_ConvoyPitFloor_08": 599.1151733398438,
+          "Block_Z2_ConvoyPitFloor_09": 591.6505126953125,
+          "Block_Z2_ConvoyPitFloor_10": 596.95556640625,
+          "Block_Z2_ConvoyPitFloor_11": 590.5225830078125,
+          "Block_Z2_ConvoyPitFloor_12": 599.0911865234375,
+          "Block_Z2_ConvoyPitFloor_13": 593.873291015625,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 346.53314208984375,
+          "Block_Z3_FgBridgeDeck_12p50s": 271.73956298828125,
+          "Block_Z3_FgRotaryDrive_12p50s": 270.4754638671875,
+          "Block_Z3_RotaryPedestal_14s": 78.58969116210938,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 10.7440767288208,
+          "Block_Z3_OverhangAbutment": 144.6622314453125,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 72.51277160644531,
+          "Block_Z3_BucketWheelYokes": 65.28646850585938,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 70.4808349609375,
+          "Block_Z3_ElevatedCorridor_18_23s": 290.235107421875,
+          "Block_Z3_CanyonCrossing_20p50s": 889.2571411132812,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 293.5722961425781,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 304.6122131347656,
+          "Block_Z3_DistantEnginePylon_24p50s": 1506.7926025390625,
+          "HeroHaulTruck_CN171_v3": 896.4219328523177,
+          "Traffic_DistLeft_0p88s": 868.9086896232984,
+          "Traffic_FgPass_3p00s": 878.3731772190367,
+          "Traffic_Oncoming1_3p87s": 891.2097068015282,
+          "Traffic_Oncoming2_4p98s": 889.6771202992386
+        }
+      },
+      "14p67s": {
+        "i": 880,
+        "t_sec": 14.666666666666666,
+        "nearest_world_m": 15.924399375915527,
+        "nearest_object": "Block_Z3_BucketWheelYokes",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 59.81989669799805,
+          "Block_Z1_LeftGantryMasts": 917.91943359375,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 913.7206420898438,
+          "Block_Z2_VChevronConveyors_9s": 816.6199951171875,
+          "Block_Z2_PitFloorComplex_11s": 620.1404418945312,
+          "Block_Z2_ConvoyEarly_01": 918.02099609375,
+          "Block_Z2_ConvoyEarly_02": 928.9877319335938,
+          "Block_Z2_ConvoyEarly_03": 892.5680541992188,
+          "Block_Z2_ConvoyEarly_04": 905.3130493164062,
+          "Block_Z2_ConvoyEarly_05": 882.8421630859375,
+          "Block_Z2_ConvoyEarly_06": 876.3089599609375,
+          "Block_Z2_ConvoyEarly_07": 881.63916015625,
+          "Block_Z2_ConvoyPitFloor_08": 653.7337036132812,
+          "Block_Z2_ConvoyPitFloor_09": 646.8528442382812,
+          "Block_Z2_ConvoyPitFloor_10": 652.5836791992188,
+          "Block_Z2_ConvoyPitFloor_11": 646.5658569335938,
+          "Block_Z2_ConvoyPitFloor_12": 655.4391479492188,
+          "Block_Z2_ConvoyPitFloor_13": 650.4025268554688,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 402.1878662109375,
+          "Block_Z3_FgBridgeDeck_12p50s": 327.6112060546875,
+          "Block_Z3_FgRotaryDrive_12p50s": 324.6822204589844,
+          "Block_Z3_RotaryPedestal_14s": 120.19612884521484,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 41.056556701660156,
+          "Block_Z3_OverhangAbutment": 188.37794494628906,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 19.6954402923584,
+          "Block_Z3_BucketWheelYokes": 15.924399375915527,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 16.869796752929688,
+          "Block_Z3_ElevatedCorridor_18_23s": 235.4190216064453,
+          "Block_Z3_CanyonCrossing_20p50s": 832.4600830078125,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 240.10865783691406,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 250.54429626464844,
+          "Block_Z3_DistantEnginePylon_24p50s": 1449.977783203125,
+          "HeroHaulTruck_CN171_v3": 955.0785891457781,
+          "Traffic_DistLeft_0p88s": 922.4752817072585,
+          "Traffic_FgPass_3p00s": 930.6862102890591,
+          "Traffic_Oncoming1_3p87s": 944.5951707365748,
+          "Traffic_Oncoming2_4p98s": 943.6367070848792
+        }
+      },
+      "14p87s": {
+        "i": 892,
+        "t_sec": 14.866666666666667,
+        "nearest_world_m": 9.088410377502441,
+        "nearest_object": "Block_Z3_BucketWheelBridgeAndTransfer",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 58.43999481201172,
+          "Block_Z1_LeftGantryMasts": 933.35693359375,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 929.86328125,
+          "Block_Z2_VChevronConveyors_9s": 832.7932739257812,
+          "Block_Z2_PitFloorComplex_11s": 636.678955078125,
+          "Block_Z2_ConvoyEarly_01": 934.209716796875,
+          "Block_Z2_ConvoyEarly_02": 945.3765869140625,
+          "Block_Z2_ConvoyEarly_03": 908.8381958007812,
+          "Block_Z2_ConvoyEarly_04": 921.8143920898438,
+          "Block_Z2_ConvoyEarly_05": 899.2459106445312,
+          "Block_Z2_ConvoyEarly_06": 892.8165893554688,
+          "Block_Z2_ConvoyEarly_07": 898.25244140625,
+          "Block_Z2_ConvoyPitFloor_08": 669.918212890625,
+          "Block_Z2_ConvoyPitFloor_09": 663.2093505859375,
+          "Block_Z2_ConvoyPitFloor_10": 669.066162109375,
+          "Block_Z2_ConvoyPitFloor_11": 663.1754760742188,
+          "Block_Z2_ConvoyPitFloor_12": 672.1445922851562,
+          "Block_Z2_ConvoyPitFloor_13": 667.169677734375,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 418.70263671875,
+          "Block_Z3_FgBridgeDeck_12p50s": 344.2104187011719,
+          "Block_Z3_FgRotaryDrive_12p50s": 340.86749267578125,
+          "Block_Z3_RotaryPedestal_14s": 133.78073120117188,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 53.335811614990234,
+          "Block_Z3_OverhangAbutment": 202.81056213378906,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 13.260733604431152,
+          "Block_Z3_BucketWheelYokes": 13.319755554199219,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 9.088410377502441,
+          "Block_Z3_ElevatedCorridor_18_23s": 219.21560668945312,
+          "Block_Z3_CanyonCrossing_20p50s": 815.6404418945312,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 224.13726806640625,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 234.7881622314453,
+          "Block_Z3_DistantEnginePylon_24p50s": 1433.0816650390625,
+          "HeroHaulTruck_CN171_v3": 972.6133664489316,
+          "Traffic_DistLeft_0p88s": 938.298346788848,
+          "Traffic_FgPass_3p00s": 946.1592957207904,
+          "Traffic_Oncoming1_3p87s": 960.3818650342146,
+          "Traffic_Oncoming2_4p98s": 959.5883200850949
+        }
+      },
+      "15p50s": {
+        "i": 930,
+        "t_sec": 15.5,
+        "nearest_world_m": 41.169986724853516,
+        "nearest_object": "Block_Z3_BucketWheelBridgeAndTransfer",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 50.67666244506836,
+          "Block_Z1_LeftGantryMasts": 979.0473022460938,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 977.5883178710938,
+          "Block_Z2_VChevronConveyors_9s": 880.6255493164062,
+          "Block_Z2_PitFloorComplex_11s": 685.601806640625,
+          "Block_Z2_ConvoyEarly_01": 982.05126953125,
+          "Block_Z2_ConvoyEarly_02": 993.814453125,
+          "Block_Z2_ConvoyEarly_03": 956.9354248046875,
+          "Block_Z2_ConvoyEarly_04": 970.5858154296875,
+          "Block_Z2_ConvoyEarly_05": 947.7339477539062,
+          "Block_Z2_ConvoyEarly_06": 941.610107421875,
+          "Block_Z2_ConvoyEarly_07": 947.3576049804688,
+          "Block_Z2_ConvoyPitFloor_08": 717.8284912109375,
+          "Block_Z2_ConvoyPitFloor_09": 711.610107421875,
+          "Block_Z2_ConvoyPitFloor_10": 717.8258666992188,
+          "Block_Z2_ConvoyPitFloor_11": 712.3046875,
+          "Block_Z2_ConvoyPitFloor_12": 721.55419921875,
+          "Block_Z2_ConvoyPitFloor_13": 716.7669677734375,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 467.60491943359375,
+          "Block_Z3_FgBridgeDeck_12p50s": 393.3918151855469,
+          "Block_Z3_FgRotaryDrive_12p50s": 388.9969482421875,
+          "Block_Z3_RotaryPedestal_14s": 176.6849822998047,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 97.8512191772461,
+          "Block_Z3_OverhangAbutment": 246.98670959472656,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 42.662200927734375,
+          "Block_Z3_BucketWheelYokes": 50.073089599609375,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 41.169986724853516,
+          "Block_Z3_ElevatedCorridor_18_23s": 171.96824645996094,
+          "Block_Z3_CanyonCrossing_20p50s": 765.9806518554688,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 177.69837951660156,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 188.52468872070312,
+          "Block_Z3_DistantEnginePylon_24p50s": 1383.051025390625,
+          "HeroHaulTruck_CN171_v3": 1024.72471837973,
+          "Traffic_DistLeft_0p88s": 985.0528129241793,
+          "Traffic_FgPass_3p00s": 991.9505381671479,
+          "Traffic_Oncoming1_3p87s": 1007.0469990088895,
+          "Traffic_Oncoming2_4p98s": 1006.7537217468634
+        }
+      },
+      "16p50s": {
+        "i": 990,
+        "t_sec": 16.5,
+        "nearest_world_m": 58.52452087402344,
+        "nearest_object": "Block_Z3_BucketWheelBridgeAndTransfer",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 78.55130004882812,
+          "Block_Z1_LeftGantryMasts": 1055.1148681640625,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 1056.7215576171875,
+          "Block_Z2_VChevronConveyors_9s": 959.9699096679688,
+          "Block_Z2_PitFloorComplex_11s": 766.6561889648438,
+          "Block_Z2_ConvoyEarly_01": 1061.296875,
+          "Block_Z2_ConvoyEarly_02": 1074.022216796875,
+          "Block_Z2_ConvoyEarly_03": 1036.64013671875,
+          "Block_Z2_ConvoyEarly_04": 1051.3096923828125,
+          "Block_Z2_ConvoyEarly_05": 1028.033935546875,
+          "Block_Z2_ConvoyEarly_06": 1022.3761596679688,
+          "Block_Z2_ConvoyEarly_07": 1028.5985107421875,
+          "Block_Z2_ConvoyPitFloor_08": 797.3967895507812,
+          "Block_Z2_ConvoyPitFloor_09": 791.89404296875,
+          "Block_Z2_ConvoyPitFloor_10": 798.62939453125,
+          "Block_Z2_ConvoyPitFloor_11": 793.6538696289062,
+          "Block_Z2_ConvoyPitFloor_12": 803.317626953125,
+          "Block_Z2_ConvoyPitFloor_13": 798.81640625,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 548.75146484375,
+          "Block_Z3_FgBridgeDeck_12p50s": 474.9981384277344,
+          "Block_Z3_FgRotaryDrive_12p50s": 469.2974853515625,
+          "Block_Z3_RotaryPedestal_14s": 253.1415252685547,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 177.88108825683594,
+          "Block_Z3_OverhangAbutment": 324.1027526855469,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 121.29952239990234,
+          "Block_Z3_BucketWheelYokes": 127.64667510986328,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 58.52452087402344,
+          "Block_Z3_ElevatedCorridor_18_23s": 99.94466400146484,
+          "Block_Z3_CanyonCrossing_20p50s": 684.1273803710938,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 104.80863189697266,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 117.21737670898438,
+          "Block_Z3_DistantEnginePylon_24p50s": 1300.2811279296875,
+          "HeroHaulTruck_CN171_v3": 1111.2627300328604,
+          "Traffic_DistLeft_0p88s": 1062.565004185366,
+          "Traffic_FgPass_3p00s": 1068.1576763022167,
+          "Traffic_Oncoming1_3p87s": 1084.239362575463,
+          "Traffic_Oncoming2_4p98s": 1085.0250688339293
+        }
+      },
+      "19p50s": {
+        "i": 1170,
+        "t_sec": 19.5,
+        "nearest_world_m": 47.313331604003906,
+        "nearest_object": "Block_Z3_ElevatedCorridor_18_23s",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 79.62271881103516,
+          "Block_Z1_LeftGantryMasts": 1554.6666259765625,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 1572.59912109375,
+          "Block_Z2_VChevronConveyors_9s": 1477.24755859375,
+          "Block_Z2_PitFloorComplex_11s": 1291.1923828125,
+          "Block_Z2_ConvoyEarly_01": 1577.5501708984375,
+          "Block_Z2_ConvoyEarly_02": 1594.057373046875,
+          "Block_Z2_ConvoyEarly_03": 1554.861572265625,
+          "Block_Z2_ConvoyEarly_04": 1573.496337890625,
+          "Block_Z2_ConvoyEarly_05": 1548.6455078125,
+          "Block_Z2_ConvoyEarly_06": 1544.841552734375,
+          "Block_Z2_ConvoyEarly_07": 1552.9039306640625,
+          "Block_Z2_ConvoyPitFloor_08": 1316.7061767578125,
+          "Block_Z2_ConvoyPitFloor_09": 1313.741455078125,
+          "Block_Z2_ConvoyPitFloor_10": 1322.24853515625,
+          "Block_Z2_ConvoyPitFloor_11": 1319.196533203125,
+          "Block_Z2_ConvoyPitFloor_12": 1330.2696533203125,
+          "Block_Z2_ConvoyPitFloor_13": 1326.7801513671875,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 1073.9549560546875,
+          "Block_Z3_FgBridgeDeck_12p50s": 1002.435302734375,
+          "Block_Z3_FgRotaryDrive_12p50s": 993.854736328125,
+          "Block_Z3_RotaryPedestal_14s": 775.396484375,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 705.641357421875,
+          "Block_Z3_OverhangAbutment": 843.8449096679688,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 645.8085327148438,
+          "Block_Z3_BucketWheelYokes": 651.0765991210938,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 442.50738525390625,
+          "Block_Z3_ElevatedCorridor_18_23s": 47.313331604003906,
+          "Block_Z3_CanyonCrossing_20p50s": 168.45057678222656,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 83.03775024414062,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 64.05577850341797,
+          "Block_Z3_DistantEnginePylon_24p50s": 770.8390502929688,
+          "HeroHaulTruck_CN171_v3": 1657.3385508293431,
+          "Traffic_DistLeft_0p88s": 1571.7871115310263,
+          "Traffic_FgPass_3p00s": 1570.6456725233875,
+          "Traffic_Oncoming1_3p87s": 1592.0411337028781,
+          "Traffic_Oncoming2_4p98s": 1597.2065858844144
+        }
+      },
+      "20p50s": {
+        "i": 1230,
+        "t_sec": 20.5,
+        "nearest_world_m": 62.091209411621094,
+        "nearest_object": "Block_Z3_ElevatedCorridor_18_23s",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 88.07960510253906,
+          "Block_Z1_LeftGantryMasts": 1816.1822509765625,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 1839.01708984375,
+          "Block_Z2_VChevronConveyors_9s": 1744.1787109375,
+          "Block_Z2_PitFloorComplex_11s": 1560.00634765625,
+          "Block_Z2_ConvoyEarly_01": 1843.976318359375,
+          "Block_Z2_ConvoyEarly_02": 1861.4017333984375,
+          "Block_Z2_ConvoyEarly_03": 1821.8377685546875,
+          "Block_Z2_ConvoyEarly_04": 1841.409423828125,
+          "Block_Z2_ConvoyEarly_05": 1816.2247314453125,
+          "Block_Z2_ConvoyEarly_06": 1812.875244140625,
+          "Block_Z2_ConvoyEarly_07": 1821.3538818359375,
+          "Block_Z2_ConvoyPitFloor_08": 1584.547119140625,
+          "Block_Z2_ConvoyPitFloor_09": 1582.1322021484375,
+          "Block_Z2_ConvoyPitFloor_10": 1590.9866943359375,
+          "Block_Z2_ConvoyPitFloor_11": 1588.324951171875,
+          "Block_Z2_ConvoyPitFloor_12": 1599.643310546875,
+          "Block_Z2_ConvoyPitFloor_13": 1596.33447265625,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 1342.873046875,
+          "Block_Z3_FgBridgeDeck_12p50s": 1271.8873291015625,
+          "Block_Z3_FgRotaryDrive_12p50s": 1263.4603271484375,
+          "Block_Z3_RotaryPedestal_14s": 1045.24072265625,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 975.0143432617188,
+          "Block_Z3_OverhangAbutment": 1110.9754638671875,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 914.3583374023438,
+          "Block_Z3_BucketWheelYokes": 919.18212890625,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 712.261474609375,
+          "Block_Z3_ElevatedCorridor_18_23s": 62.091209411621094,
+          "Block_Z3_CanyonCrossing_20p50s": 97.72075653076172,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 80.10205078125,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 76.36650085449219,
+          "Block_Z3_DistantEnginePylon_24p50s": 504.810302734375,
+          "HeroHaulTruck_CN171_v3": 1933.6629535921675,
+          "Traffic_DistLeft_0p88s": 1836.3947580953973,
+          "Traffic_FgPass_3p00s": 1833.440593709529,
+          "Traffic_Oncoming1_3p87s": 1856.2265651232156,
+          "Traffic_Oncoming2_4p98s": 1862.5378134151106
+        }
+      },
+      "22p00s": {
+        "i": 1320,
+        "t_sec": 22.0,
+        "nearest_world_m": 75.42922973632812,
+        "nearest_object": "Block_Z3_CanyonFlankingPlants_18_23s_Right",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 101.35556030273438,
+          "Block_Z1_LeftGantryMasts": 2313.90869140625,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 2341.06884765625,
+          "Block_Z2_VChevronConveyors_9s": 2246.666259765625,
+          "Block_Z2_PitFloorComplex_11s": 2063.611083984375,
+          "Block_Z2_ConvoyEarly_01": 2346.02001953125,
+          "Block_Z2_ConvoyEarly_02": 2364.10009765625,
+          "Block_Z2_ConvoyEarly_03": 2324.305419921875,
+          "Block_Z2_ConvoyEarly_04": 2344.476806640625,
+          "Block_Z2_ConvoyEarly_05": 2319.105224609375,
+          "Block_Z2_ConvoyEarly_06": 2316.028564453125,
+          "Block_Z2_ConvoyEarly_07": 2324.705322265625,
+          "Block_Z2_ConvoyPitFloor_08": 2087.733154296875,
+          "Block_Z2_ConvoyPitFloor_09": 2085.61669921875,
+          "Block_Z2_ConvoyPitFloor_10": 2094.61474609375,
+          "Block_Z2_ConvoyPitFloor_11": 2092.060302734375,
+          "Block_Z2_ConvoyPitFloor_12": 2103.368896484375,
+          "Block_Z2_ConvoyPitFloor_13": 2099.993408203125,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 1846.476806640625,
+          "Block_Z3_FgBridgeDeck_12p50s": 1775.5255126953125,
+          "Block_Z3_FgRotaryDrive_12p50s": 1767.447509765625,
+          "Block_Z3_RotaryPedestal_14s": 1547.4354248046875,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 1478.430419921875,
+          "Block_Z3_OverhangAbutment": 1609.8018798828125,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 1415.328857421875,
+          "Block_Z3_BucketWheelYokes": 1419.59912109375,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 1214.59423828125,
+          "Block_Z3_ElevatedCorridor_18_23s": 133.8820037841797,
+          "Block_Z3_CanyonCrossing_20p50s": 586.4873657226562,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 101.09494018554688,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 75.42922973632812,
+          "Block_Z3_DistantEnginePylon_24p50s": 88.54170227050781,
+          "HeroHaulTruck_CN171_v3": 2446.2942777592107,
+          "Traffic_DistLeft_0p88s": 2336.9411526935874,
+          "Traffic_FgPass_3p00s": 2332.352187320066,
+          "Traffic_Oncoming1_3p87s": 2356.3819384772796,
+          "Traffic_Oncoming2_4p98s": 2363.683433861879
+        }
+      },
+      "24p50s": {
+        "i": 1470,
+        "t_sec": 24.5,
+        "nearest_world_m": 178.8885955810547,
+        "nearest_object": "Haul_UnifiedPitTerrain",
+        "per_object_center_distance_m": {
+          "Haul_UnifiedPitTerrain": 178.8885955810547,
+          "Block_Z1_LeftGantryMasts": 3213.95947265625,
+          "Block_Z1_FgSweepGantry_4p73_5p50": 3245.217041015625,
+          "Block_Z2_VChevronConveyors_9s": 3151.53271484375,
+          "Block_Z2_PitFloorComplex_11s": 2969.5576171875,
+          "Block_Z2_ConvoyEarly_01": 3250.324951171875,
+          "Block_Z2_ConvoyEarly_02": 3268.983642578125,
+          "Block_Z2_ConvoyEarly_03": 3229.03564453125,
+          "Block_Z2_ConvoyEarly_04": 3249.716796875,
+          "Block_Z2_ConvoyEarly_05": 3224.216552734375,
+          "Block_Z2_ConvoyEarly_06": 3221.38330078125,
+          "Block_Z2_ConvoyEarly_07": 3230.208251953125,
+          "Block_Z2_ConvoyPitFloor_08": 2993.44921875,
+          "Block_Z2_ConvoyPitFloor_09": 2991.57666015625,
+          "Block_Z2_ConvoyPitFloor_10": 3000.66650390625,
+          "Block_Z2_ConvoyPitFloor_11": 2998.1748046875,
+          "Block_Z2_ConvoyPitFloor_12": 3009.423095703125,
+          "Block_Z2_ConvoyPitFloor_13": 3005.954345703125,
+          "Block_Z3_HeroExcavator_12p50_14p08s": 2752.4404296875,
+          "Block_Z3_FgBridgeDeck_12p50s": 2681.57177734375,
+          "Block_Z3_FgRotaryDrive_12p50s": 2674.130859375,
+          "Block_Z3_RotaryPedestal_14s": 2452.9990234375,
+          "Block_Z3_UpperOverhang_14p67_14p87s": 2384.379150390625,
+          "Block_Z3_OverhangAbutment": 2511.652587890625,
+          "Block_Z3_TripleBucketWheels_15p5_16p5s": 2319.321533203125,
+          "Block_Z3_BucketWheelYokes": 2323.390625,
+          "Block_Z3_BucketWheelBridgeAndTransfer": 2120.894775390625,
+          "Block_Z3_ElevatedCorridor_18_23s": 1029.17919921875,
+          "Block_Z3_CanyonCrossing_20p50s": 1487.8951416015625,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Left": 636.9279174804688,
+          "Block_Z3_CanyonFlankingPlants_18_23s_Right": 619.49853515625,
+          "Block_Z3_DistantEnginePylon_24p50s": 667.86572265625,
+          "HeroHaulTruck_CN171_v3": 3365.6976511820394,
+          "Traffic_DistLeft_0p88s": 3239.8355146073736,
+          "Traffic_FgPass_3p00s": 3233.6894212060724,
+          "Traffic_Oncoming1_3p87s": 3258.875379234669,
+          "Traffic_Oncoming2_4p98s": 3267.1180074158474
+        }
+      }
+    },
+    "per_object_clearance": {
+      "Haul_UnifiedPitTerrain": {
+        "min_center_m": 0.6132049560546875,
+        "min_near_m": 0.5946998596191406,
+        "min_at_i": 60.0,
+        "closest_part": "Haul_UnifiedPitTerrain",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z1_LeftGantryMasts": {
+        "min_center_m": 25.011058807373047,
+        "min_near_m": 24.92402458190918,
+        "min_at_i": 0.0,
+        "closest_part": "Block_Z1_LeftGantryMasts",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z1_FgSweepGantry_4p73_5p50": {
+        "min_center_m": 2.1373093128204346,
+        "min_near_m": 2.0451200008392334,
+        "min_at_i": 251.25,
+        "closest_part": "Block_Z1_FgSweepGantry_4p73_5p50",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_VChevronConveyors_9s": {
+        "min_center_m": 17.477405548095703,
+        "min_near_m": 17.408828735351562,
+        "min_at_i": 407.0,
+        "closest_part": "Block_Z2_VChevronConveyors_9s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_PitFloorComplex_11s": {
+        "min_center_m": 18.468135833740234,
+        "min_near_m": 18.404088973999023,
+        "min_at_i": 589.0,
+        "closest_part": "Block_Z2_PitFloorComplex_11s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyEarly_01": {
+        "min_center_m": 18.833301544189453,
+        "min_near_m": 18.745508193969727,
+        "min_at_i": 280.25,
+        "closest_part": "Block_Z2_ConvoyEarly_01",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyEarly_02": {
+        "min_center_m": 51.45090103149414,
+        "min_near_m": 51.35853958129883,
+        "min_at_i": 342.0,
+        "closest_part": "Block_Z2_ConvoyEarly_02",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyEarly_03": {
+        "min_center_m": 26.3665714263916,
+        "min_near_m": 26.298114776611328,
+        "min_at_i": 342.0,
+        "closest_part": "Block_Z2_ConvoyEarly_03",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyEarly_04": {
+        "min_center_m": 62.805484771728516,
+        "min_near_m": 62.71993637084961,
+        "min_at_i": 379.25,
+        "closest_part": "Block_Z2_ConvoyEarly_04",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyEarly_05": {
+        "min_center_m": 41.977195739746094,
+        "min_near_m": 41.900726318359375,
+        "min_at_i": 381.75,
+        "closest_part": "Block_Z2_ConvoyEarly_05",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyEarly_06": {
+        "min_center_m": 56.75957107543945,
+        "min_near_m": 56.67523193359375,
+        "min_at_i": 424.5,
+        "closest_part": "Block_Z2_ConvoyEarly_06",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyEarly_07": {
+        "min_center_m": 79.10789489746094,
+        "min_near_m": 79.021484375,
+        "min_at_i": 442.5,
+        "closest_part": "Block_Z2_ConvoyEarly_07",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyPitFloor_08": {
+        "min_center_m": 73.32081604003906,
+        "min_near_m": 73.24773406982422,
+        "min_at_i": 622.5,
+        "closest_part": "Block_Z2_ConvoyPitFloor_08",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyPitFloor_09": {
+        "min_center_m": 59.920684814453125,
+        "min_near_m": 59.855316162109375,
+        "min_at_i": 625.25,
+        "closest_part": "Block_Z2_ConvoyPitFloor_09",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyPitFloor_10": {
+        "min_center_m": 55.465389251708984,
+        "min_near_m": 55.41461181640625,
+        "min_at_i": 622.75,
+        "closest_part": "Block_Z2_ConvoyPitFloor_10",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyPitFloor_11": {
+        "min_center_m": 57.27061080932617,
+        "min_near_m": 57.21419906616211,
+        "min_at_i": 624.75,
+        "closest_part": "Block_Z2_ConvoyPitFloor_11",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyPitFloor_12": {
+        "min_center_m": 67.34521484375,
+        "min_near_m": 67.27555847167969,
+        "min_at_i": 622.0,
+        "closest_part": "Block_Z2_ConvoyPitFloor_12",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z2_ConvoyPitFloor_13": {
+        "min_center_m": 80.85822296142578,
+        "min_near_m": 80.78460693359375,
+        "min_at_i": 625.5,
+        "closest_part": "Block_Z2_ConvoyPitFloor_13",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_HeroExcavator_12p50_14p08s": {
+        "min_center_m": 19.426061630249023,
+        "min_near_m": 19.347503662109375,
+        "min_at_i": 705.0,
+        "closest_part": "Block_Z3_HeroExcavator_12p50_14p08s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_FgBridgeDeck_12p50s": {
+        "min_center_m": 31.811330795288086,
+        "min_near_m": 31.756757736206055,
+        "min_at_i": 730.25,
+        "closest_part": "Block_Z3_FgBridgeDeck_12p50s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_FgRotaryDrive_12p50s": {
+        "min_center_m": 22.46554183959961,
+        "min_near_m": 22.402252197265625,
+        "min_at_i": 732.0,
+        "closest_part": "Block_Z3_FgRotaryDrive_12p50s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_RotaryPedestal_14s": {
+        "min_center_m": 50.58484649658203,
+        "min_near_m": 50.50761795043945,
+        "min_at_i": 812.25,
+        "closest_part": "Block_Z3_RotaryPedestal_14s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_UpperOverhang_14p67_14p87s": {
+        "min_center_m": 8.074911117553711,
+        "min_near_m": 8.013589859008789,
+        "min_at_i": 849.0,
+        "closest_part": "Block_Z3_UpperOverhang_14p67_14p87s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_OverhangAbutment": {
+        "min_center_m": 112.10189819335938,
+        "min_near_m": 112.03193664550781,
+        "min_at_i": 804.25,
+        "closest_part": "Block_Z3_OverhangAbutment",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_TripleBucketWheels_15p5_16p5s": {
+        "min_center_m": 13.209324836730957,
+        "min_near_m": 13.133491516113281,
+        "min_at_i": 890.5,
+        "closest_part": "Block_Z3_TripleBucketWheels_15p5_16p5s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_BucketWheelYokes": {
+        "min_center_m": 13.173344612121582,
+        "min_near_m": 13.108471870422363,
+        "min_at_i": 889.0,
+        "closest_part": "Block_Z3_BucketWheelYokes",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_BucketWheelBridgeAndTransfer": {
+        "min_center_m": 8.925442695617676,
+        "min_near_m": 8.862204551696777,
+        "min_at_i": 890.25,
+        "closest_part": "Block_Z3_BucketWheelBridgeAndTransfer",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_ElevatedCorridor_18_23s": {
+        "min_center_m": 38.751399993896484,
+        "min_near_m": 38.63541030883789,
+        "min_at_i": 1162.5,
+        "closest_part": "Block_Z3_ElevatedCorridor_18_23s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_CanyonCrossing_20p50s": {
+        "min_center_m": 39.939170837402344,
+        "min_near_m": 39.83856964111328,
+        "min_at_i": 1208.75,
+        "closest_part": "Block_Z3_CanyonCrossing_20p50s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_CanyonFlankingPlants_18_23s_Left": {
+        "min_center_m": 62.23278045654297,
+        "min_near_m": 62.041282653808594,
+        "min_at_i": 1035.0,
+        "closest_part": "Block_Z3_CanyonFlankingPlants_18_23s_Left",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_CanyonFlankingPlants_18_23s_Right": {
+        "min_center_m": 51.89625549316406,
+        "min_near_m": 51.73918914794922,
+        "min_at_i": 1110.75,
+        "closest_part": "Block_Z3_CanyonFlankingPlants_18_23s_Right",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Block_Z3_DistantEnginePylon_24p50s": {
+        "min_center_m": 64.16242980957031,
+        "min_near_m": 63.997310638427734,
+        "min_at_i": 1342.0,
+        "closest_part": "Block_Z3_DistantEnginePylon_24p50s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "HeroHaulTruck_CN171_v3": {
+        "min_center_m": 3.346627645044947,
+        "min_near_m": 3.2610269154037326,
+        "min_at_i": 95.75,
+        "closest_part": "HeroHaulTruck_CN171_v3",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Traffic_DistLeft_0p88s": {
+        "min_center_m": 43.17823703623935,
+        "min_near_m": 43.091127320910346,
+        "min_at_i": 0.0,
+        "closest_part": "Traffic_DistLeft_0p88s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Traffic_FgPass_3p00s": {
+        "min_center_m": 0.4920874531484998,
+        "min_near_m": 0.404610896093196,
+        "min_at_i": 170.5,
+        "closest_part": "Traffic_FgPass_3p00s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Traffic_Oncoming1_3p87s": {
+        "min_center_m": 20.04642749376444,
+        "min_near_m": 19.9662952537642,
+        "min_at_i": 215.5,
+        "closest_part": "Traffic_Oncoming1_3p87s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      },
+      "Traffic_Oncoming2_4p98s": {
+        "min_center_m": 27.992760440465645,
+        "min_near_m": 27.902766683635036,
+        "min_at_i": 254.75,
+        "closest_part": "Traffic_Oncoming2_4p98s",
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0,
+        "first_hit_i": null
+      }
+    },
+    "bvh_anti_clipping_pass": true
+  },
+  "triple_bucket_wheel_exposure_audit": {
+    "project_i": 990,
+    "sample_radius_fractions_along_wheel_plane": [
+      -0.5,
+      0.0,
+      0.5
+    ],
+    "minimum_exposure_ratio": 0.75,
+    "minimum_polish_exposure_ratio": 0.78,
+    "wheels": [
+      {
+        "wheel": 1,
+        "project_i": 990,
+        "center_xyz_m": [
+          -888.0,
+          274.0,
+          86.0
+        ],
+        "radius_m": 26.0,
+        "axle_deg": -38.0,
+        "wheel_top_z_m": 112.0,
+        "wheel_bottom_z_m": 60.0,
+        "vertical_ray_samples": [
+          {
+            "x_m": -896.0036010742188,
+            "y_m": 263.755859375,
+            "terrain_z_m": 65.9800033569336
+          },
+          {
+            "x_m": -888.0,
+            "y_m": 274.0,
+            "terrain_z_m": 65.9800033569336
+          },
+          {
+            "x_m": -879.9963989257812,
+            "y_m": 284.244140625,
+            "terrain_z_m": 65.9800033569336
+          }
+        ],
+        "terrain_max_z_m": 65.9800033569336,
+        "exposed_height_m": 46.019996643066406,
+        "exposure_ratio": 0.8849999354435847,
+        "below_terrain_ratio": 0.11500006455641532,
+        "ge_75pct_pass": true
+      },
+      {
+        "wheel": 2,
+        "project_i": 990,
+        "center_xyz_m": [
+          -918.0,
+          248.0,
+          87.5
+        ],
+        "radius_m": 26.5,
+        "axle_deg": -38.0,
+        "wheel_top_z_m": 114.0,
+        "wheel_bottom_z_m": 61.0,
+        "vertical_ray_samples": [
+          {
+            "x_m": -926.1575317382812,
+            "y_m": 237.55885314941406,
+            "terrain_z_m": 67.09500122070312
+          },
+          {
+            "x_m": -918.0,
+            "y_m": 248.0,
+            "terrain_z_m": 67.09500122070312
+          },
+          {
+            "x_m": -909.8424682617188,
+            "y_m": 258.4411315917969,
+            "terrain_z_m": 67.09500122070312
+          }
+        ],
+        "terrain_max_z_m": 67.09500122070312,
+        "exposed_height_m": 46.904998779296875,
+        "exposure_ratio": 0.8849999769678656,
+        "below_terrain_ratio": 0.11500002303213441,
+        "ge_75pct_pass": true
+      },
+      {
+        "wheel": 3,
+        "project_i": 990,
+        "center_xyz_m": [
+          -948.0,
+          222.0,
+          88.5
+        ],
+        "radius_m": 26.0,
+        "axle_deg": -38.0,
+        "wheel_top_z_m": 114.5,
+        "wheel_bottom_z_m": 62.5,
+        "vertical_ray_samples": [
+          {
+            "x_m": -956.0036010742188,
+            "y_m": 211.755859375,
+            "terrain_z_m": 68.4800033569336
+          },
+          {
+            "x_m": -948.0,
+            "y_m": 222.0,
+            "terrain_z_m": 68.4800033569336
+          },
+          {
+            "x_m": -939.9963989257812,
+            "y_m": 232.244140625,
+            "terrain_z_m": 68.4800033569336
+          }
+        ],
+        "terrain_max_z_m": 68.4800033569336,
+        "exposed_height_m": 46.019996643066406,
+        "exposure_ratio": 0.8849999354435847,
+        "below_terrain_ratio": 0.11500006455641532,
+        "ge_75pct_pass": true
+      }
+    ],
+    "all_wheels_ge_75pct_pass": true,
+    "all_wheels_ge_78pct_pass": true
+  },
+  "convoy_flat_bench_audit": {
+    "expected_vehicle_count": 13,
+    "vehicle_count": 13,
+    "maximum_allowed_slope_exclusive_deg": 2.0,
+    "maximum_allowed_bottom_gap_m": 0.005,
+    "global_max_footprint_slope_deg": 0.0005540984386387214,
+    "global_max_bottom_gap_m": 0.0,
+    "vehicles": [
+      {
+        "name": "Block_Z2_ConvoyEarly_01",
+        "anchor_family": "6.50–10.00s",
+        "center_xy_m": [
+          -19.0,
+          -76.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyEarly_02",
+        "anchor_family": "6.50–10.00s",
+        "center_xy_m": [
+          -26.0,
+          -122.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyEarly_03",
+        "anchor_family": "6.50–10.00s",
+        "center_xy_m": [
+          -50.0,
+          -85.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyEarly_04",
+        "anchor_family": "6.50–10.00s",
+        "center_xy_m": [
+          -59.0,
+          -137.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyEarly_05",
+        "anchor_family": "6.50–10.00s",
+        "center_xy_m": [
+          -70.0,
+          -107.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyEarly_06",
+        "anchor_family": "6.50–10.00s",
+        "center_xy_m": [
+          -86.0,
+          -126.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyEarly_07",
+        "anchor_family": "6.50–10.00s",
+        "center_xy_m": [
+          -94.0,
+          -154.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyPitFloor_08",
+        "anchor_family": "11.00s",
+        "center_xy_m": [
+          -268.0,
+          18.200000762939453
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyPitFloor_09",
+        "anchor_family": "11.00s",
+        "center_xy_m": [
+          -284.3999938964844,
+          -3.0999999046325684
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyPitFloor_10",
+        "anchor_family": "11.00s",
+        "center_xy_m": [
+          -288.20001220703125,
+          -25.100000381469727
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyPitFloor_11",
+        "anchor_family": "11.00s",
+        "center_xy_m": [
+          -305.6000061035156,
+          -46.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyPitFloor_12",
+        "anchor_family": "11.00s",
+        "center_xy_m": [
+          -309.6000061035156,
+          -71.5
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      },
+      {
+        "name": "Block_Z2_ConvoyPitFloor_13",
+        "anchor_family": "11.00s",
+        "center_xy_m": [
+          -324.8999938964844,
+          -87.0
+        ],
+        "sample_count": 207,
+        "terrain_z_min_m": 45.0,
+        "terrain_z_max_m": 45.0,
+        "max_footprint_slope_deg": 0.0005540984386387214,
+        "chassis_tilt_deg": 0.0,
+        "mesh_bottom_z_m": 45.0,
+        "maximum_bottom_gap_m": 0.0,
+        "flat_bench_pass": true
+      }
+    ],
+    "all_convoy_flat_pass": true
+  },
+  "excavator_3frame_diagnostic": {
+    "diagnostic_complete": true,
+    "reference_raster_px": [
+      920,
+      360
+    ],
+    "frozen_camera_render_aspect": 2.56,
+    "frame_indices": [
+      750,
+      798,
+      845
+    ],
+    "world_z_range_m": [
+      40.0,
+      105.0
+    ],
+    "camera_axis_depth_range_m": [
+      0.1,
+      450.0
+    ],
+    "maximum_pixel_error_redline_px": 60.0,
+    "landmarks": {
+      "wheel_left": {
+        "bounded_optimum_xyz_m": [
+          -471.8111923365878,
+          63.431969952530324,
+          40.0
+        ],
+        "rms_px": 89.37057446981555,
+        "max_err_px": 121.33668502729896,
+        "exceeds_60px_redline": true,
+        "solver_certificate": {
+          "rms_lower_bound_px": 89.37056458468574,
+          "rms_upper_bound_px": 89.37057446981555,
+          "optimality_gap_rms_px": 9.885129813369531e-06,
+          "optimum_certified_within_px": 1e-05,
+          "bounded_optimum_certified": true,
+          "search_boxes_evaluated": 369
+        },
+        "required_camera_delta_z_for_observed_v_m": 113.61868795522915,
+        "required_camera_delta_pitch_for_observed_v_deg": 16.65481041626277,
+        "frames": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_u": 0.345,
+            "obs_v": 0.27,
+            "proj_u": 0.3441971748986575,
+            "proj_v": 0.4280646102088954,
+            "du_px": -0.7385990932350758,
+            "dv_px": 56.90325967520233,
+            "err_px": 56.908052947575314,
+            "camera_axis_depth_m": 176.200926783844,
+            "required_camera_z_for_observed_v_m": 98.58724676331335,
+            "required_camera_pitch_for_observed_v_deg": -32.31549845649366
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_u": 0.37,
+            "obs_v": 0.32,
+            "proj_u": 0.37364823856112156,
+            "proj_v": 0.1050330947753042,
+            "du_px": 3.3563794762318415,
+            "dv_px": -77.38808588089049,
+            "err_px": 77.46083603664856,
+            "camera_axis_depth_m": 290.1259509017435,
+            "required_camera_z_for_observed_v_m": 163.2666817423846,
+            "required_camera_pitch_for_observed_v_deg": -19.861387062517966
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083333333333334,
+            "obs_u": 0.38,
+            "obs_v": 0.345,
+            "proj_u": 0.4016558691072503,
+            "proj_v": 0.012528321049234292,
+            "du_px": 19.92339957867029,
+            "dv_px": -119.68980442227564,
+            "err_px": 121.33668502729896,
+            "camera_axis_depth_m": 379.2227092172692,
+            "required_camera_z_for_observed_v_m": 212.2059347185425,
+            "required_camera_pitch_for_observed_v_deg": -15.660688040230886
+          }
+        ]
+      },
+      "tower_mid": {
+        "bounded_optimum_xyz_m": [
+          -474.22776391414516,
+          -45.164942399440406,
+          40.0
+        ],
+        "rms_px": 86.00678377801826,
+        "max_err_px": 107.12554910708431,
+        "exceeds_60px_redline": true,
+        "solver_certificate": {
+          "rms_lower_bound_px": 86.00677450672562,
+          "rms_upper_bound_px": 86.00678377801826,
+          "optimality_gap_rms_px": 9.271292640278261e-06,
+          "optimum_certified_within_px": 1e-05,
+          "bounded_optimum_certified": true,
+          "search_boxes_evaluated": 501
+        },
+        "required_camera_delta_z_for_observed_v_m": 115.94972240342985,
+        "required_camera_delta_pitch_for_observed_v_deg": 14.192203334534724,
+        "frames": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_u": 0.595,
+            "obs_v": 0.22,
+            "proj_u": 0.6381682337061316,
+            "proj_v": 0.35011457511801614,
+            "du_px": 39.714775009641166,
+            "dv_px": 46.84124704248581,
+            "err_px": 61.411446641172724,
+            "camera_axis_depth_m": 227.4911076015493,
+            "required_camera_z_for_observed_v_m": 97.71663244797308,
+            "required_camera_pitch_for_observed_v_deg": -31.232771193228835
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_u": 0.615,
+            "obs_v": 0.3,
+            "proj_u": 0.5608161232611517,
+            "proj_v": 0.11450533045719519,
+            "du_px": -49.84916659974037,
+            "dv_px": -66.77808103540973,
+            "err_px": 83.33217576338937,
+            "camera_axis_depth_m": 343.44483675931605,
+            "required_camera_z_for_observed_v_m": 163.91127056775017,
+            "required_camera_pitch_for_observed_v_deg": -20.996921902850467
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083333333333334,
+            "obs_u": 0.535,
+            "obs_v": 0.33,
+            "proj_u": 0.5429865940982385,
+            "proj_v": 0.0331298156015668,
+            "du_px": 7.347666570379373,
+            "dv_px": -106.87326638343596,
+            "err_px": 107.12554910708431,
+            "camera_axis_depth_m": 433.767796337234,
+            "required_camera_z_for_observed_v_m": 213.66635485140293,
+            "required_camera_pitch_for_observed_v_deg": -17.04056785869411
+          }
+        ]
+      },
+      "pivot_base": {
+        "bounded_optimum_xyz_m": [
+          -529.604537928588,
+          17.971375862673625,
+          40.0
+        ],
+        "rms_px": 114.73506828134387,
+        "max_err_px": 153.88486250773394,
+        "exceeds_60px_redline": true,
+        "solver_certificate": {
+          "rms_lower_bound_px": 114.73505836852465,
+          "rms_upper_bound_px": 114.73506828134387,
+          "optimality_gap_rms_px": 9.912819223245606e-06,
+          "optimum_certified_within_px": 1e-05,
+          "bounded_optimum_certified": true,
+          "search_boxes_evaluated": 299
+        },
+        "required_camera_delta_z_for_observed_v_m": 139.54677277062603,
+        "required_camera_delta_pitch_for_observed_v_deg": 20.72401650745631,
+        "frames": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_u": 0.575,
+            "obs_v": 0.45,
+            "proj_u": 0.5940953320150557,
+            "proj_v": 0.6182869496776642,
+            "du_px": 17.567705453851254,
+            "dv_px": 60.5833018839591,
+            "err_px": 63.079003971814565,
+            "camera_axis_depth_m": 155.16914868876785,
+            "required_camera_z_for_observed_v_m": 98.76441287072224,
+            "required_camera_pitch_for_observed_v_deg": -32.71976593161756
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_u": 0.535,
+            "obs_v": 0.505,
+            "proj_u": 0.5172027448274602,
+            "proj_v": 0.20627837505227614,
+            "du_px": -16.373474758736606,
+            "dv_px": -107.53978498118059,
+            "err_px": 108.77911577813794,
+            "camera_axis_depth_m": 271.195777967423,
+            "required_camera_z_for_observed_v_m": 179.63234229923208,
+            "required_camera_pitch_for_observed_v_deg": -16.66247199956409
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083333333333334,
+            "obs_u": 0.495,
+            "obs_v": 0.51,
+            "proj_u": 0.5091785243298751,
+            "proj_v": 0.08408052757809209,
+            "du_px": 13.044242383485111,
+            "dv_px": -153.33101007188685,
+            "err_px": 153.88486250773394,
+            "camera_axis_depth_m": 361.3501417477123,
+            "required_camera_z_for_observed_v_m": 238.3111856413483,
+            "required_camera_pitch_for_observed_v_deg": -11.99574942416125
+          }
+        ]
+      },
+      "left_drum": {
+        "bounded_optimum_xyz_m": [
+          -529.8884733585526,
+          101.65797468305647,
+          40.0
+        ],
+        "rms_px": 141.89006928254244,
+        "max_err_px": 189.15785056053767,
+        "exceeds_60px_redline": true,
+        "solver_certificate": {
+          "rms_lower_bound_px": 141.89006084346468,
+          "rms_upper_bound_px": 141.8900692825424,
+          "optimality_gap_rms_px": 8.439077731736688e-06,
+          "optimum_certified_within_px": 1e-05,
+          "bounded_optimum_certified": true,
+          "search_boxes_evaluated": 191
+        },
+        "required_camera_delta_z_for_observed_v_m": 151.102102978667,
+        "required_camera_delta_pitch_for_observed_v_deg": 25.10936768599511,
+        "frames": [
+          {
+            "i": 750,
+            "t_sec": 12.5,
+            "obs_u": 0.21,
+            "obs_v": 0.63,
+            "proj_u": 0.2358852261314069,
+            "proj_v": 0.8189722162618455,
+            "du_px": 23.814408040894346,
+            "dv_px": 68.02999785426437,
+            "err_px": 72.07778186368826,
+            "camera_axis_depth_m": 114.0375946217145,
+            "required_camera_z_for_observed_v_m": 101.05302743804684,
+            "required_camera_pitch_for_observed_v_deg": -33.286103377201066
+          },
+          {
+            "i": 798,
+            "t_sec": 13.3,
+            "obs_u": 0.355,
+            "obs_v": 0.6,
+            "proj_u": 0.3292335501412156,
+            "proj_v": 0.21851752337722935,
+            "du_px": -23.70513387008163,
+            "dv_px": -137.33369158419742,
+            "err_px": 139.36454432868481,
+            "camera_axis_depth_m": 228.5482051824817,
+            "required_camera_z_for_observed_v_m": 186.2886744966349,
+            "required_camera_pitch_for_observed_v_deg": -13.53543087117353
+          },
+          {
+            "i": 845,
+            "t_sec": 14.083333333333334,
+            "obs_u": 0.37,
+            "obs_v": 0.6,
+            "proj_u": 0.376825445957225,
+            "proj_v": 0.07485112755082002,
+            "du_px": 6.279410280647032,
+            "dv_px": -189.05359408170477,
+            "err_px": 189.15785056053767,
+            "camera_axis_depth_m": 317.7782105588881,
+            "required_camera_z_for_observed_v_m": 252.15513041671386,
+            "required_camera_pitch_for_observed_v_deg": -8.176735691205955
+          }
+        ]
+      }
+    },
+    "exceeds_60px_redline": true,
+    "camera_discrepancy": {
+      "actual_camera_positions_xyz_m": [
+        [
+          -629.0414383,
+          112.5578381,
+          116.9995517
+        ],
+        [
+          -747.0336273,
+          167.8638602,
+          120.2676564
+        ],
+        [
+          -832.9299672,
+          221.3165096,
+          122.5959849
+        ]
+      ],
+      "actual_delta_position_xyz_m": [
+        -203.88852889999998,
+        108.75867149999999,
+        5.596433200000007
+      ],
+      "actual_delta_position_length_m": 231.14995329442118,
+      "actual_horizontal_travel_m": 231.08219499444573,
+      "actual_delta_z_m": 5.596433200000007,
+      "actual_climb_deg": 1.3873389689484483,
+      "actual_pitch_deg": [
+        -26.609942481011164,
+        -27.62766497111174,
+        -27.800000122457675
+      ],
+      "actual_delta_pitch_deg": -1.1900576414465114,
+      "climb_along_initial_sightline_for_same_horizontal_travel_m": 115.76750266855701,
+      "counterfactual_scope": "Each pose alternative matches the observed v. The actual fit uses the frozen camera and both image coordinates."
+    }
+  },
+  "corridor_bilateral_enclosure_audit": {
+    "frame_range_inclusive": [
+      1170,
+      1350
+    ],
+    "subsamples": 721,
+    "minimum_clearance_exclusive_m": 6.0,
+    "maximum_flank_distance_exclusive_m": 160.0,
+    "groups": {
+      "deck_and_gantries": {
+        "object": "Block_Z3_ElevatedCorridor_18_23s",
+        "present": true,
+        "sample_count": 721,
+        "minimum_camera_to_bvh_m": 39.9867057800293,
+        "maximum_camera_to_bvh_m": 303.6150817871094,
+        "min_at_i": 1188.5,
+        "max_at_i": 1350.0,
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0
+      },
+      "left_flanking_structures": {
+        "object": "Block_Z3_CanyonFlankingPlants_18_23s_Left",
+        "present": true,
+        "sample_count": 721,
+        "minimum_camera_to_bvh_m": 77.67798614501953,
+        "maximum_camera_to_bvh_m": 108.55110168457031,
+        "min_at_i": 1209.0,
+        "max_at_i": 1350.0,
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0
+      },
+      "right_flanking_structures": {
+        "object": "Block_Z3_CanyonFlankingPlants_18_23s_Right",
+        "present": true,
+        "sample_count": 721,
+        "minimum_camera_to_bvh_m": 64.05577850341797,
+        "maximum_camera_to_bvh_m": 77.17667388916016,
+        "min_at_i": 1170.0,
+        "max_at_i": 1249.0,
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0
+      },
+      "terrain": {
+        "object": "Haul_UnifiedPitTerrain",
+        "present": true,
+        "sample_count": 721,
+        "minimum_camera_to_bvh_m": 79.62271881103516,
+        "maximum_camera_to_bvh_m": 105.12307739257812,
+        "min_at_i": 1170.0,
+        "max_at_i": 1350.0,
+        "ray_hits": 0,
+        "corner_hits": 0,
+        "small_gap_hits": 0
+      }
+    },
+    "bilateral_enclosed_and_clear_pass": true
+  },
+  "macro_anchor_projections": {
+    "screen_origin": "top_left",
+    "projection_envelopes_include_occluded_geometry": true,
+    "frustum_clipped_geometry_uv": {
+      "Block_Z2_VChevronConveyors_9s": {
+        "545": {
+          "u_min": 0.03922354332522699,
+          "u_max": 1.0,
+          "v_min": 0.0,
+          "v_max": 1.0
+        }
+      },
+      "Block_Z2_PitFloorComplex_11s": {
+        "660": {
+          "u_min": 0.046554383993500835,
+          "u_max": 0.9923794940637812,
+          "v_min": 0.0,
+          "v_max": 1.0
+        }
+      },
+      "Block_Z3_HeroExcavator_12p50_14p08s": {
+        "750": {
+          "u_min": 0.26149125398705253,
+          "u_max": 0.7913617819130195,
+          "v_min": 0.0,
+          "v_max": 0.5870781601772048
+        },
+        "798": {
+          "u_min": 0.3507028842035814,
+          "u_max": 0.6325456483015257,
+          "v_min": 0.0,
+          "v_max": 0.17888784858066745
+        },
+        "845": {
+          "u_min": 0.46765024873891764,
+          "u_max": 0.5288593208188039,
+          "v_min": 0.0,
+          "v_max": 0.06488634275466787
+        }
+      },
+      "Block_Z3_FgBridgeDeck_12p50s": {
+        "750": {
+          "u_min": 0.3109862186206554,
+          "u_max": 1.0,
+          "v_min": 0.5194163118627709,
+          "v_max": 1.0
+        }
+      },
+      "Block_Z3_FgRotaryDrive_12p50s": {
+        "750": {
+          "u_min": 0.0,
+          "u_max": 0.5147112277968496,
+          "v_min": 0.30264696445773853,
+          "v_max": 1.0
+        },
+        "798": {
+          "u_min": 0.29266805378208466,
+          "u_max": 0.46265597936404873,
+          "v_min": 0.0,
+          "v_max": 0.42102404388667003
+        }
+      },
+      "Block_Z3_RotaryPedestal_14s": {
+        "845": {
+          "u_min": 0.49970898805847613,
+          "u_max": 1.0,
+          "v_min": 0.5167181893520068,
+          "v_max": 1.0
+        },
+        "880": {
+          "u_min": 0.5052289555865682,
+          "u_max": 0.869465790374179,
+          "v_min": 0.25002017022796064,
+          "v_max": 1.0
+        },
+        "892": {
+          "u_min": 0.5101779396892913,
+          "u_max": 0.8354004874739326,
+          "v_min": 0.20611792453425679,
+          "v_max": 0.9445474409631859
+        }
+      },
+      "Block_Z3_UpperOverhang_14p67_14p87s": {
+        "845": {
+          "u_min": 0.8826400364725248,
+          "u_max": 1.0,
+          "v_min": 0.03292193673417575,
+          "v_max": 0.2258906076523777
+        },
+        "880": {
+          "u_min": 0.1908174559323064,
+          "u_max": 1.0,
+          "v_min": 0.0,
+          "v_max": 0.35048066720382404
+        },
+        "892": {
+          "u_min": 0.08062827978599407,
+          "u_max": 1.0,
+          "v_min": 0.0,
+          "v_max": 0.32269991261509423
+        }
+      },
+      "Block_Z3_OverhangAbutment": {
+        "845": {
+          "u_min": 0.9993843608491835,
+          "u_max": 1.0,
+          "v_min": 0.9559247291537386,
+          "v_max": 0.9993840517396432
+        },
+        "880": {
+          "u_min": 0.8575109058997578,
+          "u_max": 1.0,
+          "v_min": 0.045051128558199593,
+          "v_max": 0.6497948616114939
+        },
+        "892": {
+          "u_min": 0.83085472826336,
+          "u_max": 0.9667766467620444,
+          "v_min": 0.02214551699974768,
+          "v_max": 0.5762265309131392
+        }
+      },
+      "Block_Z3_TripleBucketWheels_15p5_16p5s": {
+        "930": {
+          "u_min": 0.1477191202239279,
+          "u_max": 1.0,
+          "v_min": 0.1152301446777136,
+          "v_max": 1.0
+        },
+        "990": {
+          "u_min": 0.3939599289071584,
+          "u_max": 1.0,
+          "v_min": 0.0,
+          "v_max": 0.7352833331021923
+        }
+      },
+      "Block_Z3_ElevatedCorridor_18_23s": {
+        "1170": {
+          "u_min": 0.26249815631042495,
+          "u_max": 0.6017759680973573,
+          "v_min": 0.03161136650579754,
+          "v_max": 1.0
+        },
+        "1230": {
+          "u_min": 0.33118278605923074,
+          "u_max": 0.6031923855247573,
+          "v_min": 0.3190613952007692,
+          "v_max": 1.0
+        },
+        "1320": {
+          "u_min": 0.16504191459091042,
+          "u_max": 0.5310205608380707,
+          "v_min": 0.4609331060953798,
+          "v_max": 1.0
+        }
+      },
+      "Block_Z3_CanyonCrossing_20p50s": {
+        "1230": {
+          "u_min": 0.0,
+          "u_max": 1.0,
+          "v_min": 0.7925501834264758,
+          "v_max": 1.0
+        }
+      },
+      "Block_Z3_CanyonFlankingPlants_18_23s_Left": {
+        "1170": {
+          "u_min": 0.0,
+          "u_max": 0.5002470883815808,
+          "v_min": 0.0,
+          "v_max": 1.0
+        },
+        "1230": {
+          "u_min": 0.0,
+          "u_max": 0.5117928933580741,
+          "v_min": 0.0,
+          "v_max": 1.0
+        },
+        "1320": {
+          "u_min": 0.0,
+          "u_max": 0.4985768381442728,
+          "v_min": 0.3211929477106764,
+          "v_max": 1.0
+        }
+      },
+      "Block_Z3_CanyonFlankingPlants_18_23s_Right": {
+        "1170": {
+          "u_min": 0.6290441652561722,
+          "u_max": 1.0,
+          "v_min": 0.0,
+          "v_max": 1.0
+        },
+        "1230": {
+          "u_min": 0.5825653232563512,
+          "u_max": 1.0,
+          "v_min": 0.2634851582457015,
+          "v_max": 1.0
+        },
+        "1320": {
+          "u_min": 0.5268802510264163,
+          "u_max": 0.9707023407531044,
+          "v_min": 0.33415775011090315,
+          "v_max": 1.0
+        }
+      },
+      "Block_Z3_DistantEnginePylon_24p50s": {
+        "1470": {
+          "u_min": 0.3689055379115654,
+          "u_max": 0.5186678437947175,
+          "v_min": 0.0,
+          "v_max": 0.8284281012461899
+        }
+      }
+    },
+    "projected_landmarks": {
+      "750": {
+        "main_wheel_hub": {
+          "u": 0.3450015346404315,
+          "v": 0.2699992975847764,
+          "camera_axis_depth_m": 120.43585196010599
+        },
+        "excavator_pivot": {
+          "u": 0.5750006638486139,
+          "v": 0.44999963917671265,
+          "camera_axis_depth_m": 165.02758220006493
+        }
+      },
+      "798": {
+        "beacon_at_drum_shoulder": {
+          "u": 0.30933652478691354,
+          "v": 0.25949070730940943,
+          "camera_axis_depth_m": 166.88271495495607
+        }
+      },
+      "990": {
+        "bucket_wheel_1_hub": {
+          "u": 0.503336113769087,
+          "v": 0.24491059427024592,
+          "camera_axis_depth_m": 135.41064780782787
+        },
+        "bucket_wheel_2_hub": {
+          "u": 0.668646287694282,
+          "v": 0.3390222002499833,
+          "camera_axis_depth_m": 127.25693576963253
+        },
+        "bucket_wheel_3_hub": {
+          "u": 0.8555052178073954,
+          "v": 0.4513287647056317,
+          "camera_axis_depth_m": 119.33664526623366
+        }
+      }
+    }
+  },
+  "blockout_objects": [
+    "Block_Z1_LeftGantryMasts",
+    "Block_Z1_FgSweepGantry_4p73_5p50",
+    "Block_Z2_VChevronConveyors_9s",
+    "Block_Z2_PitFloorComplex_11s",
+    "Block_Z2_ConvoyEarly_01",
+    "Block_Z2_ConvoyEarly_02",
+    "Block_Z2_ConvoyEarly_03",
+    "Block_Z2_ConvoyEarly_04",
+    "Block_Z2_ConvoyEarly_05",
+    "Block_Z2_ConvoyEarly_06",
+    "Block_Z2_ConvoyEarly_07",
+    "Block_Z2_ConvoyPitFloor_08",
+    "Block_Z2_ConvoyPitFloor_09",
+    "Block_Z2_ConvoyPitFloor_10",
+    "Block_Z2_ConvoyPitFloor_11",
+    "Block_Z2_ConvoyPitFloor_12",
+    "Block_Z2_ConvoyPitFloor_13",
+    "Block_Z3_HeroExcavator_12p50_14p08s",
+    "Block_Z3_FgBridgeDeck_12p50s",
+    "Block_Z3_FgRotaryDrive_12p50s",
+    "Block_Z3_RotaryPedestal_14s",
+    "Block_Z3_UpperOverhang_14p67_14p87s",
+    "Block_Z3_OverhangAbutment",
+    "Block_Z3_TripleBucketWheels_15p5_16p5s",
+    "Block_Z3_BucketWheelYokes",
+    "Block_Z3_BucketWheelBridgeAndTransfer",
+    "Block_Z3_ElevatedCorridor_18_23s",
+    "Block_Z3_CanyonCrossing_20p50s",
+    "Block_Z3_CanyonFlankingPlants_18_23s_Left",
+    "Block_Z3_CanyonFlankingPlants_18_23s_Right",
+    "Block_Z3_DistantEnginePylon_24p50s"
+  ],
+  "rendered_mesh_count": 552,
+  "unexpected_render_meshes": [],
+  "missing_render_meshes": [],
+  "anchor_frames": {
+    "main": [
+      {
+        "stamp": "0p88s",
+        "project_i": 53
+      },
+      {
+        "stamp": "4p73s",
+        "project_i": 284
+      },
+      {
+        "stamp": "5p50s",
+        "project_i": 330
+      },
+      {
+        "stamp": "9p08s",
+        "project_i": 545
+      },
+      {
+        "stamp": "11p00s",
+        "project_i": 660
+      },
+      {
+        "stamp": "12p50s",
+        "project_i": 750
+      },
+      {
+        "stamp": "14p08s",
+        "project_i": 845
+      },
+      {
+        "stamp": "15p50s",
+        "project_i": 930
+      },
+      {
+        "stamp": "16p50s",
+        "project_i": 990
+      },
+      {
+        "stamp": "19p50s",
+        "project_i": 1170
+      },
+      {
+        "stamp": "20p50s",
+        "project_i": 1230
+      },
+      {
+        "stamp": "24p50s",
+        "project_i": 1470
+      }
+    ],
+    "diagnostic": [
+      {
+        "stamp": "13p30s",
+        "project_i": 798
+      },
+      {
+        "stamp": "22p00s",
+        "project_i": 1320
+      }
+    ],
+    "clearance": [
+      {
+        "stamp": "14p67s",
+        "project_i": 880
+      },
+      {
+        "stamp": "14p87s",
+        "project_i": 892
+      }
+    ]
+  },
+  "overhang_14p67s_14p87s_polish_pass": true,
+  "gates": {
+    "camera_freeze": true,
+    "stage1_ground_contact": true,
+    "terrain_continuity": true,
+    "rendered_mesh_coverage": true,
+    "full_bvh_anti_clipping": true,
+    "structure_clearance_windows": true,
+    "overhang_14p08s_top_right": true,
+    "wheel_exposure": true,
+    "convoy_flat_benches": true,
+    "excavator_diagnostic_complete": true,
+    "corridor_bilateral_enclosure": true
+  },
+  "all_gates_pass": true,
+  "audit_elapsed_sec": 65.08875669998815
+}

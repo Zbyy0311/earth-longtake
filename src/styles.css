@@ -1,0 +1,41 @@
+:root {
+  color-scheme: dark;
+  font-family: "Bahnschrift", "Microsoft YaHei", sans-serif;
+  background: #080e18;
+  color: #e4eaf0;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+#player { width: min(95vw, 1600px); }
+#film { aspect-ratio: 1600 / 626; background: #0e1520; overflow: hidden; }
+#picture { display: block; width: 100%; height: 100%; }
+#transport {
+  display: flex; align-items: center; gap: 16px; min-height: 82px; padding: 14px 0;
+}
+.name { margin-right: 16px; flex: 0 0 auto; }
+h1 { margin: 0 0 5px; font: 600 19px/1.1 SimSun, serif; letter-spacing: .14em; }
+.name p, #status { margin: 0; color: #a7b7c3; font-size: 12px; }
+button {
+  border: 1px solid #3b4a5c; background: #161f2d; border-radius: 4px;
+  color: #eef2f7; white-space: nowrap; font: inherit; font-size: 13px;
+  min-height: 38px; min-width: 56px; padding: 5px 10px; cursor: pointer;
+}
+button:hover { background: #243248; }
+button:disabled { opacity: .44; cursor: default; }
+button:focus-visible, input:focus-visible { outline: 2px solid #7bbcef; outline-offset: 3px; }
+input { min-width: 45px; flex: 1; margin: 0; accent-color: #8bbce5; }
+output { color: #bcc9d5; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#film:fullscreen { display: grid; align-items: center; background: #050810; }
+#film:fullscreen canvas { height: auto; }
+#player.screen-fill { width: 100%; }
+#player.screen-fill #transport { padding-inline: 18px; }
+html.render, html.render body { width: 100%; height: 100%; overflow: hidden; }
+html.render body { display: block; }
+html.render #player, html.render #film { width: 100%; height: 100%; }
+html.render #transport, html.render #status { display: none; }
+
+@media (max-width: 680px) {
+  #transport { flex-wrap: wrap; gap: 8px; }
+  .name { flex-basis: 100%; margin-bottom: 5px; }
+}

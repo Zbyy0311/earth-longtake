@@ -1,0 +1,636 @@
+{
+  "camera_anchors": {
+    "0p00s": {
+      "i": 0,
+      "src": 0,
+      "pos": [
+        20.523,
+        2.396,
+        45.705
+      ],
+      "lens": 23.971,
+      "shift_x": 0.0238,
+      "shift_y": 0.0,
+      "world_pitch_deg": 1.3,
+      "world_roll_deg": 0.0,
+      "world_yaw_deg": 59.7
+    },
+    "0p88s": {
+      "i": 53,
+      "src": 21,
+      "pos": [
+        15.001,
+        -11.89,
+        45.618
+      ],
+      "lens": 22.991,
+      "shift_x": -0.0557,
+      "shift_y": 0.0,
+      "world_pitch_deg": 2.64,
+      "world_roll_deg": 0.0,
+      "world_yaw_deg": 53.1
+    },
+    "3p60s": {
+      "i": 216,
+      "src": 86,
+      "pos": [
+        -7.544,
+        -44.896,
+        50.5
+      ],
+      "lens": 23.737,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -16.8,
+      "world_roll_deg": -0.0,
+      "world_yaw_deg": -20.5
+    },
+    "4p73s": {
+      "i": 284,
+      "src": 114,
+      "pos": [
+        -23.459,
+        -60.307,
+        63.658
+      ],
+      "lens": 22.997,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -37.47,
+      "world_roll_deg": -0.0,
+      "world_yaw_deg": -18.9
+    },
+    "5p50s": {
+      "i": 330,
+      "src": 132,
+      "pos": [
+        -36.926,
+        -70.738,
+        70.766
+      ],
+      "lens": 22.623,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -30.89,
+      "world_roll_deg": 0.0,
+      "world_yaw_deg": -17.55
+    },
+    "6p00s": {
+      "i": 360,
+      "src": 144,
+      "pos": [
+        -45.81,
+        -84.707,
+        75.429
+      ],
+      "lens": 22.019,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -38.35,
+      "world_roll_deg": -4.3,
+      "world_yaw_deg": -15.65
+    },
+    "6p50s": {
+      "i": 390,
+      "src": 156,
+      "pos": [
+        -54.224,
+        -97.693,
+        84.797
+      ],
+      "lens": 21.5,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -50.91,
+      "world_roll_deg": -8.89,
+      "world_yaw_deg": -14.02
+    },
+    "7p50s": {
+      "i": 450,
+      "src": 180,
+      "pos": [
+        -89.455,
+        -103.398,
+        111.876
+      ],
+      "lens": 21.5,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -47.5,
+      "world_roll_deg": -9.09,
+      "world_yaw_deg": -13.47
+    },
+    "8p50s": {
+      "i": 510,
+      "src": 204,
+      "pos": [
+        -150.353,
+        -96.874,
+        156.222
+      ],
+      "lens": 21.5,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -43.53,
+      "world_roll_deg": -8.55,
+      "world_yaw_deg": -14.45
+    },
+    "9p08s": {
+      "i": 545,
+      "src": 218,
+      "pos": [
+        -196.53,
+        -88.092,
+        193.108
+      ],
+      "lens": 21.5,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -43.07,
+      "world_roll_deg": -8.18,
+      "world_yaw_deg": -15.59
+    },
+    "9p50s": {
+      "i": 570,
+      "src": 228,
+      "pos": [
+        -234.854,
+        -79.945,
+        224.862
+      ],
+      "lens": 21.5,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -43.17,
+      "world_roll_deg": -7.94,
+      "world_yaw_deg": -16.39
+    },
+    "10p00s": {
+      "i": 600,
+      "src": 240,
+      "pos": [
+        -288.257,
+        -67.82,
+        268.966
+      ],
+      "lens": 21.5,
+      "shift_x": 0.0,
+      "shift_y": 0.0,
+      "world_pitch_deg": -43.34,
+      "world_roll_deg": -7.94,
+      "world_yaw_deg": -17.14
+    }
+  },
+  "ransac_planes": {
+    "ZoneA_4p73s_Road": {
+      "n_candidates": 168,
+      "n_inliers": 139,
+      "inlier_ratio": 0.827,
+      "normal": [
+        0.1253,
+        0.1086,
+        0.9862
+      ],
+      "d": -34.955,
+      "tilt_vs_world_Z_deg": 9.55,
+      "centroid_xyz": [
+        -2.74,
+        -59.09,
+        42.26
+      ],
+      "z_percentiles_10_50_90": [
+        40.61,
+        42.32,
+        45.52
+      ],
+      "depth_percentiles_10_50_90": [
+        23.78,
+        27.55,
+        31.58
+      ],
+      "cam_height_above_plane_m": 18.33,
+      "cam_pitch_vs_world_deg": -37.47,
+      "cam_pitch_vs_plane_deg": -32.26,
+      "cam_roll_vs_world_deg": -0.0,
+      "cam_roll_vs_plane_deg": -9.76,
+      "median_plane_err_m": 0.336
+    },
+    "ZoneB_6p50s_Yard": {
+      "n_candidates": 1750,
+      "n_inliers": 1082,
+      "inlier_ratio": 0.618,
+      "normal": [
+        -0.0005,
+        -0.0717,
+        0.9974
+      ],
+      "d": -52.269,
+      "tilt_vs_world_Z_deg": 4.11,
+      "centroid_xyz": [
+        -25.0,
+        -105.48,
+        44.74
+      ],
+      "z_percentiles_10_50_90": [
+        42.92,
+        45.23,
+        53.26
+      ],
+      "depth_percentiles_10_50_90": [
+        39.45,
+        48.1,
+        57.81
+      ],
+      "cam_height_above_plane_m": 39.35,
+      "cam_pitch_vs_world_deg": -50.91,
+      "cam_pitch_vs_plane_deg": -49.77,
+      "cam_roll_vs_world_deg": -8.89,
+      "cam_roll_vs_plane_deg": -2.69,
+      "median_plane_err_m": 0.45
+    },
+    "ZoneB_6p50s_AllZ": {
+      "n_candidates": 1777,
+      "n_inliers": 1087,
+      "inlier_ratio": 0.612,
+      "normal": [
+        0.0156,
+        -0.0804,
+        0.9966
+      ],
+      "d": -52.758,
+      "tilt_vs_world_Z_deg": 4.7,
+      "centroid_xyz": [
+        -24.96,
+        -105.27,
+        44.78
+      ],
+      "z_percentiles_10_50_90": [
+        42.81,
+        45.22,
+        53.36
+      ],
+      "depth_percentiles_10_50_90": [
+        39.25,
+        48.14,
+        58.12
+      ],
+      "cam_height_above_plane_m": 38.77,
+      "cam_pitch_vs_world_deg": -50.91,
+      "cam_pitch_vs_plane_deg": -48.74,
+      "cam_roll_vs_world_deg": -8.89,
+      "cam_roll_vs_plane_deg": -2.42,
+      "median_plane_err_m": 0.494
+    },
+    "ZoneC_9p08s_MidBench": {
+      "n_candidates": 345,
+      "n_inliers": 241,
+      "inlier_ratio": 0.699,
+      "normal": [
+        0.2909,
+        -0.2681,
+        0.9184
+      ],
+      "d": -116.091,
+      "tilt_vs_world_Z_deg": 23.3,
+      "centroid_xyz": [
+        -150.61,
+        -101.01,
+        144.52
+      ],
+      "z_percentiles_10_50_90": [
+        123.79,
+        144.06,
+        151.3
+      ],
+      "depth_percentiles_10_50_90": [
+        56.84,
+        68.8,
+        104.14
+      ],
+      "cam_height_above_plane_m": 27.71,
+      "cam_pitch_vs_world_deg": -43.07,
+      "cam_pitch_vs_plane_deg": -21.71,
+      "cam_roll_vs_world_deg": -8.18,
+      "cam_roll_vs_plane_deg": 2.99,
+      "median_plane_err_m": 0.851
+    },
+    "ZoneC_9p08s_FgTerrace": {
+      "n_candidates": 148,
+      "n_inliers": 104,
+      "inlier_ratio": 0.703,
+      "normal": [
+        0.5245,
+        -0.3266,
+        0.7863
+      ],
+      "d": -63.46,
+      "tilt_vs_world_Z_deg": 38.16,
+      "centroid_xyz": [
+        -168.51,
+        -98.08,
+        152.45
+      ],
+      "z_percentiles_10_50_90": [
+        145.51,
+        153.53,
+        156.17
+      ],
+      "depth_percentiles_10_50_90": [
+        43.0,
+        47.25,
+        57.22
+      ],
+      "cam_height_above_plane_m": 14.06,
+      "cam_pitch_vs_world_deg": -43.07,
+      "cam_pitch_vs_plane_deg": -5.96,
+      "cam_roll_vs_world_deg": -8.18,
+      "cam_roll_vs_plane_deg": 1.86,
+      "median_plane_err_m": 0.952
+    },
+    "ZoneC_9p08s_AllNear": {
+      "n_candidates": 556,
+      "n_inliers": 422,
+      "inlier_ratio": 0.759,
+      "normal": [
+        0.3301,
+        -0.266,
+        0.9057
+      ],
+      "d": -108.32,
+      "tilt_vs_world_Z_deg": 25.08,
+      "centroid_xyz": [
+        -153.24,
+        -94.82,
+        147.59
+      ],
+      "z_percentiles_10_50_90": [
+        139.25,
+        146.61,
+        155.11
+      ],
+      "depth_percentiles_10_50_90": [
+        45.91,
+        65.59,
+        77.82
+      ],
+      "cam_height_above_plane_m": 25.14,
+      "cam_pitch_vs_world_deg": -43.07,
+      "cam_pitch_vs_plane_deg": -19.51,
+      "cam_roll_vs_world_deg": -8.18,
+      "cam_roll_vs_plane_deg": 2.05,
+      "median_plane_err_m": 1.081
+    },
+    "ZoneC_9p08s_FarPitFloor": {
+      "n_candidates": 949,
+      "n_inliers": 330,
+      "inlier_ratio": 0.348,
+      "normal": [
+        0.0821,
+        -0.1582,
+        0.984
+      ],
+      "d": -67.893,
+      "tilt_vs_world_Z_deg": 10.27,
+      "centroid_xyz": [
+        6.28,
+        -193.23,
+        37.46
+      ],
+      "z_percentiles_10_50_90": [
+        21.53,
+        43.3,
+        80.03
+      ],
+      "depth_percentiles_10_50_90": [
+        190.34,
+        257.35,
+        303.41
+      ],
+      "cam_height_above_plane_m": 119.92,
+      "cam_pitch_vs_world_deg": -43.07,
+      "cam_pitch_vs_plane_deg": -35.67,
+      "cam_roll_vs_world_deg": -8.18,
+      "cam_roll_vs_plane_deg": 1.05,
+      "median_plane_err_m": 1.925
+    },
+    "ZoneC_9p08s_RoadStripOnly": {
+      "n_candidates": 182,
+      "n_inliers": 139,
+      "inlier_ratio": 0.764,
+      "normal": [
+        0.1758,
+        -0.2155,
+        0.9605
+      ],
+      "d": -133.65,
+      "tilt_vs_world_Z_deg": 16.15,
+      "centroid_xyz": [
+        -152.21,
+        -105.54,
+        143.31
+      ],
+      "z_percentiles_10_50_90": [
+        140.56,
+        143.76,
+        149.13
+      ],
+      "depth_percentiles_10_50_90": [
+        59.64,
+        68.38,
+        72.01
+      ],
+      "cam_height_above_plane_m": 36.26,
+      "cam_pitch_vs_world_deg": -43.07,
+      "cam_pitch_vs_plane_deg": -29.33,
+      "cam_roll_vs_world_deg": -8.18,
+      "cam_roll_vs_plane_deg": 2.41,
+      "median_plane_err_m": 0.412
+    }
+  },
+  "probe_trucks": {
+    "6p50s": [
+      {
+        "name": "Truck_BL",
+        "target_uv": [
+          0.27,
+          0.8
+        ],
+        "p_hit_xyz": [
+          -26.91,
+          -85.55,
+          46.24
+        ],
+        "depth_m": 43.11,
+        "world_Zup": {
+          "yaw_deg": -24.04,
+          "fwd": [
+            -0.4074,
+            -0.9133,
+            -0.0
+          ],
+          "bbox_px_w": 202.0,
+          "bbox_px_h": 79.4,
+          "side_wall_px": 26.1,
+          "roof_depth_px": 53.3
+        },
+        "local_Plane": {
+          "fwd": [
+            -0.3745,
+            -0.9248,
+            -0.0667
+          ],
+          "bbox_px_w": 202.6,
+          "bbox_px_h": 79.0,
+          "side_wall_px": 27.3,
+          "roof_depth_px": 51.6
+        }
+      },
+      {
+        "name": "Truck_Mid",
+        "target_uv": [
+          0.56,
+          0.5
+        ],
+        "p_hit_xyz": [
+          -24.65,
+          -110.33,
+          44.46
+        ],
+        "depth_m": 49.66,
+        "world_Zup": {
+          "yaw_deg": -25.58,
+          "fwd": [
+            -0.4317,
+            -0.902,
+            -0.0
+          ],
+          "bbox_px_w": 157.9,
+          "bbox_px_h": 70.2,
+          "side_wall_px": 30.8,
+          "roof_depth_px": 39.4
+        },
+        "local_Plane": {
+          "fwd": [
+            -0.3823,
+            -0.9217,
+            -0.0665
+          ],
+          "bbox_px_w": 157.7,
+          "bbox_px_h": 69.4,
+          "side_wall_px": 31.7,
+          "roof_depth_px": 37.8
+        }
+      },
+      {
+        "name": "Truck_FarR",
+        "target_uv": [
+          0.93,
+          0.58
+        ],
+        "p_hit_xyz": [
+          -38.92,
+          -136.34,
+          42.58
+        ],
+        "depth_m": 46.36,
+        "world_Zup": {
+          "yaw_deg": -25.13,
+          "fwd": [
+            -0.4246,
+            -0.9054,
+            -0.0
+          ],
+          "bbox_px_w": 217.6,
+          "bbox_px_h": 74.9,
+          "side_wall_px": 30.7,
+          "roof_depth_px": 44.1
+        },
+        "local_Plane": {
+          "fwd": [
+            -0.38,
+            -0.9226,
+            -0.0666
+          ],
+          "bbox_px_w": 215.3,
+          "bbox_px_h": 74.1,
+          "side_wall_px": 31.7,
+          "roof_depth_px": 42.4
+        }
+      }
+    ],
+    "9p08s": [
+      {
+        "name": "Truck_L",
+        "target_uv": [
+          0.38,
+          0.57
+        ],
+        "p_hit_xyz": [
+          -146.05,
+          -87.78,
+          146.18
+        ],
+        "depth_m": 66.03,
+        "world_Zup": {
+          "yaw_deg": -27.09,
+          "fwd": [
+            -0.4555,
+            -0.8903,
+            -0.0
+          ],
+          "bbox_px_w": 124.7,
+          "bbox_px_h": 52.7,
+          "side_wall_px": 25.8,
+          "roof_depth_px": 26.9
+        },
+        "local_Plane": {
+          "fwd": [
+            -0.3145,
+            -0.9369,
+            -0.1527
+          ],
+          "bbox_px_w": 118.5,
+          "bbox_px_h": 50.0,
+          "side_wall_px": 31.2,
+          "roof_depth_px": 18.2
+        }
+      },
+      {
+        "name": "Truck_R",
+        "target_uv": [
+          0.7,
+          0.61
+        ],
+        "p_hit_xyz": [
+          -160.36,
+          -120.57,
+          141.44
+        ],
+        "depth_m": 65.64,
+        "world_Zup": {
+          "yaw_deg": -26.8,
+          "fwd": [
+            -0.4509,
+            -0.8926,
+            -0.0
+          ],
+          "bbox_px_w": 126.4,
+          "bbox_px_h": 53.1,
+          "side_wall_px": 25.2,
+          "roof_depth_px": 27.9
+        },
+        "local_Plane": {
+          "fwd": [
+            -0.3176,
+            -0.936,
+            -0.1519
+          ],
+          "bbox_px_w": 128.8,
+          "bbox_px_h": 50.7,
+          "side_wall_px": 30.9,
+          "roof_depth_px": 19.2
+        }
+      }
+    ]
+  }
+}

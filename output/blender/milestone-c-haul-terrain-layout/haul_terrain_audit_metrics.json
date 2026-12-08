@@ -1,0 +1,343 @@
+{
+  "mode": "full",
+  "legacy_hidden_count": 58,
+  "legacy_hidden_names": [
+    "DYN__haul__HaulTraffic-11",
+    "DYN__haul__HaulTraffic-12",
+    "DYN__haul__HaulTraffic-13",
+    "DYN__haul__HaulTraffic-14",
+    "DYN__haul__HaulTraffic-15",
+    "DYN__haul__HaulTraffic-17",
+    "DYN__haul__HaulTraffic-18",
+    "DYN__haul__HaulTraffic-19",
+    "DYN__haul__HaulTraffic-2",
+    "DYN__haul__HaulTraffic-20",
+    "DYN__haul__HaulTraffic-21",
+    "DYN__haul__HaulTraffic-3",
+    "DYN__haul__HaulTraffic-4",
+    "DYN__haul__HaulTraffic-5",
+    "DYN__haul__HaulTraffic-6",
+    "DYN__haul__HaulTraffic-7",
+    "DYN__haul__HaulTraffic-8",
+    "DYN__haul__Hero",
+    "DYN__haul__L1",
+    "DYN__haul__RightTruck1",
+    "DYN__haul__megaWheelL",
+    "DYN__haul__megaWheelM",
+    "DYN__haul__megaWheelR",
+    "DYN__haul__stage2OreTruck",
+    "STATIC__haul__Gravel ridge",
+    "STATIC__haul__Gravel ridge.001",
+    "STATIC__haul__Gravel ridge.002",
+    "STATIC__haul__Gravel ridge.003",
+    "STATIC__haul__Gravel ridge.004",
+    "STATIC__haul__Gravel ridge.005",
+    "STATIC__haul__Gravel ridge.006",
+    "STATIC__haul__Gravel ridge.007",
+    "STATIC__haul__Gravel ridge.008",
+    "STATIC__haul__Gravel ridge.009",
+    "STATIC__haul__Gravel ridge.010",
+    "STATIC__haul__Gravel ridge.011",
+    "STATIC__haul__Gravel ridge.012",
+    "STATIC__haul__Gravel ridge.013",
+    "STATIC__haul__Gravel ridge.014",
+    "STATIC__haul__Gravel ridge.015",
+    "STATIC__haul__Gravel ridge.016",
+    "STATIC__haul__Gravel ridge.017",
+    "STATIC__haul__Gravel ridge.018",
+    "STATIC__haul__Gravel ridge.019",
+    "STATIC__haul__Gravel ridge.020",
+    "STATIC__haul__Gravel ridge.021",
+    "STATIC__haul__Gravel ridge.022",
+    "STATIC__haul__Quarry crossing",
+    "STATIC__haul__megaPedestal",
+    "STATIC__haul__stage1MastsGroup",
+    "STATIC__haul__stage1TowerCrane",
+    "STATIC__haul__stage2ForegroundBoom",
+    "STATIC__haul__stage2MegaExcavator",
+    "STATIC__haul__stage2RigGroup",
+    "STATIC__haul__stage3World",
+    "STATIC__haul__stockpileTransfer",
+    "STATIC__haul__terrain",
+    "STATIC__haul__world_geometry"
+  ],
+  "terrain_continuity": {
+    "mesh_name": "Haul_UnifiedPitTerrain",
+    "grid_s_count": 278,
+    "grid_n_count": 164,
+    "vertex_count": 45592,
+    "quad_count": 45151,
+    "triangle_count": 90302,
+    "z_min_m": 39.483813866114886,
+    "z_max_m": 835.711198679476,
+    "max_abs_dz_ds": 7.068758617283822,
+    "max_abs_dz_dn": 4.832183506894405,
+    "single_connected_sheet": true
+  },
+  "blockout_objects": [
+    "Block_Z1_LeftGantryMasts",
+    "Block_Z1_FgSweepGantry_4p73_5p50",
+    "Block_Z2_VChevronConveyors_9s",
+    "Block_Z2_MidConvoyAndLoader_9s",
+    "Block_Z3_FgGantry_12p50s",
+    "Block_Z3_MidExcavators_12p50_14p08s",
+    "Block_Z3_RotaryPedestal_14s",
+    "Block_Z3_UpperOverhang_14p67_14p87s",
+    "Block_Z3_TripleBucketWheels_15p5_16p5s",
+    "Block_Z3_FlythroughCorridor_19p5_22p5s",
+    "Block_Z3_DistantEnginePylon_24p50s"
+  ],
+  "camera_freeze_audit": {
+    "checked_frame_count": 1575,
+    "time_range_sec": [
+      0.0,
+      26.233333333333334
+    ],
+    "max_json_delta_v3_0_to_6s": 0.0,
+    "max_json_delta_bridge_6_to_26p25s": 0.0,
+    "max_blender_eval_loc_err_m": 0.0,
+    "max_blender_eval_quat_err": 0.0,
+    "max_blender_eval_lens_err_mm": 9.437442933801776e-07,
+    "camera_freeze_pass": true
+  },
+  "stage1_ground_contact_audit": {
+    "sampled_frame_count": 25,
+    "total_wheel_contact_checks": 1500,
+    "threshold_m": 0.005,
+    "global_max_abs_err_m": 7.62939453125e-06,
+    "trucks": {
+      "HeroHaulTruck_CN171_v3": {
+        "max_abs_err_m": 7.62939453125e-06,
+        "min_signed_dz_m": -7.62939453125e-06,
+        "max_signed_dz_m": 7.62939453125e-06
+      },
+      "Traffic_DistLeft_0p88s": {
+        "max_abs_err_m": 7.62939453125e-06,
+        "min_signed_dz_m": -7.62939453125e-06,
+        "max_signed_dz_m": 7.62939453125e-06
+      },
+      "Traffic_FgPass_3p00s": {
+        "max_abs_err_m": 7.62939453125e-06,
+        "min_signed_dz_m": -7.62939453125e-06,
+        "max_signed_dz_m": 7.62939453125e-06
+      },
+      "Traffic_Oncoming1_3p87s": {
+        "max_abs_err_m": 7.62939453125e-06,
+        "min_signed_dz_m": -7.62939453125e-06,
+        "max_signed_dz_m": 7.62939453125e-06
+      },
+      "Traffic_Oncoming2_4p98s": {
+        "max_abs_err_m": 7.62939453125e-06,
+        "min_signed_dz_m": -7.62939453125e-06,
+        "max_signed_dz_m": 7.62939453125e-06
+      }
+    },
+    "stage1_ground_contact_pass": true
+  },
+  "full_bvh_clearance_audit": {
+    "frame_range_exclusive": [
+      0,
+      1515
+    ],
+    "total_subsamples": 4164,
+    "total_subframe_ray_hits": 0,
+    "total_near_clip_corner_hits": 0,
+    "clearance_14p67s_overhang_m": 20.025,
+    "clearance_14p87s_overhang_m": 35.913,
+    "corridor_19p50_to_22p50s_min_clearance_m": 34.464,
+    "corridor_19p50_to_22p50s_min_at_i": 1340,
+    "corridor_19p50_to_22p50s_min_object": "Block_Z3_DistantEnginePylon_24p50s",
+    "corridor_gate_gt_6m_pass": true,
+    "key_frame_clearances": {
+      "14p67s": {
+        "i": 880,
+        "t_sec": 14.6667,
+        "nearest_world_m": 20.025,
+        "nearest_object": "Block_Z3_UpperOverhang_14p67_14p87s"
+      },
+      "14p87s": {
+        "i": 892,
+        "t_sec": 14.8667,
+        "nearest_world_m": 19.386,
+        "nearest_object": "Block_Z3_TripleBucketWheels_15p5_16p5s"
+      },
+      "15p50s": {
+        "i": 930,
+        "t_sec": 15.5,
+        "nearest_world_m": 31.445,
+        "nearest_object": "Haul_UnifiedPitTerrain"
+      },
+      "16p50s": {
+        "i": 990,
+        "t_sec": 16.5,
+        "nearest_world_m": 37.555,
+        "nearest_object": "Haul_UnifiedPitTerrain"
+      },
+      "19p50s": {
+        "i": 1170,
+        "t_sec": 19.5,
+        "nearest_world_m": 50.955,
+        "nearest_object": "Haul_UnifiedPitTerrain"
+      },
+      "20p50s": {
+        "i": 1230,
+        "t_sec": 20.5,
+        "nearest_world_m": 75.72,
+        "nearest_object": "Haul_UnifiedPitTerrain"
+      },
+      "22p00s": {
+        "i": 1320,
+        "t_sec": 22.0,
+        "nearest_world_m": 120.397,
+        "nearest_object": "Haul_UnifiedPitTerrain"
+      },
+      "24p50s": {
+        "i": 1470,
+        "t_sec": 24.5,
+        "nearest_world_m": 272.812,
+        "nearest_object": "Haul_UnifiedPitTerrain"
+      }
+    },
+    "per_object_clearance": {
+      "Haul_UnifiedPitTerrain": {
+        "min_center_m": 0.6132,
+        "min_near_m": 0.5947,
+        "min_at_i": 60,
+        "min_at_t_sec": 1.0,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z1_LeftGantryMasts": {
+        "min_center_m": 25.0111,
+        "min_near_m": 24.924,
+        "min_at_i": 0,
+        "min_at_t_sec": 0.0,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z1_FgSweepGantry_4p73_5p50": {
+        "min_center_m": 2.1373,
+        "min_near_m": 2.0451,
+        "min_at_i": 251,
+        "min_at_t_sec": 4.183,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z2_VChevronConveyors_9s": {
+        "min_center_m": 18.1987,
+        "min_near_m": 18.1382,
+        "min_at_i": 372,
+        "min_at_t_sec": 6.2,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z2_MidConvoyAndLoader_9s": {
+        "min_center_m": 32.7209,
+        "min_near_m": 32.6407,
+        "min_at_i": 381,
+        "min_at_t_sec": 6.35,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z3_FgGantry_12p50s": {
+        "min_center_m": 35.0702,
+        "min_near_m": 35.016,
+        "min_at_i": 723,
+        "min_at_t_sec": 12.05,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z3_MidExcavators_12p50_14p08s": {
+        "min_center_m": 23.0163,
+        "min_near_m": 22.9569,
+        "min_at_i": 702,
+        "min_at_t_sec": 11.7,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z3_RotaryPedestal_14s": {
+        "min_center_m": 39.5436,
+        "min_near_m": 39.4848,
+        "min_at_i": 811,
+        "min_at_t_sec": 13.517,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z3_UpperOverhang_14p67_14p87s": {
+        "min_center_m": 7.1714,
+        "min_near_m": 7.1073,
+        "min_at_i": 866,
+        "min_at_t_sec": 14.433,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z3_TripleBucketWheels_15p5_16p5s": {
+        "min_center_m": 18.3498,
+        "min_near_m": 18.2867,
+        "min_at_i": 896,
+        "min_at_t_sec": 14.933,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z3_FlythroughCorridor_19p5_22p5s": {
+        "min_center_m": 52.9648,
+        "min_near_m": null,
+        "min_at_i": 1193,
+        "min_at_t_sec": 19.883,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Block_Z3_DistantEnginePylon_24p50s": {
+        "min_center_m": 34.4636,
+        "min_near_m": 34.2874,
+        "min_at_i": 1340,
+        "min_at_t_sec": 22.333,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "HeroHaulTruck_CN171_v3": {
+        "min_center_m": 3.3466,
+        "min_near_m": 3.261,
+        "min_at_i": 95,
+        "min_at_t_sec": 1.583,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Traffic_DistLeft_0p88s": {
+        "min_center_m": null,
+        "min_near_m": null,
+        "min_at_i": -1,
+        "min_at_t_sec": null,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Traffic_FgPass_3p00s": {
+        "min_center_m": 0.4921,
+        "min_near_m": 0.4046,
+        "min_at_i": 170,
+        "min_at_t_sec": 2.833,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Traffic_Oncoming1_3p87s": {
+        "min_center_m": 20.0464,
+        "min_near_m": 19.9663,
+        "min_at_i": 215,
+        "min_at_t_sec": 3.583,
+        "ray_hits": 0,
+        "corner_hits": 0
+      },
+      "Traffic_Oncoming2_4p98s": {
+        "min_center_m": 27.9928,
+        "min_near_m": 27.9028,
+        "min_at_i": 254,
+        "min_at_t_sec": 4.233,
+        "ray_hits": 0,
+        "corner_hits": 0
+      }
+    },
+    "bvh_anti_clipping_pass": true
+  },
+  "all_gates_pass": true,
+  "elapsed_sec": 42.29
+}

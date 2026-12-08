@@ -1,0 +1,434 @@
+{
+  "grids": [
+    {
+      "name": "Grid_01_MainHaulRoad_Z45m",
+      "color_rgba": [
+        0.0,
+        0.9,
+        1.0,
+        1.0
+      ],
+      "time_window_sec": [
+        4.5,
+        8.5
+      ],
+      "origin": [
+        -19.787,
+        -103.736,
+        45.0
+      ],
+      "u_axis": [
+        -0.496888,
+        -0.867815,
+        -0.0
+      ],
+      "v_axis": [
+        0.867815,
+        -0.496888,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "u_range_m": [
+        -48.0,
+        36.0
+      ],
+      "v_range_m": [
+        -24.0,
+        36.0
+      ],
+      "cell_size_m": 12.0,
+      "inlier_points": 2198,
+      "total_zone_points": 5392,
+      "plane_std_m": 1.109
+    },
+    {
+      "name": "Grid_02_PitTerrace_9s_to_12s",
+      "color_rgba": [
+        0.22,
+        1.0,
+        0.3,
+        1.0
+      ],
+      "time_window_sec": [
+        8.5,
+        12.2
+      ],
+      "origin": [
+        -213.586,
+        -80.291,
+        198.206
+      ],
+      "u_axis": [
+        -0.783836,
+        0.199867,
+        0.587924
+      ],
+      "v_axis": [
+        -0.351616,
+        -0.923236,
+        -0.154925
+      ],
+      "normal": [
+        0.511828,
+        -0.328159,
+        0.793942
+      ],
+      "u_range_m": [
+        -210.0,
+        280.0
+      ],
+      "v_range_m": [
+        -105.0,
+        105.0
+      ],
+      "cell_size_m": 35.0,
+      "inlier_points": 3598,
+      "total_zone_points": 6495,
+      "plane_std_m": 7.68
+    },
+    {
+      "name": "Grid_03_ExcavatorRotunda_12s_to_15s",
+      "color_rgba": [
+        1.0,
+        0.88,
+        0.08,
+        1.0
+      ],
+      "time_window_sec": [
+        12.0,
+        15.2
+      ],
+      "origin": [
+        -717.009,
+        32.417,
+        659.602
+      ],
+      "u_axis": [
+        -0.780432,
+        -0.005123,
+        0.62522
+      ],
+      "v_axis": [
+        -0.22251,
+        -0.932225,
+        -0.285386
+      ],
+      "normal": [
+        0.584308,
+        -0.361842,
+        0.726398
+      ],
+      "u_range_m": [
+        -297.5,
+        192.5
+      ],
+      "v_range_m": [
+        -105.0,
+        140.0
+      ],
+      "cell_size_m": 35.0,
+      "inlier_points": 1845,
+      "total_zone_points": 4928,
+      "plane_std_m": 9.022
+    },
+    {
+      "name": "Grid_04_TripleWheelRidge_15p5s_to_18s",
+      "color_rgba": [
+        1.0,
+        0.25,
+        0.65,
+        1.0
+      ],
+      "time_window_sec": [
+        15.2,
+        18.2
+      ],
+      "origin": [
+        -1032.277,
+        143.481,
+        984.311
+      ],
+      "u_axis": [
+        -0.763001,
+        0.128145,
+        0.633568
+      ],
+      "v_axis": [
+        0.399174,
+        0.864341,
+        0.3059
+      ],
+      "normal": [
+        -0.508419,
+        0.486306,
+        -0.710645
+      ],
+      "u_range_m": [
+        -112.0,
+        70.0
+      ],
+      "v_range_m": [
+        -42.0,
+        56.0
+      ],
+      "cell_size_m": 14.0,
+      "inlier_points": 1079,
+      "total_zone_points": 3282,
+      "plane_std_m": 3.36
+    },
+    {
+      "name": "Grid_05_ElevatedCorridor_18p5s_to_24s",
+      "color_rgba": [
+        0.05,
+        1.0,
+        0.8,
+        1.0
+      ],
+      "time_window_sec": [
+        18.5,
+        24.2
+      ],
+      "origin": [
+        -971.028,
+        429.231,
+        1057.292
+      ],
+      "u_axis": [
+        -0.288348,
+        -0.93056,
+        -0.22564
+      ],
+      "v_axis": [
+        0.902818,
+        -0.185705,
+        -0.387858
+      ],
+      "normal": [
+        0.319022,
+        -0.31555,
+        0.893674
+      ],
+      "u_range_m": [
+        -40.0,
+        60.0
+      ],
+      "v_range_m": [
+        -20.0,
+        10.0
+      ],
+      "cell_size_m": 10.0,
+      "inlier_points": 2830,
+      "total_zone_points": 6123,
+      "plane_std_m": 1.916
+    }
+  ],
+  "landmarks": [
+    {
+      "name": "LM_01_MainHaulRoad",
+      "label": "Main Haul Road (Z=45m)",
+      "target_t_sec": 4.73,
+      "target_i": 284,
+      "position": [
+        -0.339,
+        -66.958,
+        45.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius_m": 16.0,
+      "color_rgba": [
+        0.0,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "verified_proj_uv": [
+        0.4749,
+        0.5104
+      ],
+      "verified_depth_m": 30.4
+    },
+    {
+      "name": "LM_02_9s_ChevronConveyorApex",
+      "label": "9s Chevron Conveyor Apex",
+      "target_t_sec": 9.08,
+      "target_i": 545,
+      "position": [
+        -140.262,
+        -95.647,
+        147.538
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius_m": 28.0,
+      "color_rgba": [
+        0.2,
+        1.0,
+        0.25,
+        1.0
+      ],
+      "verified_proj_uv": [
+        0.4297,
+        0.4167
+      ],
+      "verified_depth_m": 72.2
+    },
+    {
+      "name": "LM_03_11s_PitFloor",
+      "label": "11s Pit Floor",
+      "target_t_sec": 11.0,
+      "target_i": 660,
+      "position": [
+        -333.792,
+        -67.105,
+        278.403
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius_m": 40.0,
+      "color_rgba": [
+        0.55,
+        1.0,
+        0.15,
+        1.0
+      ],
+      "verified_proj_uv": [
+        0.5236,
+        0.5888
+      ],
+      "verified_depth_m": 161.0
+    },
+    {
+      "name": "LM_04_13s_MidgroundExcavator",
+      "label": "12.5-14.1s Midground Excavator",
+      "target_t_sec": 12.5,
+      "target_i": 750,
+      "position": [
+        -464.719,
+        -81.146,
+        426.879
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius_m": 48.0,
+      "color_rgba": [
+        1.0,
+        0.9,
+        0.05,
+        1.0
+      ],
+      "verified_proj_uv": [
+        0.5596,
+        0.4118
+      ],
+      "verified_depth_m": 392.1
+    },
+    {
+      "name": "LM_05_14p5s_SteppedRotunda",
+      "label": "14.1-14.9s Stepped Rotunda & Cantilever",
+      "target_t_sec": 14.08,
+      "target_i": 845,
+      "position": [
+        -946.932,
+        59.999,
+        872.527
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius_m": 32.0,
+      "color_rgba": [
+        1.0,
+        0.55,
+        0.0,
+        1.0
+      ],
+      "verified_proj_uv": [
+        0.8314,
+        0.5824
+      ],
+      "verified_depth_m": 90.1
+    },
+    {
+      "name": "LM_06_16s_TripleBucketWheel",
+      "label": "15.5-17.0s Triple Bucket Wheel",
+      "target_t_sec": 16.5,
+      "target_i": 990,
+      "position": [
+        -1047.494,
+        161.575,
+        1005.321
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius_m": 18.0,
+      "color_rgba": [
+        1.0,
+        0.18,
+        0.6,
+        1.0
+      ],
+      "verified_proj_uv": [
+        0.4897,
+        0.3509
+      ],
+      "verified_depth_m": 57.9
+    },
+    {
+      "name": "LM_07_20p5s_ElevatedCorridorAxis",
+      "label": "19.5-22.5s Elevated Corridor Axis",
+      "target_t_sec": 20.5,
+      "target_i": 1230,
+      "position": [
+        -971.01,
+        426.474,
+        1052.183
+      ],
+      "normal": [
+        0.319022,
+        -0.31555,
+        0.893674
+      ],
+      "axis_dir": [
+        0.207627,
+        0.943309,
+        0.258958
+      ],
+      "axis_half_length_m": 95.0,
+      "radius_m": 14.0,
+      "color_rgba": [
+        0.05,
+        1.0,
+        0.85,
+        1.0
+      ],
+      "verified_proj_uv": [
+        0.4471,
+        0.5255
+      ],
+      "verified_depth_m": 15.7
+    }
+  ],
+  "display_sparse_point_count": 1655
+}

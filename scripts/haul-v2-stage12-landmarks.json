@@ -1,0 +1,1353 @@
+{
+  "artifact": "Manual original-film native-frame landmarks for the v2 Stage 1/2 layout comparison",
+  "source": "Original 24 fps reference frames cropped to 920×360; pixel coordinates refer to the top-half reference image.",
+  "dimensionsPx": {
+    "width": 920,
+    "height": 360
+  },
+  "nativeTimeline": {
+    "fps": 24,
+    "frameOrigin": 0,
+    "referenceFilenameRule": "ref/fNNN.png stores original native zero-based frame NNN."
+  },
+  "coordinateConvention": {
+    "origin": "top-left",
+    "x_y": "Integer native pixel indices; the selected image point is the center of pixel (x,y).",
+    "normalized": "u=(x+0.5)/920, v=(y+0.5)/360"
+  },
+  "version": "v2-stage12",
+  "layoutLabels": [
+    "v2 prototype whiteboxes",
+    "v2 frozen camera, revised whiteboxes"
+  ],
+  "anchors": [
+    {
+      "requestedTimeSeconds": 4.0,
+      "nativeFrame": 96,
+      "nativeTimeSeconds": 4.0,
+      "sourceImage": "ref/f096.png",
+      "overlayName": "f096-t4.00.png",
+      "markers": [
+        {
+          "id": "stage1HeroFrontNearWheel",
+          "x": 556,
+          "y": 245,
+          "definition": "Center of the front steer axle tire on the camera-facing side, beneath the cab; target the dark rubber silhouette, not the hub highlight, snow edge, or bumper lamp.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "snow_soft_edge",
+            "motion_blur"
+          ],
+          "label": "front near wheel",
+          "labelOffset": [
+            12,
+            -18
+          ],
+          "normalized": {
+            "u": 0.604891304,
+            "v": 0.681944444
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "Hero",
+            "point": [
+              -2.74,
+              1.44,
+              9.25
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "Hero",
+            "point": [
+              -2.74,
+              1.44,
+              9.25
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ],
+      "note": "Authored Stage 1 observation; confidence medium-high. Visible front camera-facing steer tire beneath the cab; softened by snow and motion blur."
+    },
+    {
+      "requestedTimeSeconds": 4.5,
+      "nativeFrame": 108,
+      "nativeTimeSeconds": 4.5,
+      "sourceImage": "ref/f108.png",
+      "overlayName": "f108-t4.50.png",
+      "markers": [
+        {
+          "id": "stage1HeroFrontNearWheel",
+          "x": 552,
+          "y": 236,
+          "definition": "Center of the front steer axle tire on the camera-facing side, beneath the cab; target the dark rubber silhouette, not the hub highlight, snow edge, or bumper lamp.",
+          "uncertaintyPx": 7,
+          "occlusionFlags": [],
+          "label": "front near wheel",
+          "labelOffset": [
+            12,
+            -18
+          ],
+          "normalized": {
+            "u": 0.600543478,
+            "v": 0.656944444
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "Hero",
+            "point": [
+              -2.74,
+              1.44,
+              9.25
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "Hero",
+            "point": [
+              -2.74,
+              1.44,
+              9.25
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ],
+      "note": "Authored Stage 1 observation; confidence high. Clearest near-side front steer tire center among the sampled frames."
+    },
+    {
+      "requestedTimeSeconds": 4.625,
+      "nativeFrame": 111,
+      "nativeTimeSeconds": 4.625,
+      "sourceImage": "ref/f111.png",
+      "overlayName": "f111-t4.62.png",
+      "markers": [
+        {
+          "id": "stage1HeroFrontNearWheel",
+          "x": 550,
+          "y": 238,
+          "definition": "Center of the front steer axle tire on the camera-facing side, beneath the cab; target the dark rubber silhouette, not the hub highlight, snow edge, or bumper lamp.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "snow_soft_edge",
+            "motion_blur"
+          ],
+          "label": "front near wheel",
+          "labelOffset": [
+            12,
+            -18
+          ],
+          "normalized": {
+            "u": 0.598369565,
+            "v": 0.6625
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "Hero",
+            "point": [
+              -2.74,
+              1.44,
+              9.25
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "Hero",
+            "point": [
+              -2.74,
+              1.44,
+              9.25
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ],
+      "note": "Authored Stage 1 observation; confidence high. Same tire; lower edge partly softened by snow spray."
+    },
+    {
+      "requestedTimeSeconds": 5.0,
+      "nativeFrame": 120,
+      "nativeTimeSeconds": 5.0,
+      "sourceImage": "ref/f120.png",
+      "overlayName": "f120-t5.00.png",
+      "markers": [
+        {
+          "id": "stage1HeroFrontNearWheel",
+          "x": 552,
+          "y": 236,
+          "definition": "Center of the front steer axle tire on the camera-facing side, beneath the cab; target the dark rubber silhouette, not the hub highlight, snow edge, or bumper lamp.",
+          "uncertaintyPx": 10,
+          "occlusionFlags": [
+            "snow_soft_edge"
+          ],
+          "label": "front near wheel",
+          "labelOffset": [
+            12,
+            -18
+          ],
+          "normalized": {
+            "u": 0.600543478,
+            "v": 0.656944444
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "Hero",
+            "point": [
+              -2.74,
+              1.44,
+              9.25
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "Hero",
+            "point": [
+              -2.74,
+              1.44,
+              9.25
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ],
+      "note": "Authored Stage 1 observation; confidence medium. Same tire; snow and shadow soften the silhouette."
+    },
+    {
+      "requestedTimeSeconds": 8.25,
+      "nativeFrame": 198,
+      "nativeTimeSeconds": 8.25,
+      "sourceImage": "ref/f198.png",
+      "overlayName": "f198-t8.25.png",
+      "markers": [
+        {
+          "id": "stage2YardRedSupport",
+          "x": 485,
+          "y": 254,
+          "definition": "Bright red cap at the head of the foreground beam/truss; this is the foreground red-capped head, not the faint distant red glint.",
+          "uncertaintyPx": 7,
+          "occlusionFlags": [
+            "motion_blur",
+            "red_cap_bloom"
+          ],
+          "label": "red beam head",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.527717391,
+            "v": 0.706944444
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -44.78,
+              58.544,
+              100.7
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2OreTruck",
+          "x": 804,
+          "y": 258,
+          "definition": "Approximate center point on the roof/bed silhouette of the moving ore truck at the right side of frame.",
+          "uncertaintyPx": 14,
+          "occlusionFlags": [
+            "motion_blur",
+            "haze"
+          ],
+          "label": "ore truck bed",
+          "labelOffset": [
+            -82,
+            -20
+          ],
+          "normalized": {
+            "u": 0.874456522,
+            "v": 0.718055556
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "stage2OreTruck",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "HaulTraffic-16",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "allowBaselineClipping": true,
+          "featureType": "object_surface_sample",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 8.416666666666666,
+      "nativeFrame": 202,
+      "nativeTimeSeconds": 8.416666666666666,
+      "sourceImage": "ref/f202.png",
+      "overlayName": "f202-t8.42.png",
+      "markers": [
+        {
+          "id": "stage2YardRedSupport",
+          "x": 451,
+          "y": 199,
+          "definition": "Same bright red cap at the foreground beam/truss head, partly softened as the structure moves across the image.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "motion_blur",
+            "partial_occlusion",
+            "red_cap_bloom"
+          ],
+          "label": "red beam head",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.49076087,
+            "v": 0.554166667
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -44.78,
+              58.544,
+              100.7
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2OreTruck",
+          "x": 757,
+          "y": 230,
+          "definition": "Approximate center point on the roof/bed silhouette of the moving ore truck.",
+          "uncertaintyPx": 15,
+          "occlusionFlags": [
+            "motion_blur",
+            "haze"
+          ],
+          "label": "ore truck bed",
+          "labelOffset": [
+            -82,
+            -20
+          ],
+          "normalized": {
+            "u": 0.823369565,
+            "v": 0.640277778
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "stage2OreTruck",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "HaulTraffic-16",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "allowBaselineClipping": true,
+          "featureType": "object_surface_sample",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 8.75,
+      "nativeFrame": 210,
+      "nativeTimeSeconds": 8.75,
+      "sourceImage": "ref/f210.png",
+      "overlayName": "f210-t8.75.png",
+      "markers": [
+        {
+          "id": "stage2YardEastApex",
+          "x": 333,
+          "y": 119,
+          "definition": "Apex of the central/left upward-folded belt where its rising conveyor meets the upper bend; do not substitute the far-right east-light tower.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure"
+          ],
+          "label": "folded belt apex",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.3625,
+            "v": 0.331944444
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -136.341,
+              56.132,
+              93.808
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 9.0,
+      "nativeFrame": 216,
+      "nativeTimeSeconds": 9.0,
+      "sourceImage": "ref/f216.png",
+      "overlayName": "f216-t9.00.png",
+      "markers": [
+        {
+          "id": "stage2YardEastApex",
+          "x": 377,
+          "y": 129,
+          "definition": "Apex of the central/left upward-folded belt where its rising conveyor meets the upper bend; do not substitute the far-right east-light tower.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure"
+          ],
+          "label": "folded belt apex",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.410326087,
+            "v": 0.359722222
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -136.341,
+              56.132,
+              93.808
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2OreTruck",
+          "x": 700,
+          "y": 223,
+          "definition": "Approximate center point on the moving ore truck roof/bed silhouette.",
+          "uncertaintyPx": 15,
+          "occlusionFlags": [
+            "motion_blur",
+            "haze"
+          ],
+          "label": "ore truck bed",
+          "labelOffset": [
+            -82,
+            -20
+          ],
+          "normalized": {
+            "u": 0.761413043,
+            "v": 0.620833333
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "stage2OreTruck",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "HaulTraffic-16",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "allowBaselineClipping": true,
+          "featureType": "object_surface_sample",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 9.25,
+      "nativeFrame": 222,
+      "nativeTimeSeconds": 9.25,
+      "sourceImage": "ref/f222.png",
+      "overlayName": "f222-t9.25.png",
+      "markers": [
+        {
+          "id": "stage2YardEastApex",
+          "x": 386,
+          "y": 139,
+          "definition": "Apex of the central/left upward-folded belt where its rising conveyor meets the upper bend; do not substitute the far-right east-light tower.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "foreground_occlusion_nearby"
+          ],
+          "label": "folded belt apex",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.420108696,
+            "v": 0.3875
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -136.341,
+              56.132,
+              93.808
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2OreTruck",
+          "x": 617,
+          "y": 209,
+          "definition": "Approximate center point on the moving ore truck roof/bed silhouette.",
+          "uncertaintyPx": 15,
+          "occlusionFlags": [
+            "motion_blur",
+            "haze"
+          ],
+          "label": "ore truck bed",
+          "labelOffset": [
+            -82,
+            -20
+          ],
+          "normalized": {
+            "u": 0.671195652,
+            "v": 0.581944444
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "stage2OreTruck",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "HaulTraffic-16",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "allowBaselineClipping": true,
+          "featureType": "object_surface_sample",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 9.5,
+      "nativeFrame": 228,
+      "nativeTimeSeconds": 9.5,
+      "sourceImage": "ref/f228.png",
+      "overlayName": "f228-t9.50.png",
+      "markers": [
+        {
+          "id": "stage2YardEastApex",
+          "x": 390,
+          "y": 147,
+          "definition": "Apex of the central/left upward-folded belt where its rising conveyor meets the upper bend; do not substitute the far-right east-light tower.",
+          "uncertaintyPx": 11,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "foreground_occlusion_nearby",
+            "motion_blur",
+            "partial_occlusion"
+          ],
+          "label": "folded belt apex",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.424456522,
+            "v": 0.409722222
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -136.341,
+              56.132,
+              93.808
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2OreTruck",
+          "x": 553,
+          "y": 181,
+          "definition": "Approximate center point on the moving ore truck roof/bed silhouette.",
+          "uncertaintyPx": 17,
+          "occlusionFlags": [
+            "motion_blur",
+            "haze"
+          ],
+          "label": "ore truck bed",
+          "labelOffset": [
+            -82,
+            -20
+          ],
+          "normalized": {
+            "u": 0.601630435,
+            "v": 0.504166667
+          },
+          "proxy": {
+            "kind": "object-local",
+            "object": "stage2OreTruck",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "beforeProxy": {
+            "kind": "object-local",
+            "object": "HaulTraffic-16",
+            "point": [
+              0,
+              5.1,
+              -4.8
+            ]
+          },
+          "allowBaselineClipping": true,
+          "featureType": "object_surface_sample",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 9.666666666666666,
+      "nativeFrame": 232,
+      "nativeTimeSeconds": 9.666666666666666,
+      "sourceImage": "ref/f232.png",
+      "overlayName": "f232-t9.67.png",
+      "markers": [
+        {
+          "id": "stage2LoaderRedBeltLamp",
+          "x": 67,
+          "y": 158,
+          "definition": "Center of the bright red/orange lamp at the loader red-belt/head assembly; tracked across consecutive reference frames.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "glow_bloom",
+            "motion_blur",
+            "partial_occlusion"
+          ],
+          "label": "red belt lamp",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.073369565,
+            "v": 0.440277778
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -167.70006799,
+              51.80358926,
+              57.603881606
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 9.75,
+      "nativeFrame": 234,
+      "nativeTimeSeconds": 9.75,
+      "sourceImage": "ref/f234.png",
+      "overlayName": "f234-t9.75.png",
+      "markers": [
+        {
+          "id": "stage2LoaderRedBeltLamp",
+          "x": 170,
+          "y": 156,
+          "definition": "Center of the bright red/orange lamp at the loader red-belt/head assembly; tracked across consecutive reference frames.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "glow_bloom",
+            "motion_blur",
+            "partial_occlusion"
+          ],
+          "label": "red belt lamp",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.185326087,
+            "v": 0.434722222
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -167.70006799,
+              51.80358926,
+              57.603881606
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 10.0,
+      "nativeFrame": 240,
+      "nativeTimeSeconds": 10.0,
+      "sourceImage": "ref/f240.png",
+      "overlayName": "f240-t10.00.png",
+      "markers": [
+        {
+          "id": "stage2LoaderRedBeltLamp",
+          "x": 293,
+          "y": 147,
+          "definition": "Center of the bright red/orange lamp at the loader red-belt/head assembly; tracked across consecutive reference frames.",
+          "uncertaintyPx": 8,
+          "occlusionFlags": [
+            "glow_bloom",
+            "motion_blur"
+          ],
+          "label": "red belt lamp",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.319021739,
+            "v": 0.409722222
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -167.70006799,
+              51.80358926,
+              57.603881606
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2LoaderHook",
+          "x": 465,
+          "y": 64,
+          "definition": "Approximate visible tip/center of the loader hook suspended near the upper mechanism.",
+          "uncertaintyPx": 11,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "motion_blur"
+          ],
+          "label": "loader hook",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.505978261,
+            "v": 0.179166667
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -184.75756658,
+              58.91756128,
+              70.9404559
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 10.25,
+      "nativeFrame": 246,
+      "nativeTimeSeconds": 10.25,
+      "sourceImage": "ref/f246.png",
+      "overlayName": "f246-t10.25.png",
+      "markers": [
+        {
+          "id": "stage2LoaderRedBeltLamp",
+          "x": 335,
+          "y": 137,
+          "definition": "Center of the bright red/orange lamp at the loader red-belt/head assembly; tracked across consecutive reference frames.",
+          "uncertaintyPx": 10,
+          "occlusionFlags": [
+            "glow_bloom",
+            "motion_blur"
+          ],
+          "label": "red belt lamp",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.364673913,
+            "v": 0.381944444
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -167.70006799,
+              51.80358926,
+              57.603881606
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2LoaderHook",
+          "x": 451,
+          "y": 78,
+          "definition": "Approximate visible tip/center of the loader hook suspended near the upper mechanism.",
+          "uncertaintyPx": 11,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "motion_blur"
+          ],
+          "label": "loader hook",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.49076087,
+            "v": 0.218055556
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -184.75756658,
+              58.91756128,
+              70.9404559
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 11.5,
+      "nativeFrame": 276,
+      "nativeTimeSeconds": 11.5,
+      "sourceImage": "ref/f276.png",
+      "overlayName": "f276-t11.50.png",
+      "markers": [
+        {
+          "id": "stage2ForegroundBoomLowerTip",
+          "x": 471,
+          "y": 42,
+          "definition": "Approximate lower tip of the foreground overhead boom/truss near the upper center of the frame; point remains low-to-moderate confidence in haze.",
+          "uncertaintyPx": 13,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "edge_soft",
+            "foreground_occlusion_nearby"
+          ],
+          "label": "boom lower tip",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.5125,
+            "v": 0.118055556
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -441.4726123750583,
+              64.51512118321826,
+              -36.881757945347864
+            ]
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2QuarryCrossingDeck",
+          "x": 480,
+          "y": 244,
+          "definition": "Approximate centroid of the visible quarry-crossing deck/platform silhouette. The image-side center is semantically ambiguous and the baseline point is behind the camera; keep this low-weight diagnostic.",
+          "uncertaintyPx": 18,
+          "occlusionFlags": [
+            "haze",
+            "motion_blur",
+            "center_semantic_uncertain",
+            "partial_occlusion"
+          ],
+          "label": "crossing deck center",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.522282609,
+            "v": 0.679166667
+          },
+          "beforeProxy": {
+            "kind": "world-point",
+            "point": [
+              -572.57670038,
+              69.69564188,
+              -94.97688896
+            ]
+          },
+          "allowBaselineClipping": true,
+          "featureType": "screen_space_outline_sample",
+          "crossFramePhysicalMatch": false
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 12.5,
+      "nativeFrame": 300,
+      "nativeTimeSeconds": 12.5,
+      "sourceImage": "ref/f300.png",
+      "overlayName": "f300-t12.50.png",
+      "markers": [
+        {
+          "id": "stage2RevealWheelHub",
+          "x": 327,
+          "y": 78,
+          "definition": "Disk center estimate is partially obscured by the watermark and haze; diagnostic only.",
+          "uncertaintyPx": 18,
+          "occlusionFlags": [
+            "haze",
+            "watermark_overlap",
+            "soft_edge"
+          ],
+          "label": "wheel hub",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.355978261,
+            "v": 0.218055556
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 13.0,
+      "nativeFrame": 312,
+      "nativeTimeSeconds": 13.0,
+      "sourceImage": "ref/f312.png",
+      "overlayName": "f312-t13.00.png",
+      "markers": [
+        {
+          "id": "stage2RevealWheelHub",
+          "x": 335,
+          "y": 95,
+          "definition": "Disk center becomes more legible; retain as a diagnostic lead-in.",
+          "uncertaintyPx": 13,
+          "occlusionFlags": [
+            "haze",
+            "low_contrast",
+            "motion_blur"
+          ],
+          "label": "wheel hub",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.364673913,
+            "v": 0.265277778
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 13.25,
+      "nativeFrame": 318,
+      "nativeTimeSeconds": 13.25,
+      "sourceImage": "ref/f318.png",
+      "overlayName": "f318-t13.25.png",
+      "markers": [
+        {
+          "id": "stage2RevealWheelHub",
+          "x": 350,
+          "y": 112,
+          "definition": "Center of the visible dark bucket-wheel face at the excavator boom tip.",
+          "uncertaintyPx": 10,
+          "occlusionFlags": [
+            "haze",
+            "soft_edge"
+          ],
+          "label": "wheel hub",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.380978261,
+            "v": 0.3125
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 13.5,
+      "nativeFrame": 324,
+      "nativeTimeSeconds": 13.5,
+      "sourceImage": "ref/f324.png",
+      "overlayName": "f324-t13.50.png",
+      "markers": [
+        {
+          "id": "stage2RevealWheelHub",
+          "x": 350,
+          "y": 113,
+          "definition": "Center of the dark bucket-wheel face at the excavator boom tip.",
+          "uncertaintyPx": 9,
+          "occlusionFlags": [
+            "haze",
+            "motion_blur"
+          ],
+          "label": "wheel hub",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.380978261,
+            "v": 0.315277778
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2RevealMastLeftTop",
+          "x": 468,
+          "y": 58,
+          "definition": "Screen-left tip of the paired vertical extraction masts above the twin-tower structure.",
+          "uncertaintyPx": 10,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "soft_tip",
+            "motion_blur"
+          ],
+          "label": "mast L",
+          "labelOffset": [
+            -48,
+            -20
+          ],
+          "normalized": {
+            "u": 0.50923913,
+            "v": 0.1625
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2RevealMastRightTop",
+          "x": 511,
+          "y": 67,
+          "definition": "Screen-right tip of the paired vertical extraction masts above the twin-tower structure.",
+          "uncertaintyPx": 10,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "soft_tip",
+            "motion_blur"
+          ],
+          "label": "mast R",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.555978261,
+            "v": 0.1875
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 13.75,
+      "nativeFrame": 330,
+      "nativeTimeSeconds": 13.75,
+      "sourceImage": "ref/f330.png",
+      "overlayName": "f330-t13.75.png",
+      "markers": [
+        {
+          "id": "stage2RevealWheelHub",
+          "x": 352,
+          "y": 115,
+          "definition": "Center of the dark bucket-wheel face at the excavator boom tip.",
+          "uncertaintyPx": 9,
+          "occlusionFlags": [
+            "haze",
+            "motion_blur"
+          ],
+          "label": "wheel hub",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.383152174,
+            "v": 0.320833333
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2RevealMastLeftTop",
+          "x": 482,
+          "y": 66,
+          "definition": "Screen-left tip of the paired vertical extraction masts above the twin-tower structure.",
+          "uncertaintyPx": 10,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "soft_tip",
+            "motion_blur"
+          ],
+          "label": "mast L",
+          "labelOffset": [
+            -48,
+            -20
+          ],
+          "normalized": {
+            "u": 0.524456522,
+            "v": 0.184722222
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2RevealMastRightTop",
+          "x": 520,
+          "y": 72,
+          "definition": "Screen-right tip of the paired vertical extraction masts above the twin-tower structure.",
+          "uncertaintyPx": 10,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "soft_tip",
+            "motion_blur"
+          ],
+          "label": "mast R",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.56576087,
+            "v": 0.201388889
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    },
+    {
+      "requestedTimeSeconds": 14.0,
+      "nativeFrame": 336,
+      "nativeTimeSeconds": 14.0,
+      "sourceImage": "ref/f336.png",
+      "overlayName": "f336-t14.00.png",
+      "markers": [
+        {
+          "id": "stage2RevealWheelHub",
+          "x": 348,
+          "y": 120,
+          "definition": "Center of the upper-left dark circular bucket wheel at the end of the diagonal excavator boom.",
+          "uncertaintyPx": 4,
+          "occlusionFlags": [
+            "haze_soft_edge"
+          ],
+          "label": "wheel hub",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.378804348,
+            "v": 0.334722222
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2RevealMastLeftTop",
+          "x": 490,
+          "y": 73,
+          "definition": "Screen-left tip of the paired vertical extraction masts above the twin-tower structure.",
+          "uncertaintyPx": 9,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "soft_tip"
+          ],
+          "label": "mast L",
+          "labelOffset": [
+            -48,
+            -20
+          ],
+          "normalized": {
+            "u": 0.533152174,
+            "v": 0.204166667
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        },
+        {
+          "id": "stage2RevealMastRightTop",
+          "x": 520,
+          "y": 77,
+          "definition": "Screen-right tip of the paired vertical extraction masts above the twin-tower structure.",
+          "uncertaintyPx": 9,
+          "occlusionFlags": [
+            "haze",
+            "thin_structure",
+            "soft_tip"
+          ],
+          "label": "mast R",
+          "labelOffset": [
+            12,
+            -20
+          ],
+          "normalized": {
+            "u": 0.56576087,
+            "v": 0.215277778
+          },
+          "featureType": "physical_feature",
+          "crossFramePhysicalMatch": true
+        }
+      ]
+    }
+  ],
+  "requiredNativeFrames": {
+    "stage1_hero": [
+      96,
+      108,
+      111,
+      120
+    ],
+    "stage2_yard_red_support": [
+      198,
+      202
+    ],
+    "stage2_yard_east_folded_belt": [
+      210,
+      216,
+      222,
+      228
+    ],
+    "stage2_loader": [
+      232,
+      234,
+      240,
+      246
+    ],
+    "stage2_handoff_boom": [
+      276
+    ],
+    "stage2_crossing": [
+      276
+    ],
+    "stage2_ore_truck": [
+      198,
+      202,
+      216,
+      222,
+      228
+    ],
+    "stage2_reveal": [
+      318,
+      324,
+      330,
+      336
+    ]
+  },
+  "assetGroups": {
+    "stage1HeroFrontNearWheel": "stage1_hero",
+    "stage2YardRedSupport": "stage2_yard_red_support",
+    "stage2YardEastApex": "stage2_yard_east_folded_belt",
+    "stage2LoaderRedBeltLamp": "stage2_loader",
+    "stage2LoaderHook": "stage2_loader",
+    "stage2ForegroundBoomLowerTip": "stage2_handoff_boom",
+    "stage2QuarryCrossingDeck": "stage2_crossing",
+    "stage2OreTruck": "stage2_ore_truck",
+    "stage2RevealWheelHub": "stage2_reveal",
+    "stage2RevealMastLeftTop": "stage2_reveal",
+    "stage2RevealMastRightTop": "stage2_reveal"
+  },
+  "notes": [
+    "Stage 1 Hero front near-wheel observations were carried over from the authored stage1-agent spec; the prior fit review recommended keeping Hero unchanged.",
+    "Stage 2 target marks are manual frame observations. Red support means the foreground beam head with the bright red cap, not the faint distant red streak from the earlier inspection.",
+    "Stage2YardEastApex refers to the central/left upward-folded belt apex; do not conflate it with the far-right east-light tower.",
+    "The Stage 2 reveal wheel is grouped primarily on f318–f336. f300 and f312 are diagnostic samples with weaker silhouette confidence; the prototype wheel reveal appears later than the reference and this timing difference must remain disclosed.",
+    "The f276 crossing-deck center is optional/low weight because the visible image-side semantic center is ambiguous and its old baseline proxy is behind the camera. allowBaselineClipping records this baseline recovery case.",
+    "The old foreground-boom lower-tip proxy is reconstructed from prototype/src/haul-handoff.js boomSurvey near-truss bottomA at screenFrame.point(46.5,8.6,8.21); it projects offscreen under the locked camera but has finite x/y and remains a measurable baseline residual.",
+    "All x/y values use the original 920×360 crop, top-left origin, integer pixel-center convention. Occlusion and motion-blur uncertainty are retained per marker."
+  ]
+}

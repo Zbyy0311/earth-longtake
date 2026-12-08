@@ -1,0 +1,253 @@
+{
+  "tag": "baseline",
+  "build_sec": 12.961,
+  "calibration_config": null,
+  "wheel_audit": {
+    "wheel_count": 12,
+    "tire_radius_local_m": 1.33,
+    "total_arc_length_local_m": 208.9898,
+    "total_revolutions": 25.0088,
+    "max_angle_err_rad": 0.0,
+    "max_cycloid_fwd_err_m": 0.000102,
+    "slip_samples": [
+      {
+        "frame_i": 10,
+        "pivot": "PivotSpin_Axle1_FrontSteer_L",
+        "dtheta_rad": 0.437703,
+        "expected_dtheta_rad": 0.437703,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.000102
+      },
+      {
+        "frame_i": 10,
+        "pivot": "PivotSpin_Axle1_FrontSteer_R",
+        "dtheta_rad": 0.437703,
+        "expected_dtheta_rad": 0.437703,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.000102
+      },
+      {
+        "frame_i": 10,
+        "pivot": "PivotSpin_Axle6_TrailerRear_R",
+        "dtheta_rad": 0.437703,
+        "expected_dtheta_rad": 0.437703,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.0001
+      },
+      {
+        "frame_i": 106,
+        "pivot": "PivotSpin_Axle1_FrontSteer_L",
+        "dtheta_rad": 0.437702,
+        "expected_dtheta_rad": 0.437702,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.0
+      },
+      {
+        "frame_i": 106,
+        "pivot": "PivotSpin_Axle1_FrontSteer_R",
+        "dtheta_rad": 0.437702,
+        "expected_dtheta_rad": 0.437702,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 4e-06
+      },
+      {
+        "frame_i": 106,
+        "pivot": "PivotSpin_Axle6_TrailerRear_R",
+        "dtheta_rad": 0.437702,
+        "expected_dtheta_rad": 0.437702,
+        "angle_err_rad": 0.0,
+        "cycloid_fwd_err_m": 0.0
+      }
+    ],
+    "wheel_slip_pass": true
+  },
+  "anchor_framing": {
+    "0p00s": {
+      "t": 0.0,
+      "frame_i": 0,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.4078,
+          1.2565
+        ],
+        "v_range": [
+          0.1505,
+          1.2496
+        ],
+        "u_in_frame_pct": 84.7
+      },
+      "front_roller_uv": {
+        "u_range": [
+          0.5283,
+          1.1895
+        ],
+        "v_range": [
+          0.4479,
+          0.7784
+        ],
+        "u_in_frame_pct": 69.4
+      },
+      "left_ladder_uv": {
+        "u_range": [
+          0.9981,
+          1.2565
+        ],
+        "v_range": [
+          0.3238,
+          1.2414
+        ],
+        "u_in_frame_pct": 0.0
+      }
+    },
+    "0p88s": {
+      "t": 0.88,
+      "frame_i": 53,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.2729,
+          0.9726
+        ],
+        "v_range": [
+          0.2012,
+          1.0887
+        ],
+        "u_in_frame_pct": 99.9
+      }
+    },
+    "1p76s": {
+      "t": 1.76,
+      "frame_i": 106,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.153,
+          1.1039
+        ],
+        "v_range": [
+          0.0769,
+          1.1137
+        ],
+        "u_in_frame_pct": 85.0
+      }
+    },
+    "2p73s": {
+      "t": 2.73,
+      "frame_i": 164,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.1108,
+          1.0213
+        ],
+        "v_range": [
+          0.1529,
+          1.0192
+        ],
+        "u_in_frame_pct": 99.9
+      }
+    },
+    "3p60s": {
+      "t": 3.6,
+      "frame_i": 216,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.022,
+          0.753
+        ],
+        "v_range": [
+          0.2437,
+          0.8755
+        ],
+        "u_in_frame_pct": 100.0
+      }
+    },
+    "4p73s": {
+      "t": 4.73,
+      "frame_i": 284,
+      "hero_bbox_uv": {
+        "u_range": [
+          0.3037,
+          0.6205
+        ],
+        "v_range": [
+          0.3668,
+          0.7206
+        ],
+        "u_in_frame_pct": 100.0
+      }
+    }
+  },
+  "frozen_6_to_54p25s_zero_regression": {
+    "checked_frame_range": [
+      360,
+      3255
+    ],
+    "checked_frame_count": 2895,
+    "checked_scene_camera_entries": 3064,
+    "max_abs_location_diff": 0.0,
+    "max_abs_quaternion_diff": 2.9797515899154803e-08,
+    "max_abs_lens_diff": 0.0,
+    "max_abs_shift_diff": 0.0,
+    "zero_regression_pass": false
+  },
+  "kinematics_0_to_6s": {
+    "max_speed_mps": 36.168,
+    "max_accel_mps2": 38.81,
+    "min_vz_mps": -0.061,
+    "max_abs_az_mps2": 15.603,
+    "max_abs_yaw_rate_dps": 33.705,
+    "max_abs_yaw_accel_dps2": 102.79,
+    "max_abs_pitch_rate_dps": 20.549,
+    "max_abs_pitch_accel_dps2": 51.362,
+    "max_abs_roll_deg": 0.0,
+    "max_abs_roll_rate_dps": 0.0004,
+    "max_abs_lens_rate_mmps": 10.716,
+    "yaw_sign_flips_0_to_3p6s": 0,
+    "c1_seam_at_6p00s": {
+      "vel_jump_mps": 0.252629,
+      "yaw_rate_jump_dps": 0.014868,
+      "pitch_rate_jump_dps": 0.086201,
+      "lens_rate_jump_mmps": 0.005766
+    },
+    "kinematics_pass": true
+  },
+  "bvhtree_camera_sweep_0_to_6s": {
+    "frames_audited": 360,
+    "safety_radius_world_m": 0.25,
+    "min_clearance_hero_world_m": 4.3155,
+    "min_clearance_hero_detail": {
+      "frame_i": 70,
+      "t": 1.167,
+      "dist_world_m": 4.3155,
+      "dist_hero_local_m": 8.6022,
+      "nearest_hero_local": [
+        -4.4,
+        -13.025,
+        2.277
+      ],
+      "cam_hero_local": [
+        -10.829,
+        -18.633,
+        1.172
+      ]
+    },
+    "min_clearance_convoy_world_m": 3.0721,
+    "min_clearance_convoy_detail": {
+      "subject": "haul__HaulTraffic-4",
+      "frame_i": 167,
+      "t": 2.783,
+      "dist_world_m": 3.0721
+    },
+    "subframe_ray_hits_hero": 0,
+    "subframe_ray_hits_convoy": 0,
+    "near_clip_corner_hits": 0,
+    "bvhtree_anti_clipping_pass": true
+  },
+  "overlay_raw_pngs": {
+    "0p00s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_baseline\\wb_0p00s.png",
+    "0p88s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_baseline\\wb_0p88s.png",
+    "1p76s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_baseline\\wb_1p76s.png",
+    "2p73s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_baseline\\wb_2p73s.png",
+    "3p60s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_baseline\\wb_3p60s.png",
+    "4p73s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\overlay_raw_baseline\\wb_4p73s.png"
+  },
+  "all_gates_pass": false
+}

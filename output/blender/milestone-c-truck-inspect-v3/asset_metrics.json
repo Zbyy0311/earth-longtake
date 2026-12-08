@@ -1,0 +1,588 @@
+{
+  "metrics": {
+    "asset_name": "HeroHaulTruck_CN171_v3",
+    "local_axes": {
+      "forward": "-Y",
+      "up": "+Z",
+      "camera_facing_right": "-X",
+      "left_ladder_side": "+X"
+    },
+    "bbox_min_m": [
+      -4.8688,
+      -13.341,
+      0.0
+    ],
+    "bbox_max_m": [
+      5.2518,
+      13.2232,
+      8.685
+    ],
+    "dimensions_m": {
+      "width_x": 10.1207,
+      "length_y": 26.5642,
+      "height_z": 8.685
+    },
+    "cab_roof_height_m": 5.98,
+    "cab_exoskeleton_height_m": 6.67,
+    "dump_canopy_height_m": 8.35,
+    "cab_to_canopy_height_ratio": 0.7162,
+    "wheel_diameter_m": 2.66,
+    "wheel_width_m": 1.44,
+    "axle_1_2_center_dist_m": 6.9,
+    "axle_1_2_clear_gap_m": 4.24,
+    "axle_1_2_gap_in_diameters": 1.594,
+    "axle_3_4_gooseneck_clear_gap_m": 2.99,
+    "axle_3_4_gap_in_diameters": 1.1241,
+    "axle_count": 6,
+    "wheel_count": 12,
+    "ground_contact_z_m": 0.0,
+    "chassis_rail_bottom_z_m": 1.83,
+    "unique_mesh_datablocks": 44,
+    "unique_vertices": 295395,
+    "unique_triangles": 567094,
+    "instanced_total_triangles": 1406086,
+    "instancing_savings_pct": 59.7
+  },
+  "topology_audit": {
+    "unique_meshes_audited": 44,
+    "unique_polygons_audited": 273143,
+    "degenerate_faces": 0,
+    "non_finite_vertices": 0,
+    "exact_lowest_vertex_z_m": 0.0,
+    "wheel_lowest_vertices_z_m": {
+      "Wheel_Axle1_FrontSteer_L": 0.0,
+      "Wheel_Axle1_FrontSteer_R": 0.0,
+      "Wheel_Axle2_TractorMid_L": 0.0,
+      "Wheel_Axle2_TractorMid_R": 0.0,
+      "Wheel_Axle3_TractorRear_L": 0.0,
+      "Wheel_Axle3_TractorRear_R": 0.0,
+      "Wheel_Axle4_TrailerFront_L": 0.0,
+      "Wheel_Axle4_TrailerFront_R": 0.0,
+      "Wheel_Axle5_TrailerMid_L": 0.0,
+      "Wheel_Axle5_TrailerMid_R": 0.0,
+      "Wheel_Axle6_TrailerRear_L": 0.0,
+      "Wheel_Axle6_TrailerRear_R": 0.0
+    },
+    "unique_wheel_mesh_datablocks": 1,
+    "ground_z_pass": true
+  },
+  "coupling_audit": {
+    "fifth_wheel_top_z": 3.64,
+    "kingpin_bolster_bottom_z": 3.6,
+    "seating_overlap_m": 0.04,
+    "median_sampled_seating_overlap_m": 0.04,
+    "seating_vertical_air_gap_m": 0.0,
+    "seating_contact_samples": 378,
+    "seats_on_both_sides_of_pin": true,
+    "fifth_wheel_seated": true,
+    "kingpin_engaged": true,
+    "locking_jaws": {
+      "L": {
+        "shaft_surface_distance_m": 0.00425,
+        "shaft_intersects_jaw": true,
+        "shaft_spans_jaw_z": true,
+        "locked": true
+      },
+      "R": {
+        "shaft_surface_distance_m": 0.00425,
+        "shaft_intersects_jaw": true,
+        "shaft_spans_jaw_z": true,
+        "locked": true
+      }
+    },
+    "gooseneck_overlaps_trailer_spine": true,
+    "gooseneck_trailer_spine_overlap_m": 2.5,
+    "splices": {
+      "L": {
+        "overlap_m": 2.5,
+        "surfaces_intersect": true,
+        "connected": true
+      },
+      "R": {
+        "overlap_m": 2.5,
+        "surfaces_intersect": true,
+        "connected": true
+      }
+    },
+    "lift_cylinders_anchored": true,
+    "lift_clevises": {
+      "L": {
+        "lower": {
+          "pin_axis_yz_m": [
+            1.65,
+            3.276
+          ],
+          "negative_x_ear_captures_pin": true,
+          "positive_x_ear_captures_pin": true,
+          "eye_captures_pin": true,
+          "bracket_intersects_weldment": true,
+          "anchored": true
+        },
+        "upper": {
+          "pin_axis_yz_m": [
+            0.18,
+            6.6
+          ],
+          "negative_x_ear_captures_pin": true,
+          "positive_x_ear_captures_pin": true,
+          "eye_captures_pin": true,
+          "bracket_intersects_weldment": true,
+          "anchored": true
+        }
+      },
+      "R": {
+        "lower": {
+          "pin_axis_yz_m": [
+            1.65,
+            3.276
+          ],
+          "negative_x_ear_captures_pin": true,
+          "positive_x_ear_captures_pin": true,
+          "eye_captures_pin": true,
+          "bracket_intersects_weldment": true,
+          "anchored": true
+        },
+        "upper": {
+          "pin_axis_yz_m": [
+            0.18,
+            6.6
+          ],
+          "negative_x_ear_captures_pin": true,
+          "positive_x_ear_captures_pin": true,
+          "eye_captures_pin": true,
+          "bracket_intersects_weldment": true,
+          "anchored": true
+        }
+      }
+    },
+    "coupling_pass": true
+  },
+  "ladder_clearance_audit": {
+    "min_clearance_to_steered_tire_m": 0.38082,
+    "nearest_sample_angle_deg": 3,
+    "nearest_ladder_vertex_m": [
+      4.55922,
+      -12.73566,
+      1.0645
+    ],
+    "continuous_steering_clearance_lower_bound_m": 0.36447,
+    "sampled_clearance_m_at_deg": {
+      "-28": 0.90668,
+      "-14": 0.63191,
+      "0": 0.39383,
+      "14": 0.46875,
+      "28": 0.55792
+    },
+    "steering_sample_step_deg": 1,
+    "continuous_clearance_pass": true,
+    "vertices_audited_below_3m": {
+      "left": 6776,
+      "right": 4848
+    },
+    "ladder_inner_x_m": 4.54818,
+    "front_tire_outer_x_m": 4.28,
+    "zero_front_tread_overlap": true,
+    "right_service_ladder": {
+      "min_clearance_to_steered_tire_m": 0.53577,
+      "nearest_sample_angle_deg": -9,
+      "nearest_ladder_vertex_m": [
+        -4.22491,
+        -9.213,
+        1.3355
+      ],
+      "continuous_steering_clearance_lower_bound_m": 0.5179,
+      "sampled_clearance_m_at_deg": {
+        "-28": 0.69618,
+        "-14": 0.552,
+        "0": 0.60701,
+        "14": 0.71033,
+        "28": 0.69163
+      },
+      "steering_sample_step_deg": 1,
+      "continuous_clearance_pass": true
+    },
+    "frame_0p00s_anchor": {
+      "camera_eye_anchor_m": [
+        -6.179288864135742,
+        -22.325166702270508,
+        1.1481399536132812
+      ],
+      "camera_focal_length_mm": 29.8606511,
+      "projected_u_range": [
+        0.991478,
+        1.25703
+      ],
+      "visible_u_range": null,
+      "visible_height_fraction": 0.0,
+      "ray_visible_ladder_samples": 0,
+      "visible_in_screen_u_range": false,
+      "left_front_tire_inner_u": 1.057759,
+      "left_front_tire_outer_u": 1.151767,
+      "note": "Frozen Phase-1 v2-full-cam-r7 0.00s camera already crops the +X front tire inner face past u=1.0 (left_front_tire_inner_u > 1.0); +X ladder framing will be aligned during Milestone C scene-mount 0-1.8s camera tweak."
+    },
+    "frame_0p00s_inspect": {
+      "camera_eye_anchor_m": [
+        -4.199999809265137,
+        -23.399999618530273,
+        1.350000023841858
+      ],
+      "camera_focal_length_mm": 30.0,
+      "projected_u_range": [
+        0.610305,
+        0.788164
+      ],
+      "visible_u_range": [
+        0.64213,
+        0.786773
+      ],
+      "visible_height_fraction": 0.770377,
+      "ray_visible_ladder_samples": 641,
+      "visible_in_screen_u_range": true
+    },
+    "exact_anchor_visibility_required": false,
+    "visible_in_0p00s_screen_u_range": true,
+    "ladder_pass": true
+  },
+  "cycles_standalone_benchmark": {
+    "shot_0p00s": {
+      "shot": "0.00s_inspect",
+      "backend": "OPTIX",
+      "device": "NVIDIA GeForce RTX 4060 Ti",
+      "samples": 64,
+      "adaptive_sampling": false,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        400
+      ],
+      "wall_sec": 1.175,
+      "vram_baseline_mib": 2720,
+      "vram_peak_mib": 3684,
+      "vram_delta_mib": 964,
+      "vram_total_mib": 8188,
+      "vram_sample_count": 15,
+      "vram_poll_ms": 75,
+      "vram_measurement_scope": "NVIDIA whole-device dedicated memory",
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\cycles_0p00s_front_roller_ladder_64spp.png",
+      "cutaway_hidden_objects": [],
+      "cutaway_sectioned_objects": []
+    },
+    "shot_1p76s": {
+      "shot": "1.76s_inspect",
+      "backend": "OPTIX",
+      "device": "NVIDIA GeForce RTX 4060 Ti",
+      "samples": 64,
+      "adaptive_sampling": false,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        400
+      ],
+      "wall_sec": 1.018,
+      "vram_baseline_mib": 3062,
+      "vram_peak_mib": 3522,
+      "vram_delta_mib": 460,
+      "vram_total_mib": 8188,
+      "vram_sample_count": 13,
+      "vram_poll_ms": 75,
+      "vram_measurement_scope": "NVIDIA whole-device dedicated memory",
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\cycles_1p76s_cab_closeup_64spp.png",
+      "cutaway_hidden_objects": [],
+      "cutaway_sectioned_objects": []
+    },
+    "coupling_side": {
+      "shot": "coupling_side",
+      "backend": "OPTIX",
+      "device": "NVIDIA GeForce RTX 4060 Ti",
+      "samples": 64,
+      "adaptive_sampling": false,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        540
+      ],
+      "wall_sec": 0.947,
+      "vram_baseline_mib": 3062,
+      "vram_peak_mib": 3532,
+      "vram_delta_mib": 470,
+      "vram_total_mib": 8188,
+      "vram_sample_count": 12,
+      "vram_poll_ms": 75,
+      "vram_measurement_scope": "NVIDIA whole-device dedicated memory",
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\cycles_coupling_side_64spp.png",
+      "cutaway_hidden_objects": [],
+      "cutaway_sectioned_objects": []
+    },
+    "coupling_34_front": {
+      "shot": "coupling_34_front",
+      "backend": "OPTIX",
+      "device": "NVIDIA GeForce RTX 4060 Ti",
+      "samples": 64,
+      "adaptive_sampling": false,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        540
+      ],
+      "wall_sec": 0.996,
+      "vram_baseline_mib": 3111,
+      "vram_peak_mib": 3534,
+      "vram_delta_mib": 423,
+      "vram_total_mib": 8188,
+      "vram_sample_count": 13,
+      "vram_poll_ms": 75,
+      "vram_measurement_scope": "NVIDIA whole-device dedicated memory",
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\cycles_coupling_34_front_64spp.png",
+      "cutaway_hidden_objects": [
+        "CN171_ArmoredCab",
+        "CN171_CabAndBedFittings",
+        "CN171_CabArmoredGlass",
+        "CN171_ForgedCrashRollerAndBuffer",
+        "CN171_FrontLeftLadder",
+        "CN171_LightingArray",
+        "CN171_MiningDumpBed",
+        "CN171_RearInspectionLadder",
+        "CN171_RightServiceLadder",
+        "CN171_TractorTandemFenders",
+        "DumpRib_01_L",
+        "DumpRib_01_R",
+        "DumpRib_02_L",
+        "DumpRib_02_R",
+        "DumpRib_03_L",
+        "DumpRib_03_R",
+        "DumpRib_04_L",
+        "DumpRib_04_R",
+        "DumpRib_05_L",
+        "DumpRib_05_R",
+        "DumpRib_06_L",
+        "DumpRib_06_R",
+        "DumpRib_07_L",
+        "DumpRib_07_R",
+        "DumpRib_08_L",
+        "DumpRib_08_R",
+        "LadderFrontLeft_Rung_01",
+        "LadderFrontLeft_Rung_02",
+        "LadderFrontLeft_Rung_03",
+        "LadderFrontLeft_Rung_04",
+        "LadderFrontLeft_Rung_05",
+        "LadderFrontLeft_Rung_06",
+        "LadderFrontLeft_Rung_07",
+        "LadderFrontLeft_Rung_08",
+        "LadderFrontLeft_Rung_09",
+        "LadderFrontLeft_Rung_10",
+        "LadderFrontLeft_Rung_11",
+        "LadderFrontLeft_Rung_12",
+        "LadderFrontLeft_Rung_13",
+        "LadderRear_Rung_01",
+        "LadderRear_Rung_02",
+        "LadderRear_Rung_03",
+        "LadderRear_Rung_04",
+        "LadderRear_Rung_05",
+        "LadderRear_Rung_06",
+        "LadderRear_Rung_07",
+        "LadderRear_Rung_08",
+        "LadderRear_Rung_09",
+        "LadderRightSide_Rung_01",
+        "LadderRightSide_Rung_02",
+        "LadderRightSide_Rung_03",
+        "LadderRightSide_Rung_04",
+        "LadderRightSide_Rung_05",
+        "LadderRightSide_Rung_06",
+        "LadderRightSide_Rung_07",
+        "LadderRightSide_Rung_08"
+      ],
+      "cutaway_sectioned_objects": [
+        "CN171_ContinuousTwinBoxGooseneck",
+        "CN171_FifthWheelTurntable",
+        "CN171_UpperCouplerSkidAndBolster"
+      ]
+    },
+    "coupling_34_rear": {
+      "shot": "coupling_34_rear",
+      "backend": "OPTIX",
+      "device": "NVIDIA GeForce RTX 4060 Ti",
+      "samples": 64,
+      "adaptive_sampling": false,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        540
+      ],
+      "wall_sec": 1.186,
+      "vram_baseline_mib": 3131,
+      "vram_peak_mib": 3532,
+      "vram_delta_mib": 401,
+      "vram_total_mib": 8188,
+      "vram_sample_count": 15,
+      "vram_poll_ms": 75,
+      "vram_measurement_scope": "NVIDIA whole-device dedicated memory",
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\cycles_coupling_34_rear_64spp.png",
+      "cutaway_hidden_objects": [
+        "CN171_ArmoredCab",
+        "CN171_CabAndBedFittings",
+        "CN171_CabArmoredGlass",
+        "CN171_ForgedCrashRollerAndBuffer",
+        "CN171_FrontLeftLadder",
+        "CN171_LightingArray",
+        "CN171_MiningDumpBed",
+        "CN171_RearInspectionLadder",
+        "CN171_RightServiceLadder",
+        "CN171_TractorTandemFenders",
+        "DumpRib_01_L",
+        "DumpRib_01_R",
+        "DumpRib_02_L",
+        "DumpRib_02_R",
+        "DumpRib_03_L",
+        "DumpRib_03_R",
+        "DumpRib_04_L",
+        "DumpRib_04_R",
+        "DumpRib_05_L",
+        "DumpRib_05_R",
+        "DumpRib_06_L",
+        "DumpRib_06_R",
+        "DumpRib_07_L",
+        "DumpRib_07_R",
+        "DumpRib_08_L",
+        "DumpRib_08_R",
+        "LadderFrontLeft_Rung_01",
+        "LadderFrontLeft_Rung_02",
+        "LadderFrontLeft_Rung_03",
+        "LadderFrontLeft_Rung_04",
+        "LadderFrontLeft_Rung_05",
+        "LadderFrontLeft_Rung_06",
+        "LadderFrontLeft_Rung_07",
+        "LadderFrontLeft_Rung_08",
+        "LadderFrontLeft_Rung_09",
+        "LadderFrontLeft_Rung_10",
+        "LadderFrontLeft_Rung_11",
+        "LadderFrontLeft_Rung_12",
+        "LadderFrontLeft_Rung_13",
+        "LadderRear_Rung_01",
+        "LadderRear_Rung_02",
+        "LadderRear_Rung_03",
+        "LadderRear_Rung_04",
+        "LadderRear_Rung_05",
+        "LadderRear_Rung_06",
+        "LadderRear_Rung_07",
+        "LadderRear_Rung_08",
+        "LadderRear_Rung_09",
+        "LadderRightSide_Rung_01",
+        "LadderRightSide_Rung_02",
+        "LadderRightSide_Rung_03",
+        "LadderRightSide_Rung_04",
+        "LadderRightSide_Rung_05",
+        "LadderRightSide_Rung_06",
+        "LadderRightSide_Rung_07",
+        "LadderRightSide_Rung_08"
+      ],
+      "cutaway_sectioned_objects": []
+    },
+    "coupling_top": {
+      "shot": "coupling_top",
+      "backend": "OPTIX",
+      "device": "NVIDIA GeForce RTX 4060 Ti",
+      "samples": 64,
+      "adaptive_sampling": false,
+      "denoiser": "OPTIX",
+      "resolution": [
+        1024,
+        540
+      ],
+      "wall_sec": 1.124,
+      "vram_baseline_mib": 3340,
+      "vram_peak_mib": 3550,
+      "vram_delta_mib": 210,
+      "vram_total_mib": 8188,
+      "vram_sample_count": 15,
+      "vram_poll_ms": 75,
+      "vram_measurement_scope": "NVIDIA whole-device dedicated memory",
+      "preview_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\cycles_coupling_top_64spp.png",
+      "cutaway_hidden_objects": [
+        "CN171_ArmoredCab",
+        "CN171_CabAndBedFittings",
+        "CN171_CabArmoredGlass",
+        "CN171_ForgedCrashRollerAndBuffer",
+        "CN171_FrontLeftLadder",
+        "CN171_LightingArray",
+        "CN171_MiningDumpBed",
+        "CN171_RearInspectionLadder",
+        "CN171_RightServiceLadder",
+        "CN171_TractorTandemFenders",
+        "DumpRib_01_L",
+        "DumpRib_01_R",
+        "DumpRib_02_L",
+        "DumpRib_02_R",
+        "DumpRib_03_L",
+        "DumpRib_03_R",
+        "DumpRib_04_L",
+        "DumpRib_04_R",
+        "DumpRib_05_L",
+        "DumpRib_05_R",
+        "DumpRib_06_L",
+        "DumpRib_06_R",
+        "DumpRib_07_L",
+        "DumpRib_07_R",
+        "DumpRib_08_L",
+        "DumpRib_08_R",
+        "LadderFrontLeft_Rung_01",
+        "LadderFrontLeft_Rung_02",
+        "LadderFrontLeft_Rung_03",
+        "LadderFrontLeft_Rung_04",
+        "LadderFrontLeft_Rung_05",
+        "LadderFrontLeft_Rung_06",
+        "LadderFrontLeft_Rung_07",
+        "LadderFrontLeft_Rung_08",
+        "LadderFrontLeft_Rung_09",
+        "LadderFrontLeft_Rung_10",
+        "LadderFrontLeft_Rung_11",
+        "LadderFrontLeft_Rung_12",
+        "LadderFrontLeft_Rung_13",
+        "LadderRear_Rung_01",
+        "LadderRear_Rung_02",
+        "LadderRear_Rung_03",
+        "LadderRear_Rung_04",
+        "LadderRear_Rung_05",
+        "LadderRear_Rung_06",
+        "LadderRear_Rung_07",
+        "LadderRear_Rung_08",
+        "LadderRear_Rung_09",
+        "LadderRightSide_Rung_01",
+        "LadderRightSide_Rung_02",
+        "LadderRightSide_Rung_03",
+        "LadderRightSide_Rung_04",
+        "LadderRightSide_Rung_05",
+        "LadderRightSide_Rung_06",
+        "LadderRightSide_Rung_07",
+        "LadderRightSide_Rung_08"
+      ],
+      "cutaway_sectioned_objects": []
+    }
+  },
+  "blend_file": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\hero_haul_truck_v3.blend",
+  "raw_views": {
+    "whitebox": {
+      "front": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\wb_front.png",
+      "side": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\wb_side.png",
+      "top": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\wb_top.png",
+      "persp34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\wb_persp34.png"
+    },
+    "part_color": {
+      "side": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\part_side.png",
+      "persp34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\part_persp34.png",
+      "rear34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\part_rear34.png"
+    },
+    "wireframe": {
+      "side": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\wire_side.png",
+      "persp34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\wire_persp34.png",
+      "rear34": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\wire_rear34.png"
+    },
+    "movie_cam_sim": {
+      "0.00s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\cam_sim_0p00s.png",
+      "0.88s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\cam_sim_0p88s.png",
+      "1.76s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\cam_sim_1p76s.png",
+      "3.60s": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\cam_sim_3p60s.png"
+    },
+    "truck_3p60s_rgba": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-truck-inspect-v3\\raw_views\\truck_3p60s_rgba.png"
+  },
+  "failed_checks": []
+}

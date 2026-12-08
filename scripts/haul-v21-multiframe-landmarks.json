@@ -1,0 +1,1135 @@
+{
+  "artifact": "Manual multi-frame paired landmark observations for haul v2.1 camera feasibility",
+  "source": "scripts/compare.mjs DEFAULT_REF, native 24 fps frames cropped to 920x360",
+  "dimensionsPx": {
+    "width": 920,
+    "height": 360
+  },
+  "timeline": {
+    "fps": 24,
+    "nativeFrameRule": "round(requestedTimeSeconds * 24), matching scripts/compare.mjs",
+    "coordinates": "Integer pixel centers from top-left; u=(x+0.5)/920, v=(y+0.5)/360",
+    "sourceFrames": {
+      "324": "output/v2-stage12/alignment/reference-red/f324-t13.50.png",
+      "330": "output/v2-stage12/alignment/reference-red/f330-t13.75.png",
+      "336": "output/v2-stage12/alignment/reference-red/f336-t14.00.png",
+      "338": "output/v2-stage12/alignment/reference-red/f338-t14.08.png",
+      "347": "output/stage3-v15-forensic/reference-red/f347-t14.45.png",
+      "367": "output/stage3-v15-forensic/reference-red/f367-t15.28.png",
+      "375": "output/stage3-v15-forensic/reference-red/f375-t15.63.png"
+    }
+  },
+  "observationPolicy": {
+    "sourceOfFrames324330336": "Existing manually reviewed points from scripts/haul-v2-stage12-landmarks.json, preserved unchanged.",
+    "sourceOfFrames347367375": "Existing manually reviewed points from scripts/stage3-v15-landmarks.json, preserved unchanged.",
+    "frame338": "Extracted directly from DEFAULT_REF with select=eq(n,338), crop=920:360:0:0; added here by manual visual inspection.",
+    "pairingRule": "Segments are explicit paired endpoints. A screen-silhouette pair is not treated as a fixed physical point correspondence unless crossFramePhysicalMatch is true.",
+    "solverRule": "Use high/medium confidence physical landmarks for camera feasibility. Keep low-confidence support and partial silhouette observations diagnostic-only; do not allow them to overpower physical point tracks."
+  },
+  "structures": [
+    {
+      "id": "stage2RevealExcavatorAssembly",
+      "description": "Same diagonal boom bucket-wheel hub and paired vertical extraction masts, visible continuously from f324 through f338.",
+      "observations": [
+        {
+          "nativeFrame": 324,
+          "timeSeconds": 13.5,
+          "points": [
+            {
+              "id": "wheelHub",
+              "x": 350,
+              "y": 113,
+              "uncertaintyPx": 9,
+              "confidence": "medium",
+              "definition": "Center of dark bucket-wheel face at the diagonal boom tip.",
+              "crossFrameKey": "stage2RevealWheelHub",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.380978261,
+                "v": 0.315277778
+              }
+            },
+            {
+              "id": "mastLeftTop",
+              "x": 468,
+              "y": 58,
+              "uncertaintyPx": 10,
+              "confidence": "medium",
+              "definition": "Screen-left selected upper tip of the paired extraction mast; same named feature as later frames.",
+              "crossFrameKey": "stage2RevealMastLeftTop",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "thin_structure",
+                "soft_tip",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.50923913,
+                "v": 0.1625
+              }
+            },
+            {
+              "id": "mastRightTop",
+              "x": 511,
+              "y": 67,
+              "uncertaintyPx": 10,
+              "confidence": "medium",
+              "definition": "Screen-right selected upper tip of the paired extraction mast; same named feature as later frames.",
+              "crossFrameKey": "stage2RevealMastRightTop",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "thin_structure",
+                "soft_tip",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.555978261,
+                "v": 0.1875
+              }
+            },
+            {
+              "id": "supportFootLeftCandidate",
+              "x": 470,
+              "y": 177,
+              "uncertaintyPx": 24,
+              "confidence": "low",
+              "definition": "Approximate left foot/snowline intersection below the twin-mast structure; not a crisp structural corner.",
+              "crossFrameKey": "stage2MastBaseLeftCandidate",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "haze",
+                "snowline_occlusion",
+                "motion_blur"
+              ],
+              "solverWeight": "diagnostic-only",
+              "normalized": {
+                "u": 0.511413043,
+                "v": 0.493055556
+              }
+            },
+            {
+              "id": "supportFootRightCandidate",
+              "x": 515,
+              "y": 181,
+              "uncertaintyPx": 24,
+              "confidence": "low",
+              "definition": "Approximate right foot/snowline intersection below the twin-mast structure; not a crisp structural corner.",
+              "crossFrameKey": "stage2MastBaseRightCandidate",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "haze",
+                "snowline_occlusion",
+                "motion_blur"
+              ],
+              "solverWeight": "diagnostic-only",
+              "normalized": {
+                "u": 0.560326087,
+                "v": 0.504166667
+              }
+            }
+          ],
+          "segments": [
+            {
+              "id": "mastTopSpan",
+              "endpoints": [
+                "mastLeftTop",
+                "mastRightTop"
+              ],
+              "confidence": "medium",
+              "crossFramePhysicalMatch": true,
+              "use": "paired physical endpoints; position, pixel span, and screen angle",
+              "measuredScreen": {
+                "lengthPx": 43.93,
+                "angleDegFromPositiveX": 11.82
+              }
+            },
+            {
+              "id": "wheelToLeftMastTop",
+              "endpoints": [
+                "wheelHub",
+                "mastLeftTop"
+              ],
+              "confidence": "medium",
+              "crossFramePhysicalMatch": true,
+              "use": "multi-feature camera parallax; endpoints belong to the same continuous visible assembly",
+              "measuredScreen": {
+                "lengthPx": 130.19,
+                "angleDegFromPositiveX": -24.99
+              }
+            },
+            {
+              "id": "mastBaseSpanCandidate",
+              "endpoints": [
+                "supportFootLeftCandidate",
+                "supportFootRightCandidate"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "diagnostic-only; do not impose as a hard length constraint",
+              "measuredScreen": {
+                "lengthPx": 45.18,
+                "angleDegFromPositiveX": 5.08
+              }
+            }
+          ]
+        },
+        {
+          "nativeFrame": 330,
+          "timeSeconds": 13.75,
+          "points": [
+            {
+              "id": "wheelHub",
+              "x": 352,
+              "y": 115,
+              "uncertaintyPx": 9,
+              "confidence": "medium",
+              "definition": "Center of dark bucket-wheel face at the diagonal boom tip.",
+              "crossFrameKey": "stage2RevealWheelHub",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.383152174,
+                "v": 0.320833333
+              }
+            },
+            {
+              "id": "mastLeftTop",
+              "x": 482,
+              "y": 66,
+              "uncertaintyPx": 10,
+              "confidence": "medium",
+              "definition": "Screen-left selected upper tip of the paired extraction mast.",
+              "crossFrameKey": "stage2RevealMastLeftTop",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "thin_structure",
+                "soft_tip",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.524456522,
+                "v": 0.184722222
+              }
+            },
+            {
+              "id": "mastRightTop",
+              "x": 520,
+              "y": 72,
+              "uncertaintyPx": 10,
+              "confidence": "medium",
+              "definition": "Screen-right selected upper tip of the paired extraction mast.",
+              "crossFrameKey": "stage2RevealMastRightTop",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "thin_structure",
+                "soft_tip",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.56576087,
+                "v": 0.201388889
+              }
+            },
+            {
+              "id": "supportFootLeftCandidate",
+              "x": 483,
+              "y": 179,
+              "uncertaintyPx": 24,
+              "confidence": "low",
+              "definition": "Approximate left foot/snowline intersection below the twin-mast structure; not a crisp structural corner.",
+              "crossFrameKey": "stage2MastBaseLeftCandidate",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "haze",
+                "snowline_occlusion",
+                "motion_blur"
+              ],
+              "solverWeight": "diagnostic-only",
+              "normalized": {
+                "u": 0.525543478,
+                "v": 0.498611111
+              }
+            },
+            {
+              "id": "supportFootRightCandidate",
+              "x": 520,
+              "y": 184,
+              "uncertaintyPx": 24,
+              "confidence": "low",
+              "definition": "Approximate right foot/snowline intersection below the twin-mast structure; not a crisp structural corner.",
+              "crossFrameKey": "stage2MastBaseRightCandidate",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "haze",
+                "snowline_occlusion",
+                "motion_blur"
+              ],
+              "solverWeight": "diagnostic-only",
+              "normalized": {
+                "u": 0.56576087,
+                "v": 0.5125
+              }
+            }
+          ],
+          "segments": [
+            {
+              "id": "mastTopSpan",
+              "endpoints": [
+                "mastLeftTop",
+                "mastRightTop"
+              ],
+              "confidence": "medium",
+              "crossFramePhysicalMatch": true,
+              "use": "paired physical endpoints; position, pixel span, and screen angle",
+              "measuredScreen": {
+                "lengthPx": 38.47,
+                "angleDegFromPositiveX": 8.97
+              }
+            },
+            {
+              "id": "wheelToLeftMastTop",
+              "endpoints": [
+                "wheelHub",
+                "mastLeftTop"
+              ],
+              "confidence": "medium",
+              "crossFramePhysicalMatch": true,
+              "use": "multi-feature camera parallax",
+              "measuredScreen": {
+                "lengthPx": 138.93,
+                "angleDegFromPositiveX": -20.65
+              }
+            },
+            {
+              "id": "mastBaseSpanCandidate",
+              "endpoints": [
+                "supportFootLeftCandidate",
+                "supportFootRightCandidate"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "diagnostic-only; do not impose as a hard length constraint",
+              "measuredScreen": {
+                "lengthPx": 37.34,
+                "angleDegFromPositiveX": 7.7
+              }
+            }
+          ]
+        },
+        {
+          "nativeFrame": 336,
+          "timeSeconds": 14,
+          "points": [
+            {
+              "id": "wheelHub",
+              "x": 348,
+              "y": 120,
+              "uncertaintyPx": 4,
+              "confidence": "high",
+              "definition": "Center of the upper-left dark circular bucket wheel at the end of the diagonal excavator boom.",
+              "crossFrameKey": "stage2RevealWheelHub",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze_soft_edge"
+              ],
+              "normalized": {
+                "u": 0.378804348,
+                "v": 0.334722222
+              }
+            },
+            {
+              "id": "mastLeftTop",
+              "x": 490,
+              "y": 73,
+              "uncertaintyPx": 9,
+              "confidence": "medium",
+              "definition": "Screen-left selected upper tip of the paired vertical extraction masts.",
+              "crossFrameKey": "stage2RevealMastLeftTop",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "thin_structure",
+                "soft_tip"
+              ],
+              "normalized": {
+                "u": 0.533152174,
+                "v": 0.204166667
+              }
+            },
+            {
+              "id": "mastRightTop",
+              "x": 520,
+              "y": 77,
+              "uncertaintyPx": 9,
+              "confidence": "medium",
+              "definition": "Screen-right selected upper tip of the paired vertical extraction masts.",
+              "crossFrameKey": "stage2RevealMastRightTop",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "thin_structure",
+                "soft_tip"
+              ],
+              "normalized": {
+                "u": 0.56576087,
+                "v": 0.215277778
+              }
+            },
+            {
+              "id": "supportFootLeftCandidate",
+              "x": 490,
+              "y": 181,
+              "uncertaintyPx": 24,
+              "confidence": "low",
+              "definition": "Approximate left foot/snowline intersection below the twin-mast structure; not a crisp structural corner.",
+              "crossFrameKey": "stage2MastBaseLeftCandidate",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "haze",
+                "snowline_occlusion",
+                "motion_blur"
+              ],
+              "solverWeight": "diagnostic-only",
+              "normalized": {
+                "u": 0.533152174,
+                "v": 0.504166667
+              }
+            },
+            {
+              "id": "supportFootRightCandidate",
+              "x": 522,
+              "y": 188,
+              "uncertaintyPx": 24,
+              "confidence": "low",
+              "definition": "Approximate right foot/snowline intersection below the twin-mast structure; not a crisp structural corner.",
+              "crossFrameKey": "stage2MastBaseRightCandidate",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "haze",
+                "snowline_occlusion",
+                "motion_blur"
+              ],
+              "solverWeight": "diagnostic-only",
+              "normalized": {
+                "u": 0.567934783,
+                "v": 0.523611111
+              }
+            }
+          ],
+          "segments": [
+            {
+              "id": "mastTopSpan",
+              "endpoints": [
+                "mastLeftTop",
+                "mastRightTop"
+              ],
+              "confidence": "medium",
+              "crossFramePhysicalMatch": true,
+              "use": "paired physical endpoints; position, pixel span, and screen angle",
+              "measuredScreen": {
+                "lengthPx": 30.27,
+                "angleDegFromPositiveX": 7.59
+              }
+            },
+            {
+              "id": "wheelToLeftMastTop",
+              "endpoints": [
+                "wheelHub",
+                "mastLeftTop"
+              ],
+              "confidence": "medium",
+              "crossFramePhysicalMatch": true,
+              "use": "multi-feature camera parallax",
+              "measuredScreen": {
+                "lengthPx": 149.58,
+                "angleDegFromPositiveX": -18.31
+              }
+            },
+            {
+              "id": "mastBaseSpanCandidate",
+              "endpoints": [
+                "supportFootLeftCandidate",
+                "supportFootRightCandidate"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "diagnostic-only; do not impose as a hard length constraint",
+              "measuredScreen": {
+                "lengthPx": 32.76,
+                "angleDegFromPositiveX": 12.34
+              }
+            }
+          ]
+        },
+        {
+          "nativeFrame": 338,
+          "timeSeconds": 14.083333333333334,
+          "points": [
+            {
+              "id": "wheelHub",
+              "x": 350,
+              "y": 124,
+              "uncertaintyPx": 8,
+              "confidence": "medium",
+              "definition": "Manual center estimate of the same dark bucket-wheel face at the diagonal boom tip, tracked from f324/f330/f336.",
+              "crossFrameKey": "stage2RevealWheelHub",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "motion_blur",
+                "partial_occlusion"
+              ],
+              "normalized": {
+                "u": 0.380978261,
+                "v": 0.345833333
+              }
+            },
+            {
+              "id": "mastLeftTop",
+              "x": 481,
+              "y": 61,
+              "uncertaintyPx": 13,
+              "confidence": "low",
+              "definition": "Manual estimate of the screen-left selected upper tip of the same paired vertical extraction mast.",
+              "crossFrameKey": "stage2RevealMastLeftTop",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "thin_structure",
+                "soft_tip",
+                "foreground_motion_blur"
+              ],
+              "normalized": {
+                "u": 0.523369565,
+                "v": 0.170833333
+              }
+            },
+            {
+              "id": "mastRightTop",
+              "x": 514,
+              "y": 67,
+              "uncertaintyPx": 13,
+              "confidence": "low",
+              "definition": "Manual estimate of the screen-right selected upper tip of the same paired vertical extraction mast.",
+              "crossFrameKey": "stage2RevealMastRightTop",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "haze",
+                "thin_structure",
+                "soft_tip",
+                "foreground_motion_blur"
+              ],
+              "normalized": {
+                "u": 0.55923913,
+                "v": 0.1875
+              }
+            },
+            {
+              "id": "supportFootLeftCandidate",
+              "x": 481,
+              "y": 179,
+              "uncertaintyPx": 26,
+              "confidence": "low",
+              "definition": "Approximate left foot/snowline intersection below the twin-mast structure; largely lost in haze and snow.",
+              "crossFrameKey": "stage2MastBaseLeftCandidate",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "haze",
+                "snowline_occlusion",
+                "motion_blur"
+              ],
+              "solverWeight": "diagnostic-only",
+              "normalized": {
+                "u": 0.523369565,
+                "v": 0.498611111
+              }
+            },
+            {
+              "id": "supportFootRightCandidate",
+              "x": 514,
+              "y": 184,
+              "uncertaintyPx": 26,
+              "confidence": "low",
+              "definition": "Approximate right foot/snowline intersection below the twin-mast structure; largely lost in haze and snow.",
+              "crossFrameKey": "stage2MastBaseRightCandidate",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "haze",
+                "snowline_occlusion",
+                "motion_blur"
+              ],
+              "solverWeight": "diagnostic-only",
+              "normalized": {
+                "u": 0.55923913,
+                "v": 0.5125
+              }
+            }
+          ],
+          "segments": [
+            {
+              "id": "mastTopSpan",
+              "endpoints": [
+                "mastLeftTop",
+                "mastRightTop"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": true,
+              "use": "paired physical endpoints; retain reduced weight because f338 is blurred",
+              "measuredScreen": {
+                "lengthPx": 33.54,
+                "angleDegFromPositiveX": 10.3
+              }
+            },
+            {
+              "id": "wheelToLeftMastTop",
+              "endpoints": [
+                "wheelHub",
+                "mastLeftTop"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": true,
+              "use": "multi-feature camera parallax; retain reduced weight",
+              "measuredScreen": {
+                "lengthPx": 145.36,
+                "angleDegFromPositiveX": -25.68
+              }
+            },
+            {
+              "id": "mastBaseSpanCandidate",
+              "endpoints": [
+                "supportFootLeftCandidate",
+                "supportFootRightCandidate"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "diagnostic-only; do not impose as a hard length constraint",
+              "measuredScreen": {
+                "lengthPx": 33.38,
+                "angleDegFromPositiveX": 8.62
+              }
+            }
+          ]
+        }
+      ],
+      "identityCheck": "The wheel-center feature at f324, f330, f336, and f338 is the same wheel at the same diagonal boom tip; the machine outline is continuous in the original native frames. f336 is the clearest wheel-center observation. f324/f330 mast picks are inherited reviewed marks; f338 mast picks are manual low-confidence estimates.",
+      "baseAnchorCaveat": "The lower twin-mast supports and snow-contact points are heavily veiled in every requested frame. Candidate foot points are recorded only to make the uncertainty explicit; they are not suitable as hard triangulation constraints."
+    },
+    {
+      "id": "stage2TurntableAndOverhang",
+      "description": "Turntable/roundhouse shell, visible rim, and foreground cantilever edge across the approach/underpass frames.",
+      "observations": [
+        {
+          "nativeFrame": 338,
+          "timeSeconds": 14.083333333333334,
+          "points": [
+            {
+              "id": "shellUpperLeftSilhouette",
+              "x": 672,
+              "y": 122,
+              "uncertaintyPx": 18,
+              "confidence": "low",
+              "definition": "Approximate left/upper visible tangent of the blurred circular turntable shell; screen-outline sample only.",
+              "crossFrameKey": "turntableUpperShellOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "motion_blur",
+                "haze",
+                "foreground_occlusion"
+              ],
+              "normalized": {
+                "u": 0.730978261,
+                "v": 0.340277778
+              }
+            },
+            {
+              "id": "shellLowerLeftSilhouette",
+              "x": 661,
+              "y": 263,
+              "uncertaintyPx": 20,
+              "confidence": "low",
+              "definition": "Approximate lower visible tangent of the same turntable shell silhouette; screen-outline sample only.",
+              "crossFrameKey": "turntableLowerShellOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "motion_blur",
+                "haze",
+                "foreground_occlusion"
+              ],
+              "normalized": {
+                "u": 0.719021739,
+                "v": 0.731944444
+              }
+            },
+            {
+              "id": "cantileverLipAtTopClip",
+              "x": 785,
+              "y": 0,
+              "uncertaintyPx": 18,
+              "confidence": "low",
+              "definition": "Visible beginning of the dark foreground cantilever underside at the top image boundary.",
+              "crossFrameKey": "cantileverLipOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "frame_clipped",
+                "foreground_motion_blur"
+              ],
+              "normalized": {
+                "u": 0.853804348,
+                "v": 0.001388889
+              }
+            },
+            {
+              "id": "cantileverLipAtRightClip",
+              "x": 919,
+              "y": 78,
+              "uncertaintyPx": 20,
+              "confidence": "low",
+              "definition": "Approximate continuation of the same dark underside edge at the right boundary; endpoint is clipped by the image.",
+              "crossFrameKey": "cantileverLipOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "frame_clipped",
+                "foreground_motion_blur"
+              ],
+              "normalized": {
+                "u": 0.999456522,
+                "v": 0.218055556
+              }
+            }
+          ],
+          "segments": [
+            {
+              "id": "turntableLeftSilhouetteSpan",
+              "endpoints": [
+                "shellUpperLeftSilhouette",
+                "shellLowerLeftSilhouette"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "outline extent diagnostic only; not a fixed 3D edge",
+              "measuredScreen": {
+                "lengthPx": 141.43,
+                "angleDegFromPositiveX": 94.46
+              }
+            },
+            {
+              "id": "cantileverLipVisibleSlope",
+              "endpoints": [
+                "cantileverLipAtTopClip",
+                "cantileverLipAtRightClip"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "orientation-only lower bound; both ends are clipped/blurred",
+              "measuredScreen": {
+                "lengthPx": 155.05,
+                "angleDegFromPositiveX": 30.2
+              }
+            }
+          ]
+        },
+        {
+          "nativeFrame": 347,
+          "timeSeconds": 14.458333333333334,
+          "points": [
+            {
+              "id": "shellUpperArcLeft",
+              "x": 629,
+              "y": 135,
+              "uncertaintyPx": 7,
+              "confidence": "medium",
+              "definition": "Existing reviewed lower-gallery/outer-shell outline sample on the left-visible turntable arc.",
+              "crossFrameKey": "turntableUpperShellOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "motion_blur",
+                "haze_soft_edge"
+              ],
+              "normalized": {
+                "u": 0.68423913,
+                "v": 0.376388889
+              }
+            },
+            {
+              "id": "shellUpperArcRight",
+              "x": 755,
+              "y": 166,
+              "uncertaintyPx": 7,
+              "confidence": "medium",
+              "definition": "Existing reviewed left tangent of the upper turntable outer-shell edge.",
+              "crossFrameKey": "turntableUpperShellOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "motion_blur",
+                "foreground_overhang_nearby"
+              ],
+              "normalized": {
+                "u": 0.821195652,
+                "v": 0.4625
+              }
+            },
+            {
+              "id": "lowerRimLeft",
+              "x": 778,
+              "y": 244,
+              "uncertaintyPx": 6,
+              "confidence": "medium",
+              "definition": "Existing reviewed beginning of the lower illuminated rim arc after it emerges from the foreground housing.",
+              "crossFrameKey": "turntableLowerRimOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "motion_blur",
+                "smoke"
+              ],
+              "normalized": {
+                "u": 0.846195652,
+                "v": 0.679166667
+              }
+            },
+            {
+              "id": "lowerRimLampEarly",
+              "x": 836,
+              "y": 250,
+              "uncertaintyPx": 5,
+              "confidence": "medium",
+              "definition": "Existing reviewed amber lamp on the lower visible rim; not matched to the f367/f375 lamp track.",
+              "crossFrameKey": "turntableLampEarly347",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "warm_lamp_bloom",
+                "smoke"
+              ],
+              "normalized": {
+                "u": 0.90923913,
+                "v": 0.695833333
+              }
+            },
+            {
+              "id": "overhangLipCorner",
+              "x": 493,
+              "y": 68,
+              "uncertaintyPx": 8,
+              "confidence": "medium",
+              "definition": "Existing reviewed lower corner/turn of the cantilever lip underside edge near the left return of the dark slab.",
+              "crossFrameKey": "stage2OverhangCorner",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "motion_blur",
+                "edge_soft"
+              ],
+              "normalized": {
+                "u": 0.536413043,
+                "v": 0.190277778
+              }
+            },
+            {
+              "id": "overhangLipAtRightClip",
+              "x": 919,
+              "y": 137,
+              "uncertaintyPx": 18,
+              "confidence": "low",
+              "definition": "Approximate continuation of the same visible underside edge at the right image border; clipped endpoint, not a physical corner.",
+              "crossFrameKey": "cantileverLipOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "frame_clipped",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.999456522,
+                "v": 0.381944444
+              }
+            }
+          ],
+          "segments": [
+            {
+              "id": "turntableUpperVisibleArcChord",
+              "endpoints": [
+                "shellUpperArcLeft",
+                "shellUpperArcRight"
+              ],
+              "confidence": "medium",
+              "crossFramePhysicalMatch": false,
+              "use": "paired local outline samples; both lie on visible upper shell/gallery outline, but are not asserted as same physical endpoints across views",
+              "measuredScreen": {
+                "lengthPx": 129.76,
+                "angleDegFromPositiveX": 13.82
+              }
+            },
+            {
+              "id": "turntableLowerVisibleRimSpan",
+              "endpoints": [
+                "lowerRimLeft",
+                "lowerRimLampEarly"
+              ],
+              "confidence": "medium",
+              "crossFramePhysicalMatch": false,
+              "use": "paired local rim extent; lamp identity is frame-local",
+              "measuredScreen": {
+                "lengthPx": 58.31,
+                "angleDegFromPositiveX": 5.91
+              }
+            },
+            {
+              "id": "cantileverLipVisibleSlope",
+              "endpoints": [
+                "overhangLipCorner",
+                "overhangLipAtRightClip"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "orientation-only lower bound because the right end is frame-clipped",
+              "measuredScreen": {
+                "lengthPx": 431.55,
+                "angleDegFromPositiveX": 9.2
+              }
+            }
+          ]
+        },
+        {
+          "nativeFrame": 367,
+          "timeSeconds": 15.291666666666666,
+          "points": [
+            {
+              "id": "rimLampLeftmost",
+              "x": 583,
+              "y": 214,
+              "uncertaintyPx": 5,
+              "confidence": "medium",
+              "definition": "Existing reviewed leftmost visible amber lamp on the outer curved rim; same physical lamp tracked to f375.",
+              "crossFrameKey": "stage2TurntableRim",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "warm_lamp_bloom",
+                "light_smoke"
+              ],
+              "normalized": {
+                "u": 0.63423913,
+                "v": 0.595833333
+              }
+            },
+            {
+              "id": "rimLampAdjacentRight",
+              "x": 605,
+              "y": 212,
+              "uncertaintyPx": 9,
+              "confidence": "low",
+              "definition": "Manual estimate of the next visible amber rim lamp to screen-right of the f367 tracked lamp.",
+              "crossFrameKey": "stage2TurntableRimAdjacentRight",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "warm_lamp_bloom",
+                "foreground_occlusion",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.658152174,
+                "v": 0.590277778
+              }
+            },
+            {
+              "id": "overhangLipVisibleA",
+              "x": 520,
+              "y": 0,
+              "uncertaintyPx": 22,
+              "confidence": "low",
+              "definition": "Approximate dark underside boundary at the upper frame clip; the named f347 lip corner is not visible here.",
+              "crossFrameKey": "cantileverLipOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "frame_clipped",
+                "foreground_occlusion",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.56576087,
+                "v": 0.001388889
+              }
+            },
+            {
+              "id": "overhangLipVisibleB",
+              "x": 919,
+              "y": 58,
+              "uncertaintyPx": 24,
+              "confidence": "low",
+              "definition": "Approximate continuation of the overhead underside boundary toward the right frame clip; edge identity is ambiguous.",
+              "crossFrameKey": "cantileverLipOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "frame_clipped",
+                "foreground_occlusion",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.999456522,
+                "v": 0.1625
+              }
+            }
+          ],
+          "segments": [
+            {
+              "id": "turntableAdjacentLampSpan",
+              "endpoints": [
+                "rimLampLeftmost",
+                "rimLampAdjacentRight"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": true,
+              "use": "short local rim scale/tilt cue; second lamp is manually estimated and should be down-weighted",
+              "measuredScreen": {
+                "lengthPx": 22.09,
+                "angleDegFromPositiveX": -5.19
+              }
+            },
+            {
+              "id": "overhangPartialUnderside",
+              "endpoints": [
+                "overhangLipVisibleA",
+                "overhangLipVisibleB"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "orientation-only diagnostic; do not use for scale or triangulation",
+              "measuredScreen": {
+                "lengthPx": 403.19,
+                "angleDegFromPositiveX": 8.27
+              }
+            }
+          ],
+          "visibilityNote": "The roundhouse shell and the f347 overhang corner are largely hidden by the close foreground column/underside structure; only a short lamped rim section is confidently visible."
+        },
+        {
+          "nativeFrame": 375,
+          "timeSeconds": 15.625,
+          "points": [
+            {
+              "id": "rimLampLeftmost",
+              "x": 583,
+              "y": 181,
+              "uncertaintyPx": 8,
+              "confidence": "medium",
+              "definition": "Same leftmost visible amber rim lamp tracked from f367; partly crossed by a foreground upright.",
+              "crossFrameKey": "stage2TurntableRim",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "foreground_upright_partial_occlusion",
+                "light_smoke",
+                "warm_lamp_bloom"
+              ],
+              "normalized": {
+                "u": 0.63423913,
+                "v": 0.504166667
+              }
+            },
+            {
+              "id": "rimLampAdjacentRight",
+              "x": 605,
+              "y": 180,
+              "uncertaintyPx": 11,
+              "confidence": "low",
+              "definition": "Manual estimate of the next amber rim lamp to screen-right of the f375 tracked lamp.",
+              "crossFrameKey": "stage2TurntableRimAdjacentRight",
+              "crossFramePhysicalMatch": true,
+              "flags": [
+                "foreground_occlusion",
+                "warm_lamp_bloom",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.658152174,
+                "v": 0.501388889
+              }
+            },
+            {
+              "id": "overhangLipVisibleA",
+              "x": 600,
+              "y": 0,
+              "uncertaintyPx": 24,
+              "confidence": "low",
+              "definition": "Approximate dark underside boundary at the upper frame clip; the f347 lip corner cannot be identified in this view.",
+              "crossFrameKey": "cantileverLipOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "frame_clipped",
+                "foreground_occlusion",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.652717391,
+                "v": 0.001388889
+              }
+            },
+            {
+              "id": "overhangLipVisibleB",
+              "x": 919,
+              "y": 47,
+              "uncertaintyPx": 26,
+              "confidence": "low",
+              "definition": "Approximate continuation of the overhead underside boundary toward the right frame clip; edge identity is ambiguous.",
+              "crossFrameKey": "cantileverLipOutline",
+              "crossFramePhysicalMatch": false,
+              "flags": [
+                "frame_clipped",
+                "foreground_occlusion",
+                "motion_blur"
+              ],
+              "normalized": {
+                "u": 0.999456522,
+                "v": 0.131944444
+              }
+            }
+          ],
+          "segments": [
+            {
+              "id": "turntableAdjacentLampSpan",
+              "endpoints": [
+                "rimLampLeftmost",
+                "rimLampAdjacentRight"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": true,
+              "use": "short local rim scale/tilt cue; second lamp is manually estimated and should be down-weighted",
+              "measuredScreen": {
+                "lengthPx": 22.02,
+                "angleDegFromPositiveX": -2.6
+              }
+            },
+            {
+              "id": "overhangPartialUnderside",
+              "endpoints": [
+                "overhangLipVisibleA",
+                "overhangLipVisibleB"
+              ],
+              "confidence": "low",
+              "crossFramePhysicalMatch": false,
+              "use": "orientation-only diagnostic; do not use for scale or triangulation",
+              "measuredScreen": {
+                "lengthPx": 322.44,
+                "angleDegFromPositiveX": 8.38
+              }
+            }
+          ],
+          "visibilityNote": "The shell/overhang corner is not uniquely visible; use the reviewed f367/f375 lamp track only for the roundhouse in this pair of frames."
+        }
+      ],
+      "identityCheck": "The f367/f375 leftmost amber lamp is the same physical rim lamp per the existing v15 landmark track. The f347 lower-rim amber lamp is explicitly a different/unmatched feature. Turntable outline samples at f338/f347 are screen-space contour observations, not fixed cross-view 3D point matches."
+    }
+  ],
+  "limitations": [
+    "f324/f330/f336 wheel and mast marks are inherited from the reviewed v2 landmark set; f338 additions were visually estimated on a motion-blurred native frame and carry wider uncertainty.",
+    "No defensible high-confidence base/foot corner is visible across f324-f338; candidate foot points are intentionally diagnostic-only.",
+    "At f367/f375, the close foreground structure hides the turntable body and the f347 overhang corner. Partial edge pairs are orientation clues only and must not be mistaken for matched physical endpoints.",
+    "For any solver result that depends strongly on low-confidence points, create a manual red-point self-check image before accepting the camera solution."
+  ]
+}

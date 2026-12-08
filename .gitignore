@@ -1,0 +1,49 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Large video, 3D scene, point-cloud & ML binary artifacts
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.blend
+*.blend1
+*.blend2
+*.pt
+*.pth
+*.npz
+*.npy
+*.bin
+*.db
+*.sqlite*
+*.exr
+*.hdr
+
+# Output directory: ignore all renders/frames/caches, keep milestone JSON & Markdown reports only
+output/*
+!output/blender/
+output/blender/*
+!output/blender/*/
+output/blender/*/*
+!output/blender/*/*.json
+!output/blender/*/*.md
+!output/blender/*/audit_step1/
+output/blender/*/audit_step1/*
+!output/blender/*/audit_step1/*.json
+!output/blender/*/cycles_bench/
+output/blender/*/cycles_bench/*
+!output/blender/*/cycles_bench/*.json
+!output/blender/*/colmap_shared/
+output/blender/*/colmap_shared/*
+!output/blender/*/colmap_shared/*.json

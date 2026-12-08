@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "id": "haul-v2-camera-lock",
+  "fps": 60,
+  "frameCount": 3255,
+  "wholeFilmPoseLock": true,
+  "baselineCameraFingerprint": "decbab1a8c4d340379f9442878b9f41678f824f79072aff4e19ad69bcf49ae62",
+  "scopeEditWindowFrames": {
+    "startFrame": 0,
+    "endFrame": 1575,
+    "branch": "haul",
+    "seconds": [
+      0,
+      26.25
+    ],
+    "inclusive": true,
+    "note": "Complete haul kinematic scope. Every active sample is frozen, including those in this window."
+  },
+  "expectedTopology": {
+    "joins": [
+      [
+        24.85,
+        26.25
+      ],
+      [
+        29.4,
+        30.32
+      ],
+      [
+        43.1,
+        43.58
+      ]
+    ],
+    "activeCameraSamplesByScene": {
+      "haul": 1575,
+      "engine": 328,
+      "orbit": 850,
+      "station": 668
+    },
+    "uniqueFrameIndices": 3255,
+    "pairedDissolveFrameCount": 166
+  },
+  "allowBaselineAnomaliesInEditScope": false,
+  "scopedKinematicLimits": {
+    "version": 1,
+    "rationale": "The accepted v2 kinematic envelope covers all active haul samples and continues to gate layout releases.",
+    "scopeEditWindowFrames": {
+      "startFrame": 0,
+      "endFrame": 1574,
+      "branch": "haul"
+    },
+    "movingSpeedThresholdMPerFrame": 0.005,
+    "limits": {
+      "yawRateAbsDegPerSecond": 62,
+      "yawAccelAbsDegPerSecondSquared": 145,
+      "pitchRateAbsDegPerSecond": 20,
+      "pitchAccelAbsDegPerSecondSquared": 65,
+      "rollRateAbsDegPerSecond": 45,
+      "rollAccelAbsDegPerSecondSquared": 200,
+      "fovRateAbsDegPerSecond": 17,
+      "fovAccelAbsDegPerSecondSquared": 30,
+      "minimumUpAxisRateMPerSecond": -0.02,
+      "upAxisAccelAbsMPerSecondSquared": 140,
+      "translationDirectionMaxDegPerFrame": 1.25
+    }
+  },
+  "historicalDebtWindows": [
+    {
+      "id": "engine-turn-and-downward-onset",
+      "branch": "engine",
+      "startFrame": 1752,
+      "endFrame": 1757,
+      "secondsLabel": "29.20–29.28 s (frames 1752–1757; last sampled timestamp is 29.283333 s)",
+      "expectedEvents": [
+        {
+          "type": "abrupt_translation_direction",
+          "frames": [
+            1752
+          ]
+        },
+        {
+          "type": "downward_velocity_spike",
+          "frames": [
+            1752,
+            1753,
+            1754,
+            1755,
+            1756,
+            1757
+          ]
+        }
+      ]
+    },
+    {
+      "id": "station-orientation-spike",
+      "branch": "station",
+      "startFrame": 2856,
+      "endFrame": 2858,
+      "secondsLabel": "47.60–47.63 s (frames 2856–2858)",
+      "expectedEvents": [
+        {
+          "type": "harsh_orientation_step",
+          "frames": [
+            2856,
+            2857,
+            2858
+          ]
+        }
+      ]
+    },
+    {
+      "id": "station-horizontal-s-bend",
+      "branch": "station",
+      "startFrame": 2887,
+      "endFrame": 2976,
+      "secondsLabel": "48.117–49.60 s (frames 2887–2976)",
+      "expectedEvents": [
+        {
+          "type": "horizontal_s_bend",
+          "frame": 2908,
+          "fromFrame": 2887,
+          "toFrame": 2976
+        }
+      ]
+    }
+  ],
+  "haulCameraSourceSha256": "c62dc64806fd344e235349319d06648da32b0acfc135ad28c86f584846deaaf8"
+}

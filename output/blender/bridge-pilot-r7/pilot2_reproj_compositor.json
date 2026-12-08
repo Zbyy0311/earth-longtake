@@ -1,0 +1,62 @@
+{
+  "projection_mode": "compositor",
+  "frame_range_exclusive": [
+    1491,
+    1575
+  ],
+  "blender_frame_range_inclusive": [
+    1492,
+    1575
+  ],
+  "raster": [
+    1024,
+    400
+  ],
+  "scenes": {
+    "haul": {
+      "checked_points": 2068,
+      "mean_err_px": 4.4e-05,
+      "p95_err_px": 0.000109,
+      "max_err_px": 0.000265,
+      "max_depth_err_m": 0.000819,
+      "worst": {
+        "frame": 1524,
+        "t": 25.383333,
+        "landmark": "stage3Monolith_buttress",
+        "three_px": [
+          499.13801,
+          308.69121
+        ],
+        "blender_px": [
+          499.13776,
+          308.69113
+        ],
+        "err_px": 0.000265,
+        "depth_err_m": 0.000248
+      }
+    },
+    "engine": {
+      "checked_points": 1300,
+      "mean_err_px": 6e-05,
+      "p95_err_px": 0.000159,
+      "max_err_px": 0.00023,
+      "max_depth_err_m": 7.5e-05,
+      "worst": {
+        "frame": 1569,
+        "t": 26.133333,
+        "landmark": "engine_rim_08",
+        "three_px": [
+          108.84073,
+          305.12285
+        ],
+        "blender_px": [
+          108.84071,
+          305.12308
+        ],
+        "err_px": 0.00023,
+        "depth_err_m": 2.7e-05
+      }
+    }
+  },
+  "sample_count": 3368
+}

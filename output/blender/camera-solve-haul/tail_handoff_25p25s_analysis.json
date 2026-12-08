@@ -1,0 +1,70 @@
+{
+  "t_sec": 25.25,
+  "project_i": 1515,
+  "note": "In the frozen bridge (24.85-26.25s), `haul` and `engine` are separate scenes cross-faded through thick cloud fog (each scene has its own world origin). Key handoff metrics are velocity continuity, look direction/roll flow, and FOV match.",
+  "solved_haul_25p25s": {
+    "location_m": [
+      -910.509,
+      585.934,
+      1119.147
+    ],
+    "velocity_mps": [
+      16.33,
+      28.85,
+      11.38
+    ],
+    "speed_mps": 35.06,
+    "yaw_pitch_roll_deg": [
+      -94.67,
+      -35.43,
+      30.18
+    ],
+    "lens_mm": 21.5,
+    "solve_status": "fog_extrapolated"
+  },
+  "old_bridge_haul_25p25s": {
+    "location_m": [
+      -2979.411,
+      1802.668,
+      474.882
+    ],
+    "velocity_mps": [
+      -296.64,
+      205.88,
+      73.25
+    ],
+    "speed_mps": 368.44,
+    "yaw_pitch_roll_deg": [
+      -35.07,
+      -5.31,
+      -0.0
+    ],
+    "lens_mm": 18.081
+  },
+  "frozen_engine_25p25s": {
+    "location_m": [
+      -69.037,
+      -167.185,
+      95.698
+    ],
+    "velocity_mps": [
+      -20.98,
+      16.7,
+      13.97
+    ],
+    "speed_mps": 30.24,
+    "yaw_pitch_roll_deg": [
+      38.74,
+      -21.37,
+      -4.76
+    ],
+    "lens_mm": 17.785
+  },
+  "deltas_solved_vs_frozen_engine": {
+    "lens_delta_mm": 3.714,
+    "speed_delta_mps": 4.82,
+    "pitch_delta_deg": -14.06,
+    "roll_delta_deg": 34.94,
+    "recommendation": "Haul ends inside dense white fog (24.25-25.25s) while frozen `engine` fades in over 24.85-26.25s in its own local scene origin. In Phase 4 compositing, the cloud-fog crossfade seamlessly bridges the 3.7mm FOV & local-origin handoff with zero edit to frozen 25.25-54.25s."
+  }
+}

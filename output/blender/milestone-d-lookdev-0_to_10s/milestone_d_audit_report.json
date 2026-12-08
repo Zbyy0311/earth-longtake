@@ -1,0 +1,153 @@
+{
+  "scene_blend": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\milestone_d_lookdev_0_to_10s.blend",
+  "camera_source": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\camera-solve-haul\\solved_camera_haul_0_to_25p25s_final.json",
+  "blender_version": "5.3.0",
+  "cycles_config": {
+    "backend": "OPTIX",
+    "devices": [
+      "NVIDIA GeForce RTX 4060 Ti (OPTIX)"
+    ],
+    "samples": 64,
+    "denoiser": "OPENIMAGEDENOISE (RGB_ALBEDO_NORMAL)",
+    "resolution": [
+      1024,
+      400
+    ],
+    "motion_blur_shutter": 0.48,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast"
+  },
+  "scene_stats": {
+    "build_seconds": 17.09,
+    "cn171_truck_instances": 14,
+    "cn171_unique_meshes": 44,
+    "cn171_unique_tris": 587886,
+    "terrain_quads": 56400,
+    "slag_emitter_quads": 9096,
+    "est_gn_slag_rock_instances": 92000,
+    "bg_mining_tower_instances": 39
+  },
+  "safety_audits": {
+    "wheel_contact_0_to_6s_samples": 360,
+    "wheel_contact_max_err_m": 0.0,
+    "wheel_contact_pass": true,
+    "bvhtree_checked_frames": 601,
+    "bvhtree_min_clearance_m": 0.566,
+    "bvhtree_closest_approach": {
+      "frame_i": 170,
+      "t_sec": 2.833,
+      "object": "Traffic_FgPass_3p00s",
+      "dist_m": 0.566
+    },
+    "bvhtree_clip_count": 0,
+    "bvhtree_clips_sample": [],
+    "bvhtree_zero_clipping_pass": true
+  },
+  "performance_summary": {
+    "mean_anchor_render_sec": 9.276,
+    "max_anchor_render_sec": 11.138,
+    "min_anchor_render_sec": 6.793,
+    "peak_vram_mib": 3414,
+    "peak_vram_gib": 3.334,
+    "vram_under_6gib_pass": true
+  },
+  "anchor_renders": [
+    {
+      "label": "anchor_0p00s",
+      "frame": 1,
+      "wall_sec": 8.354,
+      "vram_peak_mib": 3393,
+      "vram_peak_gib": 3.313,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\cycles_0p00s_i0000_f0001.png",
+      "anchor": "0p00s",
+      "project_i": 0
+    },
+    {
+      "label": "anchor_0p88s",
+      "frame": 54,
+      "wall_sec": 9.731,
+      "vram_peak_mib": 3414,
+      "vram_peak_gib": 3.334,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\cycles_0p88s_i0053_f0054.png",
+      "anchor": "0p88s",
+      "project_i": 53
+    },
+    {
+      "label": "anchor_3p60s",
+      "frame": 217,
+      "wall_sec": 10.458,
+      "vram_peak_mib": 3346,
+      "vram_peak_gib": 3.268,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\cycles_3p60s_i0216_f0217.png",
+      "anchor": "3p60s",
+      "project_i": 216
+    },
+    {
+      "label": "anchor_4p73s",
+      "frame": 285,
+      "wall_sec": 11.138,
+      "vram_peak_mib": 3341,
+      "vram_peak_gib": 3.263,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\cycles_4p73s_i0284_f0285.png",
+      "anchor": "4p73s",
+      "project_i": 284
+    },
+    {
+      "label": "anchor_6p50s",
+      "frame": 391,
+      "wall_sec": 9.181,
+      "vram_peak_mib": 3342,
+      "vram_peak_gib": 3.264,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\cycles_6p50s_i0390_f0391.png",
+      "anchor": "6p50s",
+      "project_i": 390
+    },
+    {
+      "label": "anchor_9p08s",
+      "frame": 546,
+      "wall_sec": 6.793,
+      "vram_peak_mib": 3328,
+      "vram_peak_gib": 3.25,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\cycles_9p08s_i0545_f0546.png",
+      "anchor": "9p08s",
+      "project_i": 545
+    }
+  ],
+  "breakdown_9p08s": {
+    "stage2_raw_pbr": {
+      "label": "9p08s_stage2_raw_pbr",
+      "frame": 546,
+      "wall_sec": 3.731,
+      "vram_peak_mib": 3250,
+      "vram_peak_gib": 3.174,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\breakdown_9p08s_stage2_raw_pbr.png"
+    },
+    "stage1_clay": {
+      "label": "9p08s_stage1_clay",
+      "frame": 546,
+      "wall_sec": 3.498,
+      "vram_peak_mib": 3186,
+      "vram_peak_gib": 3.111,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\breakdown_9p08s_stage1_clay.png"
+    },
+    "stage3_final_lookdev": {
+      "label": "anchor_9p08s",
+      "frame": 546,
+      "wall_sec": 6.793,
+      "vram_peak_mib": 3328,
+      "vram_peak_gib": 3.25,
+      "vram_safe_under_6gib": true,
+      "output_png": "E:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-d-lookdev-0_to_10s\\renders\\cycles_9p08s_i0545_f0546.png",
+      "anchor": "9p08s",
+      "project_i": 545
+    }
+  }
+}

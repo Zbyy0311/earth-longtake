@@ -1,0 +1,62 @@
+{
+  "metrics": {
+    "asset_name": "HeroHaulTruck_CN171_v3",
+    "local_axes": {
+      "forward": "-Y",
+      "up": "+Z",
+      "camera_facing_right": "-X",
+      "left_ladder_side": "+X"
+    },
+    "bbox_min_m": [
+      -4.8688,
+      -13.341,
+      0.0
+    ],
+    "bbox_max_m": [
+      5.2518,
+      13.6442,
+      8.685
+    ],
+    "dimensions_m": {
+      "width_x": 10.1207,
+      "length_y": 26.9852,
+      "height_z": 8.685
+    },
+    "cab_roof_height_m": 5.98,
+    "cab_exoskeleton_height_m": 6.67,
+    "dump_canopy_height_m": 8.35,
+    "cab_to_canopy_height_ratio": 0.7162,
+    "wheel_diameter_m": 2.66,
+    "wheel_width_m": 1.44,
+    "axle_1_2_center_dist_m": 6.9,
+    "axle_1_2_clear_gap_m": 4.24,
+    "axle_1_2_gap_in_diameters": 1.594,
+    "axle_3_4_gooseneck_clear_gap_m": 2.99,
+    "axle_3_4_gap_in_diameters": 1.1241,
+    "axle_count": 6,
+    "wheel_count": 12,
+    "ground_contact_z_m": 0.0,
+    "chassis_rail_bottom_z_m": 1.83,
+    "unique_mesh_datablocks": 44,
+    "unique_vertices": 306425,
+    "unique_triangles": 587886,
+    "instanced_total_triangles": 1426878,
+    "instancing_savings_pct": 58.8
+  },
+  "degenerate_faces": 0,
+  "total_edges": 577456,
+  "sharp_edges": 365267,
+  "max_ore_y_m": 12.15,
+  "tailgate_inner_y_m": 12.78,
+  "ore_to_tailgate_clearance_m": 0.63,
+  "rear_ladder_rung_min_y_m": 13.5195,
+  "rear_ladder_to_tailgate_y_clearance_m": 0.1195,
+  "rear_ladder_to_left_rib_x_clearance_m": 0.2664,
+  "rear_ladder_to_right_rib_x_clearance_m": 0.2664,
+  "rear_ladder_rung_bvh_overlaps": 0,
+  "light_leak_rays_total": 500,
+  "light_leak_rays_sealed": 500,
+  "light_leak_count": 0,
+  "sample_leaks": [],
+  "hard_metrics_pass": true
+}

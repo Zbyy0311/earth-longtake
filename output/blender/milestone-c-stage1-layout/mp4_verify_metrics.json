@@ -1,0 +1,18 @@
+{
+  "mp4_path": "e:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\stage1_0_to_6s_workbench_compare_1k60.mp4",
+  "file_size_bytes": 3767311,
+  "stream": {
+    "codec_name": "h264",
+    "width": 1024,
+    "height": 800,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "duration": "6.000000",
+    "nb_frames": "360"
+  },
+  "full_decode_zero_errors": true,
+  "decode_stderr": "",
+  "verify_sheet": "e:\\workspace\\blender\\earth-longtake\\output\\blender\\milestone-c-stage1-layout\\mp4_decode_verify_sheet.png",
+  "mp4_verify_pass": true
+}

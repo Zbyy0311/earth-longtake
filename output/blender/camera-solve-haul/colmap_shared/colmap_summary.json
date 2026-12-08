@@ -1,0 +1,57 @@
+{
+  "camera_mode": "shared",
+  "total_input_frames": 503,
+  "verified_pairs": 6448,
+  "models": [
+    {
+      "model_id": 0,
+      "num_reg_images": 496,
+      "num_points3D": 68551,
+      "src_min": 108,
+      "src_max": 603,
+      "t_min_sec": 4.5,
+      "t_max_sec": 25.125,
+      "mean_reproj_err_px": 1.2445,
+      "median_reproj_err_px": 1.1486,
+      "p95_reproj_err_px": 2.5414,
+      "min_inliers": 7,
+      "median_inliers": 901,
+      "cameras": [
+        {
+          "camera_id": 1,
+          "model": "CameraModelId.SIMPLE_PINHOLE",
+          "f_px": 551.834,
+          "lens_mm": 21.594,
+          "cx": 460.0,
+          "cy": 180.0
+        }
+      ],
+      "num_cameras": 1
+    },
+    {
+      "model_id": 1,
+      "num_reg_images": 27,
+      "num_points3D": 4085,
+      "src_min": 584,
+      "src_max": 610,
+      "t_min_sec": 24.333,
+      "t_max_sec": 25.417,
+      "mean_reproj_err_px": 1.0278,
+      "median_reproj_err_px": 0.9425,
+      "p95_reproj_err_px": 2.2298,
+      "min_inliers": 141,
+      "median_inliers": 355,
+      "cameras": [
+        {
+          "camera_id": 1,
+          "model": "CameraModelId.SIMPLE_PINHOLE",
+          "f_px": 193.369,
+          "lens_mm": 7.567,
+          "cx": 460.0,
+          "cy": 180.0
+        }
+      ],
+      "num_cameras": 1
+    }
+  ]
+}

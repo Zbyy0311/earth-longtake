@@ -1,0 +1,36 @@
+{
+  "fog_start_sec": 22.6,
+  "fog_start_frame_i": 1356,
+  "c2_match_window_sec": 0.55,
+  "zero_regression_0_to_5p50s_max_diff": 0.0,
+  "zero_regression_0_to_22p60s_max_diff": 0.0,
+  "min_adjacent_quat_dot": 0.999903,
+  "seam_22p60s": {
+    "vel_jump_mps": 1.7016,
+    "acc_at_seam_mps2": 102.09,
+    "ang_rate_jump_dps": 0.9386
+  },
+  "before_v1": {
+    "speed_min_mps": 7.82,
+    "speed_max_mps": 161.86,
+    "speed_std_mps": 18.16,
+    "max_accel_mps2": 7861.83,
+    "p95_accel_mps2": 1599.82,
+    "max_ang_rate_dps": 45.22,
+    "max_ang_accel_dps2": 2219.54,
+    "handoff_25p25s_speed_mps": 35.06,
+    "handoff_25p25s_ang_rate_dps": 1.503
+  },
+  "after_final": {
+    "speed_min_mps": 31.83,
+    "speed_max_mps": 42.48,
+    "speed_std_mps": 1.24,
+    "max_accel_mps2": 92.82,
+    "p95_accel_mps2": 38.71,
+    "max_ang_rate_dps": 6.86,
+    "max_ang_accel_dps2": 28.4,
+    "handoff_25p25s_speed_mps": 34.15,
+    "handoff_25p25s_ang_rate_dps": 0.0,
+    "handoff_25p25s_speed_delta_vs_engine_mps": 3.91
+  }
+}
