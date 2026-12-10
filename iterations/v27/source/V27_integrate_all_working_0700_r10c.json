@@ -1,0 +1,54 @@
+{
+  "packages": [
+    {
+      "blend": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\MM_V27\\worker_opening\\V27_Open_Haul_R9_SURVEY_lib.blend",
+      "collections": [
+        "V27 O9 | Survey haul and convoy, original physical dimensions"
+      ],
+      "id": "opening-r9-inspection"
+    },
+    {
+      "id": "slope-r9-inspection",
+      "hide_objects_exact": [
+        "V27 | Paired red lamps placed from held-out film landmarks",
+        "V27 | Multi-level rail approach — measured-section prototype",
+        "V27 | Near and far industrial slopes reconstructed for original film approach"
+      ],
+      "collections": [
+        "MM27S | APPROACH TO ENGINE | original-film physical reconstruction",
+        "MM27S | Localized industrial vapour and mist"
+      ],
+      "blend": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\MM_V27\\worker_slope\\Slope27_approach_R9.blend"
+    },
+    {
+      "collections": [
+        "W27 E 08.46 | twin-ended transfer & trestles",
+        "W27 E 08.46 | surveyed ore and haul floor",
+        "W27 E 11.00 | surveyed yard and snowbanks",
+        "W27 E 11.00 | original-film steel and staging",
+        "W27 E 11.00 | motion-resolved right carrier",
+        "W27 E 08.46 | haul traffic"
+      ],
+      "hide_objects_exact": [
+        "V27 | Reprojected narrow conveyor chassis and red end beacon",
+        "V27 | Twin lower-left rail approaches in the film staging",
+        "V27 | Seated staging vehicles and separate near-right props",
+        "V27 | Elevated far-left cross lattice from original 11s background",
+        "V27 | Rebuilt 11 second three-tier snow staging apron",
+        "V27 | Seated broken ground and dark rock variation around both marked areas"
+      ],
+      "id": "early-v9-inspection",
+      "blend": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\MM_V27\\worker_early\\W27_early_collections_v9.blend"
+    },
+    {
+      "drop_collection_prefixes": [
+        "V27 FILM | independent refitted machine actors"
+      ],
+      "blend": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\MM_V27\\worker_quarry\\r10c\\QUARRY27_COLLECTION.blend",
+      "id": "quarry-r10c-inspection",
+      "collections": [
+        "QUARRY27 | gravity survey terrain and physical excavators"
+      ]
+    }
+  ]
+}
