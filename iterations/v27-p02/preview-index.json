@@ -1,0 +1,127 @@
+{
+  "fps": 24,
+  "frame_count": 1296,
+  "duration": 54,
+  "frames": [
+    {
+      "frame_index": 0,
+      "time_s": 0.0,
+      "file": "f0000.jpg"
+    },
+    {
+      "frame_index": 104,
+      "time_s": 4.3333,
+      "file": "f0104.jpg"
+    },
+    {
+      "frame_index": 203,
+      "time_s": 8.4583,
+      "file": "f0203.jpg"
+    },
+    {
+      "frame_index": 264,
+      "time_s": 11.0,
+      "file": "f0264.jpg"
+    },
+    {
+      "frame_index": 322,
+      "time_s": 13.4167,
+      "file": "f0322.jpg"
+    },
+    {
+      "frame_index": 336,
+      "time_s": 14.0,
+      "file": "f0336.jpg"
+    },
+    {
+      "frame_index": 347,
+      "time_s": 14.4583,
+      "file": "f0347.jpg"
+    },
+    {
+      "frame_index": 385,
+      "time_s": 16.0417,
+      "file": "f0385.jpg"
+    },
+    {
+      "frame_index": 410,
+      "time_s": 17.0833,
+      "file": "f0410.jpg"
+    },
+    {
+      "frame_index": 432,
+      "time_s": 18.0,
+      "file": "f0432.jpg"
+    },
+    {
+      "frame_index": 474,
+      "time_s": 19.75,
+      "file": "f0474.jpg"
+    },
+    {
+      "frame_index": 528,
+      "time_s": 22.0,
+      "file": "f0528.jpg"
+    },
+    {
+      "frame_index": 600,
+      "time_s": 25.0,
+      "file": "f0600.jpg"
+    },
+    {
+      "frame_index": 618,
+      "time_s": 25.75,
+      "file": "f0618.jpg"
+    },
+    {
+      "frame_index": 626,
+      "time_s": 26.0833,
+      "file": "f0626.jpg"
+    },
+    {
+      "frame_index": 629,
+      "time_s": 26.2083,
+      "file": "f0629.jpg"
+    },
+    {
+      "frame_index": 636,
+      "time_s": 26.5,
+      "file": "f0636.jpg"
+    },
+    {
+      "frame_index": 664,
+      "time_s": 27.6667,
+      "file": "f0664.jpg"
+    },
+    {
+      "frame_index": 750,
+      "time_s": 31.25,
+      "file": "f0750.jpg"
+    },
+    {
+      "frame_index": 830,
+      "time_s": 34.5833,
+      "file": "f0830.jpg"
+    },
+    {
+      "frame_index": 960,
+      "time_s": 40.0,
+      "file": "f0960.jpg"
+    },
+    {
+      "frame_index": 1075,
+      "time_s": 44.7917,
+      "file": "f1075.jpg"
+    },
+    {
+      "frame_index": 1200,
+      "time_s": 50.0,
+      "file": "f1200.jpg"
+    },
+    {
+      "frame_index": 1295,
+      "time_s": 53.9583,
+      "file": "f1295.jpg"
+    }
+  ]
+}
