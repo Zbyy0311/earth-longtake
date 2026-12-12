@@ -1,0 +1,309 @@
+{
+ "scenes": [
+  "Earth Longtake | Astra layout"
+ ],
+ "objects": 2408,
+ "datablocks": 2408,
+ "cameras": 1,
+ "lens": 21.5,
+ "sensor": 36.0,
+ "materials": 398,
+ "tris": 23684668,
+ "normals": {
+  "G27 | Actual": [
+   68736,
+   0
+  ],
+  "G27 | Snowed": [
+   1920,
+   0
+  ]
+ },
+ "dimensions": {
+  "BWE_Tower_MainPylon.001": [
+   [
+    20.199481964111328,
+    20.689987182617188,
+    58.632381439208984
+   ],
+   [
+    16.059486389160156,
+    14.550000190734863,
+    58.632381439208984
+   ]
+  ],
+  "G27 | Measured inclined cutter bridge: two box girders, lower inspection deck, handrails & ribbed cradle": [
+   [
+    26.61541175842285,
+    87.02094268798828,
+    16.5316162109375
+   ],
+   [
+    25.267837524414062,
+    86.32179260253906,
+    16.577171325683594
+   ]
+  ],
+  "G27 | Actual terraced amphitheatre: sixty connected quarry lifts & snow shelves": [
+   [
+    3350.350830078125,
+    3162.34130859375,
+    672.1752319335938
+   ],
+   [
+    3350.350830078125,
+    3162.34130859375,
+    672.1752319335938
+   ]
+  ],
+  "G27 | Snowed outer ranges beyond final quarry lift": [
+   [
+    4595.240234375,
+    4341.2822265625,
+    1093.4346923828125
+   ],
+   [
+    4595.240234375,
+    4341.2822265625,
+    1093.4346923828125
+   ]
+  ],
+  "P02N | V3_Earth_Sphere": [
+   [
+    12738091.0,
+    12738092.0,
+    12742000.0
+   ],
+   [
+    12741998.0,
+    12741998.0,
+    12742000.0
+   ]
+  ],
+  "P02N | V3_SpaceStation_ConcentricWheel": [
+   [
+    2378.36474609375,
+    2487.481201171875,
+    2161.283203125
+   ],
+   [
+    2785.000244140625,
+    2785.001220703125,
+    664.4659423828125
+   ]
+  ],
+  "Neon_Engine_CentralReactorHub": [
+   [
+    3088.3583984375,
+    3088.3583984375,
+    1145.074462890625
+   ],
+   [
+    3096.292236328125,
+    3096.292236328125,
+    1145.074462890625
+   ]
+  ],
+  "MM27S | 03 | Recessed chamfered gate, frost rim and steel grille": [
+   [
+    8.0186767578125,
+    6.611083984375,
+    4.2152252197265625
+   ],
+   [
+    6.835570335388184,
+    7.874876976013184,
+    4.2152252197265625
+   ]
+  ],
+  "O6 | Viaduct bent 00 physical plumb": [
+   [
+    1.4928665161132812,
+    1.7591552734375,
+    3.8458633422851562
+   ],
+   [
+    1.4928665161132812,
+    1.7591552734375,
+    3.8458633422851562
+   ]
+  ],
+  "Wheel_Axle1_FrontSteer_R.001": [
+   [
+    1.2359611988067627,
+    1.3750008344650269,
+    1.2956416606903076
+   ],
+   [
+    0.6982298493385315,
+    1.2897855043411255,
+    1.289785623550415
+   ]
+  ],
+  "G27 | Mined rock + packed snow drainage • true Z continuous quarry": [
+   [
+    3398.33056640625,
+    3890.634765625,
+    711.07763671875
+   ],
+   [
+    3398.33056640625,
+    3890.634765625,
+    711.07763671875
+   ]
+  ]
+ },
+ "tilt": {
+  "HeroAnchor_CN171_v5_route1.001": [
+   5.7820121182833155,
+   "O | True scale road survey | apply approved basis to whole section only",
+   [
+    0.0,
+    0.0,
+    -0.5630058646202087
+   ]
+  ],
+  "O6 | Road-coordinate engineering datum": [
+   5.7820121182833155,
+   null,
+   [
+    -0.09269598871469498,
+    0.03994806110858917,
+    -0.033957112580537796
+   ]
+  ],
+  "O | True scale road survey | apply approved basis to whole section only": [
+   5.7820121182833155,
+   null,
+   [
+    -0.09269598871469498,
+    0.03994806110858917,
+    -0.033957112580537796
+   ]
+  ],
+  "V1_0_to_10s_Rigid_Root.001": [
+   5.7820121182833155,
+   null,
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "O7 | Physical surveyed opposing transport lane": [
+   5.7820121182833155,
+   null,
+   [
+    -0.09269598871469498,
+    0.03994806110858917,
+    -0.033957112580537796
+   ]
+  ],
+  "O6 | Viaduct bent 00 physical plumb": [
+   0.0,
+   null,
+   [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  ],
+  "O6 | Viaduct bent 01 physical plumb": [
+   0.0,
+   null,
+   [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  ],
+  "O6 | Viaduct bent 02 physical plumb": [
+   0.0,
+   null,
+   [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  ],
+  "O6 | Viaduct bent 03 physical plumb": [
+   0.0,
+   null,
+   [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  ]
+ },
+ "contacts": [
+  [
+   "O6 | Viaduct bent 00 physical plumb",
+   -0.01497650146484375
+  ],
+  [
+   "O6 | Viaduct bent 00 physical plumb",
+   -0.015106201171875
+  ],
+  [
+   "O6 | Viaduct bent 00 physical plumb",
+   -0.01506805419921875
+  ],
+  [
+   "O6 | Viaduct bent 00 physical plumb",
+   -0.0149078369140625
+  ],
+  [
+   "O6 | Viaduct bent 01 physical plumb",
+   -0.01515960693359375
+  ],
+  [
+   "O6 | Viaduct bent 01 physical plumb",
+   -0.01480865478515625
+  ],
+  [
+   "O6 | Viaduct bent 01 physical plumb",
+   -0.01503753662109375
+  ],
+  [
+   "O6 | Viaduct bent 01 physical plumb",
+   -0.01502227783203125
+  ],
+  [
+   "O6 | Viaduct bent 02 physical plumb",
+   -0.01511383056640625
+  ],
+  [
+   "O6 | Viaduct bent 02 physical plumb",
+   -0.0149078369140625
+  ],
+  [
+   "O6 | Viaduct bent 02 physical plumb",
+   -0.015045166015625
+  ],
+  [
+   "O6 | Viaduct bent 02 physical plumb",
+   -0.01502227783203125
+  ],
+  [
+   "O6 | Viaduct bent 03 physical plumb",
+   -0.014892578125
+  ],
+  [
+   "O6 | Viaduct bent 03 physical plumb",
+   -0.01497650146484375
+  ],
+  [
+   "O6 | Viaduct bent 03 physical plumb",
+   -0.01491546630859375
+  ],
+  [
+   "O6 | Viaduct bent 03 physical plumb",
+   -0.01497650146484375
+  ]
+ ],
+ "axle": [
+  10.449202537536621,
+  12.30125904083252
+ ]
+}
